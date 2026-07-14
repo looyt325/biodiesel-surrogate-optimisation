@@ -1,0 +1,52 @@
+{
+    "X_mean": {
+        "in_reactor_temp_K": 344.860456,
+        "in_reactor_restime_s": 6222.957199999999,
+        "in_meohcol_stages": 6.972,
+        "in_meohcol_rr": 3.2438464000000002,
+        "in_meohcol_dist_kgs": 0.038472070000000004,
+        "in_meohcol_feed_stage": 4.036,
+        "in_washcol_stages": 7.006,
+        "in_estcol_stages": 6.9,
+        "in_estcol_rr": 2.8133502,
+        "in_estcol_bottom_kgs": 0.038627594,
+        "in_estcol_feed_stage": 3.952,
+        "in_neutr_temp_K": 325.31576200000006,
+        "in_glycrcol_stages": 6.926,
+        "in_glycrcol_rr": 3.2668822,
+        "in_glycrcol_bottom_kgs": 0.028067612,
+        "in_glycrcol_feed_stage": 4.116,
+        "in_hx1_temp_K": 344.860456,
+        "in_hx2_temp_K": 330.32305
+    },
+    "X_std": {
+        "in_reactor_temp_K": 11.133672726860697,
+        "in_reactor_restime_s": 2373.386109983431,
+        "in_meohcol_stages": 1.9957911626043088,
+        "in_meohcol_rr": 0.9987071306607886,
+        "in_meohcol_dist_kgs": 0.009634472579694114,
+        "in_meohcol_feed_stage": 1.8125326339401993,
+        "in_washcol_stages": 1.9854086973192149,
+        "in_estcol_stages": 1.92390301356675,
+        "in_estcol_rr": 0.6806241715556182,
+        "in_estcol_bottom_kgs": 0.016681123887360077,
+        "in_estcol_feed_stage": 1.7526664484033228,
+        "in_neutr_temp_K": 16.16352970716932,
+        "in_glycrcol_stages": 2.023044591411093,
+        "in_glycrcol_rr": 0.9853439862940311,
+        "in_glycrcol_bottom_kgs": 0.008222894816046692,
+        "in_glycrcol_feed_stage": 1.855108313200988,
+        "in_hx1_temp_K": 11.133672726860697,
+        "in_hx2_temp_K": 18.550570391208414
+    },
+    "Y_mean": {
+        "tac_prod_TAC_GBP_per_kg": 1.0447675216053316,
+        "tac_fame_purity": 0.9736225851069082,
+        "glycerol_purity": 0.9368119846325856
+    },
+    "Y_std": {
+        "tac_prod_TAC_GBP_per_kg": 0.0062303676425490865,
+        "tac_fame_purity": 0.00186263546404164,
+        "glycerol_purity": 0.08995605524959771
+    }
+}

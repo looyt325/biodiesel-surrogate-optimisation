@@ -1,0 +1,39 @@
+@"
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+~$*
+.DS_Store
+Thumbs.db
+
+# Aspen temporary and backup files
+*.apw
+*.bak
+*.backup
+*.lock
+
+# Neural-network generated files
+*.keras
+*.h5
+*.joblib
+
+# Generated results
+nn_results/
+results/
+
+# TensorFlow logs
+logs/
+"@ | Set-Content .gitignore

@@ -1,0 +1,10 @@
+SLAVE:
+INPUT: _0125bpm.inm
+MODNAME: apmain
+RUNID: _0125bpm
+NEW_RUNID: _0125bpm
+OLD_RUNID: _0125bpm
+PDF: _0125bpm.appdf
+USERNAME: Acer
+XMOD: C:\Program Files\AspenTech\Aspen Plus V15.0\Engine\xeq\apmain
+DBCONN: _0125bpm.ads

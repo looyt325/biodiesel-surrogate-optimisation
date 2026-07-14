@@ -1,0 +1,3255 @@
+
+ + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + +
+ + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + +
+ + +                                                                         + +
+ + +                      ASPEN PLUS CALCULATION HISTORY                     + +
+ + +                                                                         + +
+ + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + +
+ + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + + +
+
+ ASPEN PLUS IS A TRADEMARK OF           HOTLINE:
+ ASPEN TECHNOLOGY, INC.                 U.S.A. 888/996-7100
+ 781/221-6400                           EUROPE (44) 1189-226555
+
+ PLATFORM: WIN-X64                                       JULY 14, 2026       
+ VERSION: 41.0   Build 609                               TUESDAY     
+ INSTALLATION:                                           4:55:50 A.M.        
+
+ THIS COPY OF ASPEN PLUS LICENSED TO UNIVERSITY COLLEGE LONDO        
+
+
+      ASPEN PLUS (R) IS A PROPRIETARY PRODUCT OF ASPEN TECHNOLOGY, INC.
+      (ASPENTECH), AND MAY BE USED ONLY UNDER AGREEMENT WITH ASPENTECH.
+      RESTRICTED RIGHTS LEGEND:  USE, REPRODUCTION, OR DISCLOSURE BY THE
+      U.S. GOVERNMENT IS SUBJECT TO RESTRICTIONS SET FORTH IN 
+      (i) FAR 52.227-14, Alt. III, (ii) FAR 52.227-19, (iii) DFARS 
+      252.227-7013(c)(1)(ii), or (iv) THE ACCOMPANYING LICENSE AGREEMENT,
+      AS APPLICABLE. FOR PURPOSES OF THE FAR, THIS SOFTWARE SHALL BE DEEMED
+      TO BE "UNPUBLISHED" AND LICENSED WITH DISCLOSURE PROHIBITIONS.
+      CONTRACTOR/SUBCONTRACTOR: ASPEN TECHNOLOGY, INC. 20 CROSBY DRIVE,
+      BEDFORD, MA 01730.
+ *** INPUT SUMMARY ***
+
+ >>CURRENT RUN
+
+   ORIGINAL RUN                           JULY 14, 2026       
+   4:55:50 A.M.                           TUESDAY     
+   INPUT FILE: _4648tqw.inm
+   RUN ID : _4648tqw
+          1    ;
+          2    ;Input file created by Aspen Plus Rel. 41.0 at 04:55:49 Tue Jul 14, 2026
+          3    ;Directory   Runid BIODIESEL PRODUCTION FROM VEGETABLE OIL$BACKUP
+          4    ;
+          5
+          6
+          7    DYNAMICS
+          8        DYNAMICS RESULTS=ON
+          9
+         10    TITLE 'ALKALI CATALYSED PRODUCTION OF BIODIESEL FROM VEGETABLE OIL'
+         11
+         12    IN-UNITS SI SHORT-LENGTH=mm
+         13
+         14    DEF-STREAMS CONVEN ALL
+         15
+         16    SIM-OPTIONS MASS-BAL-CHE=YES NPHASE=3 PARADIGM=SM  &
+         17            STAB-MIN-FRC=1E-05 UTL-REQD=NO EMISSION-CAL=NO
+         18
+         19    MODEL-OPTION
+         20
+         21    DESCRIPTION "
+         22        SIMULATION OF ALKALI CATALYSED PRODUCTION OF BIODIESEL FROM
+         23        VEGETABLE OIL. BASED UPON INFORMATION IN THE PAPER: Y.
+         24        ZHANG, M.A. DUBE, D.D. MCLEAN, M. KATES, 'BIODIESEL
+         25        PRODUCTION FROM WASTE COOKING OIL: 1.PROCESS DESIGN AND
+         26        TECHNOLOGICAL ASSESSMENT', BIORESOURCE TECHCHNOLOGY,
+         27        89:1-16, 2003.
+         28        "
+         29
+         30    DATABANKS 'APV150 BIODIESEL' / 'APV150 AQUEOUS' /  &
+         31            'APV150 INORGANIC' / 'APV150 PURE41' /  &
+         32            'NISTV150 NIST-TRC' / 'APV150 SOLIDS' / 'APV150 ASPENPCD'
+         33
+         34    PROP-SOURCES 'APV150 BIODIESEL' / 'APV150 AQUEOUS' /  &
+         35            'APV150 INORGANIC' / 'APV150 PURE41' /  &
+         36            'NISTV150 NIST-TRC' / 'APV150 SOLIDS' / 'APV150 ASPENPCD'
+         37
+         38    COMPONENTS
+         39        METHANOL CH4O /
+         40        OOO C57H104O6 /
+         41        MMM C45H86O6 /
+         42        METHYL-O C19H36O2 /
+         43        GLYCEROL C3H8O3 /
+         44        NAOH NAOH /
+         45        WATER H2O /
+         46        H3PO4 H3PO4 /
+         47        NA3PO4 NA3PO4 /
+         48        PPP C51H98O6 /
+         49        METHYL-P C17H34O2-N1 /
+         50        PPS C53H102O6-13 /
+         51        PPO C53H100O6-5 /
+         52        POS C55H104O6-3 /
+         53        MMP C47H90O6-10 /
+         54        PPLI C53H98O6-5 /
+         55        POO C55H102O6-6 /
+         56        PLIO C55H100O6-7 /
+         57        OOS C57H106O6-4 /
+         58        OOLI C57H102O6-5 /
+         59        MPLI C51H94O6-3 /
+         60        METHYL-M C15H30O2-N1 /
+         61        METHYL-S C19H38O2-N1 /
+         62        METHY-LI C19H34O2 /
+         63        1-M C17H34O4 /
+         64        1-P C19H38O4 /
+         65        1-S C21H42O4 /
+         66        1-O C21H40O4 /
+         67        1-LI C21H38O4-1 /
+         68        MM C31H60O5-1 /
+         69        PP C35H68O5-1 /
+         70        OO C39H72O5-2 /
+         71        PO C37H70O5-3 /
+         72        PLI C37H68O5-3 /
+         73        MP C33H64O5-7 /
+         74        PS C37H72O5-7 /
+         75        OS C39H74O5-4 /
+         76        LIO C39H70O5-8 /
+         77        MLI C35H64O5-3
+         78
+         79    FORMULA PPS C53H102O6-13 / MMP C47H90O6-10 / PPLI C53H98O6-5 / &
+         80            POO C55H102O6-6 / PLIO C55H100O6-7 / OOS C57H106O6-4 /  &
+         81            OOLI C57H102O6-5 / MPLI C51H94O6-3 / PP C35H68O5-1 /  &
+         82            PLI C37H68O5-3 / MLI C35H64O5-3
+         83
+         84    SOLVE
+         85        RUN-MODE MODE=SIM
+         86
+         87    FLOWSHEET
+         88        BLOCK MIXER1 IN=MEOH NAOH OUT=MIX1
+         89        BLOCK PUMP1 IN=MIX1 OUT=MIX2
+         90        BLOCK MIXER2 IN=MEOHREC MIX2 OUT=MIX3
+         91        BLOCK PUMP2 IN=2 OUT=OIL2
+         92        BLOCK HX1 IN=OIL2 OUT=OIL3
+         93        BLOCK MEOHCOL IN=REACOUT OUT=MEOHREC EST1
+         94        BLOCK PUMP3 IN=EST1 OUT=EST2
+         95        BLOCK HX2 IN=EST2 OUT=EST3
+         96        BLOCK ESTCOL IN=EST4 OUT=MEOHWAT FAME OILREC
+         97        BLOCK NEUTR IN=H3PO4 AQU1 OUT=AQU2
+         98        BLOCK FILTER IN=AQU2 OUT=AQU3 SOLIDS
+         99        BLOCK GLYCRCOL IN=AQU3 OUT=WATMEOH GLYCEROL
+        100        BLOCK WASHCOL IN=WATER EST3 OUT=EST4 AQU1
+        101        BLOCK B2 IN=OILREC OUT=1
+        102        BLOCK B3 IN=OIL 1 OUT=2
+        103        BLOCK REACTOR IN=MIX3 OIL3 OUT=REACOUT
+        104
+        105    PROPERTIES UNIF-DMD TRUE-COMPS=YES
+        106        PROPERTIES NRTL
+        107
+        108    PROP-REPLACE UNIF-DMD UNIF-DMD
+        109        PROP VLMX VLMXQUAD
+        110
+        111    STRUCTURES
+        112        STRUCTURES 1-LI C1 C2 S / C1 C4 S / C2 C3 S / C3  &
+        113            C5 S / C4 O6 S / C4 O7 D / C5 C8 S / O6 C9  &
+        114            S / C8 C10 S / C9 C11 S / C10 C12 S / C11 C13  &
+        115            S / C11 O14 S / C12 C15 S / C13 O16 S / C15  &
+        116            C17 D / C17 C18 S / C18 C19 S / C19 C20 D /  &
+        117            C20 C21 S / C21 C22 S / C22 C23 S / C23 C24 S /  &
+        118            C24 C25 S
+        119
+        120    PROP-DATA
+        121        PROP-LIST ATOMNO / NOATOM
+        122        PVAL 1-LI 6 8 1 / 21.0 4.0 38.0
+        123
+        124    STRUCTURES
+        125        STRUCTURES 1-M O1 C2 S / O1 C5 S / C2 C3 S / C2 O4  &
+        126            D / C3 C6 S / C5 C7 S / C6 C8 S / C7 C9 S /  &
+        127            C7 O10 S / C8 C11 S / C9 O12 S / C11 C13 S /  &
+        128            C13 C14 S / C14 C15 S / C15 C16 S / C16 C17 S /  &
+        129            C17 C18 S / C18 C19 S / C19 C20 S / C20 C21 S
+        130
+        131    PROP-DATA
+        132        PROP-LIST ATOMNO / NOATOM
+        133        PVAL 1-M 6 8 1 / 17.0 4.0 34.0
+        134
+        135    STRUCTURES
+        136        STRUCTURES 1-O C1 C2 S / C1 C4 S / C2 C3 S / C3 C5  &
+        137            S / C4 O6 S / C4 O7 D / C5 C8 S / O6 C9 S /  &
+        138            C8 C10 S / C9 C11 S / C10 C12 S / C11 C13 S /  &
+        139            C11 O14 S / C12 C15 S / C13 O16 S / C15 C17 D /  &
+        140            C17 C18 S / C18 C19 S / C19 C20 S / C20 C21 S /  &
+        141            C21 C22 S / C22 C23 S / C23 C24 S / C24 C25 S
+        142
+        143    PROP-DATA
+        144        PROP-LIST ATOMNO / NOATOM
+        145        PVAL 1-O 6 8 1 / 21.0 4.0 40.0
+        146
+        147    STRUCTURES
+        148        STRUCTURES 1-P C1 C2 S / C1 C3 S / C2 O4 S / C2 O5  &
+        149            D / C3 C6 S / O4 C7 S / C6 C8 S / C7 C9 S /  &
+        150            C8 C10 S / C9 C11 S / C9 O12 S / C10 C13 S /  &
+        151            C11 O14 S / C13 C15 S / C15 C16 S / C16 C17 S /  &
+        152            C17 C18 S / C18 C19 S / C19 C20 S / C20 C21 S /  &
+        153            C21 C22 S / C22 C23 S
+        154
+        155    PROP-DATA
+        156        PROP-LIST ATOMNO / NOATOM
+        157        PVAL 1-P 6 8 1 / 19.0 4.0 38.0
+        158
+        159    STRUCTURES
+        160        STRUCTURES 1-S C1 C2 S / C1 C4 S / C2 C3 S / C3 C5  &
+        161            S / C4 O6 S / C4 O7 D / C5 C8 S / O6 C9 S /  &
+        162            C8 C10 S / C9 C11 S / C10 C12 S / C11 C13 S /  &
+        163            C11 O14 S / C12 C15 S / C13 O16 S / C15 C17 S /  &
+        164            C17 C18 S / C18 C19 S / C19 C20 S / C20 C21 S /  &
+        165            C21 C22 S / C22 C23 S / C23 C24 S / C24 C25 S
+        166
+        167    PROP-DATA
+        168        PROP-LIST ATOMNO / NOATOM
+        169        PVAL 1-S 6 8 1 / 21.0 4.0 42.0
+        170
+        171    STRUCTURES
+        172        UNIF-DMD H3PO4 1300 1
+        173        STRUCTURES LIO O1 C2 S / C2 C3 S / C2 C4 S / C3 O5  &
+        174            S / C4 O6 S / O5 C7 S / O6 C8 S / C7 C9 S /  &
+        175            C7 O10 D / C8 C11 S / C8 O12 D / C9 C13 S /  &
+        176            C11 C14 S / C13 C15 S / C14 C16 S / C15 C17 S /  &
+        177            C16 C18 S / C17 C19 S / C18 C20 S / C19 C21 S /  &
+        178            C20 C22 S / C21 C23 S / C22 C24 S / C23 C25 S /  &
+        179            C24 C26 S / C25 C27 D / C26 C28 D / C27 C29 S /  &
+        180            C28 C30 S / C29 C31 S / C30 C32 S / C32 C33 D /  &
+        181            C33 C34 S / C34 C35 S / C35 C36 S / C36 C37 S /  &
+        182            C37 C38 S / C31 C39 S / C39 C40 S / C40 C41 S /  &
+        183            C41 C42 S / C42 C43 S / C43 C44 S
+        184
+        185    PROP-DATA
+        186        PROP-LIST ATOMNO / NOATOM
+        187        PVAL LIO 8 6 1 / 5. 39. 70.
+        188
+        189    STRUCTURES
+        190        STRUCTURES METHY-LI C1 C2 D / C1 C3 S / C2 C4 S /  &
+        191            C3 C5 S / C4 C9 S / C5 C6 S / C6 C7 S / C7  &
+        192            C8 S / C9 C10 D / C10 C11 S / C11 C12 S / C12  &
+        193            C13 S / C13 C14 S / C14 C15 S / C15 C16 S /  &
+        194            C16 C17 S / C17 C18 S / C18 O19 S / C18 O20 D /  &
+        195            O19 C21 S
+        196        UNIF-DMD METHY-LI 1010 11 / 1015 2 / 1065 2 / 1500 1
+        197
+        198    PROP-DATA
+        199        PROP-LIST ATOMNO / NOATOM
+        200        PVAL METHY-LI 6 8 1 / 19.0 2.0 34.0
+        201
+        202    STRUCTURES
+        203        STRUCTURES METHYL-M C1 O2 S / O2 C3 S / C3 C4 S /  &
+        204            C3 O5 D / C4 C6 S / C6 C7 S / C7 C8 S / C8  &
+        205            C9 S / C9 C10 S / C10 C11 S / C11 C12 S / C12  &
+        206            C13 S / C13 C14 S / C14 C15 S / C15 C16 S /  &
+        207            C16 C17 S
+        208
+        209    PROP-DATA
+        210        PROP-LIST ATOMNO / NOATOM
+        211        PVAL METHYL-M 6 8 1 / 15.0 2.0 30.0
+        212
+        213    STRUCTURES
+        214        STRUCTURES METHYL-O C1 C2 S / C1 C3 S / C2 C4 S /  &
+        215            C3 C5 S / C4 C6 S / C5 C7 S / C6 C8 D / C7  &
+        216            C9 S / C8 C10 S / C9 C11 S / C10 C12 S / C11  &
+        217            O13 S / C11 O14 D / C12 C15 S / O13 C16 S /  &
+        218            C15 C17 S / C17 C18 S / C18 C19 S / C19 C20 S /  &
+        219            C20 C21 S
+        220
+        221    PROP-DATA
+        222        PROP-LIST ATOMNO / NOATOM
+        223        PVAL METHYL-O 6 8 1 / 19.0 2.0 36.0
+        224
+        225    STRUCTURES
+        226        STRUCTURES METHYL-P C1 O2 S / O2 C3 S / C3 C4 S /  &
+        227            C3 O5 D / C4 C6 S / C6 C7 S / C7 C8 S / C8  &
+        228            C9 S / C9 C10 S / C10 C11 S / C11 C12 S / C12  &
+        229            C13 S / C13 C14 S / C14 C15 S / C15 C16 S /  &
+        230            C16 C17 S / C17 C18 S / C18 C19 S
+        231
+        232    PROP-DATA
+        233        PROP-LIST ATOMNO / NOATOM
+        234        PVAL METHYL-P 6 8 1 / 17.0 2.0 34.0
+        235
+        236    STRUCTURES
+        237        STRUCTURES METHYL-S C1 C2 S / C2 C3 S / C3 C4 S /  &
+        238            C4 C5 S / C5 C6 S / C6 C7 S / C7 C8 S / C8  &
+        239            C9 S / C9 C10 S / C10 C11 S / C11 C12 S / C12  &
+        240            C13 S / C13 C14 S / C14 C15 S / C15 C16 S /  &
+        241            C16 C17 S / C17 C18 S / C18 O19 S / C18 O20 D /  &
+        242            O19 C21 S
+        243
+        244    PROP-DATA
+        245        PROP-LIST ATOMNO / NOATOM
+        246        PVAL METHYL-S 6 8 1 / 19.0 2.0 38.0
+        247
+        248    STRUCTURES
+        249        STRUCTURES MLI O1 C2 S / C2 C3 S / C2 C4 S / C3 O5  &
+        250            S / C4 O6 S / O5 C7 S / O6 C8 S / C7 C9 S /  &
+        251            C7 O10 D / C8 C11 S / C8 O12 D / C9 C13 S /  &
+        252            C11 C14 S / C13 C15 S / C14 C16 S / C15 C17 S /  &
+        253            C16 C18 S / C17 C19 S / C18 C20 S / C19 C21 S /  &
+        254            C20 C22 S / C21 C23 S / C22 C24 S / C23 C25 S /  &
+        255            C24 C26 S / C25 C27 D / C26 C28 S / C27 C29 S /  &
+        256            C28 C30 S / C29 C31 S / C30 C32 S / C32 C33 S /  &
+        257            C33 C34 S / C31 C35 D / C35 C36 S / C36 C37 S /  &
+        258            C37 C38 S / C38 C39 S / C39 C40 S
+        259
+        260    PROP-DATA
+        261        PROP-LIST ATOMNO / NOATOM
+        262        PVAL MLI 8 6 1 / 5. 35. 64.
+        263
+        264    STRUCTURES
+        265        STRUCTURES MM C1 C2 S / C2 C3 S / C3 C4 S / C4 C5  &
+        266            S / C5 C6 S / C6 C7 S / C7 C8 S / C8 C9 S /  &
+        267            C9 C10 S / C10 C11 S / C11 C12 S / C12 O13 S /  &
+        268            C12 O14 D / O13 C15 S / C15 C16 S / C16 C17 S /  &
+        269            C16 O18 S / C17 O19 S / O19 C20 S / C20 O21 D /  &
+        270            C20 C22 S / C22 C23 S / C23 C24 S / C24 C25 S /  &
+        271            C25 C26 S / C26 C27 S / C27 C28 S / C28 C29 S /  &
+        272            C29 C30 S / C30 C31 S / C31 C32 S / C1 C33 S /  &
+        273            C33 C34 S / C32 C35 S / C35 C36 S
+        274
+        275    PROP-DATA
+        276        PROP-LIST ATOMNO / NOATOM
+        277        PVAL MM 6 8 1 / 31.0 5.0 60.0
+        278
+        279    STRUCTURES
+        280        STRUCTURES MMM O1 C2 S / O1 C5 S / C2 C3 S / C2 C4  &
+        281            S / C3 O6 S / C4 O7 S / C5 C8 S / C5 O9 D /  &
+        282            O6 C10 S / O7 C11 S / C8 C12 S / C10 C13 S /  &
+        283            C10 O14 D / C11 C15 S / C11 O16 D / C12 C17 S /  &
+        284            C13 C18 S / C15 C19 S / C17 C20 S / C18 C21 S /  &
+        285            C19 C22 S / C20 C23 S / C21 C24 S / C22 C25 S /  &
+        286            C23 C26 S / C24 C27 S / C25 C28 S / C26 C29 S /  &
+        287            C27 C30 S / C28 C31 S / C29 C32 S / C30 C33 S /  &
+        288            C31 C34 S / C32 C35 S / C33 C36 S / C34 C37 S /  &
+        289            C35 C38 S / C36 C39 S / C37 C40 S / C38 C41 S /  &
+        290            C39 C42 S / C40 C43 S / C41 C44 S / C42 C45 S /  &
+        291            C43 C46 S / C44 C47 S / C45 C48 S / C46 C49 S /  &
+        292            C48 C50 S / C49 C51 S
+        293
+        294    PROP-DATA
+        295        PROP-LIST ATOMNO / NOATOM
+        296        PVAL MMM 8 6 1 / 6.0 45.0 86.0
+        297
+        298    STRUCTURES
+        299        STRUCTURES MMP O1 C2 S / O1 C5 S / C2 C3 S / C2 C4  &
+        300            S / C3 O6 S / C4 O7 S / C5 C8 S / C5 O9 D /  &
+        301            O6 C10 S / O7 C11 S / C8 C12 S / C10 C13 S /  &
+        302            C10 O14 D / C11 C15 S / C11 O16 D / C12 C17 S /  &
+        303            C13 C18 S / C15 C19 S / C17 C20 S / C18 C21 S /  &
+        304            C19 C22 S / C20 C23 S / C21 C24 S / C22 C25 S /  &
+        305            C23 C26 S / C24 C27 S / C25 C28 S / C26 C29 S /  &
+        306            C27 C30 S / C28 C31 S / C29 C32 S / C30 C33 S /  &
+        307            C31 C34 S / C32 C35 S / C33 C36 S / C34 C37 S /  &
+        308            C35 C38 S / C36 C39 S / C37 C40 S / C38 C41 S /  &
+        309            C39 C42 S / C40 C43 S / C42 C44 S / C43 C45 S /  &
+        310            C44 C46 S / C45 C47 S / C46 C48 S / C47 C49 S /  &
+        311            C41 C50 S / C50 C51 S / C48 C52 S / C52 C53 S
+        312
+        313    PROP-DATA
+        314        PROP-LIST ATOMNO / NOATOM
+        315        PVAL MMP 6 8 1 / 47.0 6.0 90.0
+        316
+        317    STRUCTURES
+        318        STRUCTURES MP C1 C2 S / C2 C3 S / C3 C4 S / C4 C5  &
+        319            S / C5 C6 S / C6 C7 S / C7 C8 S / C8 C9 S /  &
+        320            C9 C10 S / C10 C11 S / C11 C12 S / C12 O13 S /  &
+        321            C12 O14 D / O13 C15 S / C15 C16 S / C16 C17 S /  &
+        322            C16 O18 S / C17 O19 S / O19 C20 S / C20 O21 D /  &
+        323            C20 C22 S / C22 C23 S / C23 C24 S / C24 C25 S /  &
+        324            C25 C26 S / C26 C27 S / C27 C28 S / C28 C29 S /  &
+        325            C29 C30 S / C30 C31 S / C31 C32 S / C1 C33 S /  &
+        326            C33 C34 S / C32 C35 S / C35 C36 S / C36 C37 S /  &
+        327            C37 C38 S
+        328
+        329    PROP-DATA
+        330        PROP-LIST ATOMNO / NOATOM
+        331        PVAL MP 6 8 1 / 33.0 5.0 64.0
+        332
+        333    STRUCTURES
+        334        STRUCTURES MPLI C1 C2 S / C2 C3 S / C3 C4 S / C4  &
+        335            C5 S / C5 C6 S / C6 C7 S / C7 C8 S / C8 C9  &
+        336            S / C9 C10 S / C10 C11 S / C11 C12 S / C12 O13  &
+        337            S / C12 O14 D / O13 C15 S / C15 C16 S / C16  &
+        338            C17 S / C16 O18 S / C17 O19 S / O18 C33 S /  &
+        339            O19 C20 S / C20 O21 D / C20 C22 S / C22 C23 S /  &
+        340            C23 C24 S / C24 C25 S / C25 C26 S / C26 C27 S /  &
+        341            C27 C28 S / C28 C29 S / C29 C30 S / C30 C31 S /  &
+        342            C31 C32 S / C33 C34 S / C33 O35 D / C34 C36 S /  &
+        343            C36 C37 S / C37 C38 S / C38 C39 S / C39 C40 S /  &
+        344            C40 C41 S / C41 C42 S / C42 C43 D / C43 C44 S /  &
+        345            C44 C45 S / C45 C46 D / C46 C47 S / C32 C48 S /  &
+        346            C48 C49 S / C47 C50 S / C50 C51 S / C51 C52 S /  &
+        347            C52 C53 S / C49 C54 S / C54 C55 S / C1 C56 S /  &
+        348            C56 C57 S
+        349
+        350    PROP-DATA
+        351        PROP-LIST ATOMNO / NOATOM
+        352        PVAL MPLI 6 8 1 / 51.0 6.0 94.0
+        353
+        354    STRUCTURES
+        355        UNIF-DMD NA3PO4 1300 1
+        356        UNIF-DMD NAOH 1300 1
+        357        STRUCTURES OO C1 C2 S / C2 C3 S / C3 C4 D / C4 C5  &
+        358            S / C5 C6 S / C6 C7 S / C7 C8 S / C8 C9 S /  &
+        359            C9 C10 S / C10 C11 S / C11 C12 S / C12 O13 S /  &
+        360            C12 O14 D / O13 C15 S / C15 C16 S / C16 C17 S /  &
+        361            C16 O18 S / C17 O19 S / O19 C20 S / C20 O21 D /  &
+        362            C20 C22 S / C22 C23 S / C23 C24 S / C24 C25 S /  &
+        363            C25 C26 S / C26 C27 S / C27 C28 S / C28 C29 S /  &
+        364            C29 C30 D / C30 C31 S / C31 C32 S / C1 C33 S /  &
+        365            C33 C34 S / C32 C35 S / C35 C36 S / C34 C37 S /  &
+        366            C36 C38 S / C38 C39 S / C39 C40 S / C40 C41 S /  &
+        367            C37 C42 S / C42 C43 S / C43 C44 S
+        368
+        369    PROP-DATA
+        370        PROP-LIST ATOMNO / NOATOM
+        371        PVAL OO 6 8 1 / 39.0 5.0 72.0
+        372
+        373    STRUCTURES
+        374        STRUCTURES OOLI C22 C23 S / C23 C24 S / C24 C25 D /  &
+        375            C26 C27 S / C27 C28 S / C28 C29 S / C29 C30 S /  &
+        376            C30 C31 S / C31 C32 D / C33 C34 D / C34 C35 S /  &
+        377            C35 C36 S / C36 C37 S / C37 C38 S / C38 C39 S /  &
+        378            C33 C40 S / C1 C2 S / C40 C41 S / C1 O3 S /  &
+        379            C41 C42 S / C2 C4 S / C42 C43 S / C2 O5 S /  &
+        380            C43 C44 S / O3 C7 S / C44 C45 S / C4 O6 S /  &
+        381            C45 C46 S / O5 C8 S / C46 C47 S / O6 C9 S /  &
+        382            C25 C48 S / C7 O10 D / C48 C49 S / C7 C11 S /  &
+        383            C49 C50 S / C8 O13 D / C50 C51 D / C8 C14 S /  &
+        384            C51 C52 S / C9 O16 D / C52 C53 S / C9 C17 S /  &
+        385            C53 C54 S / C11 C12 S / C54 C55 S / C12 C39 S /  &
+        386            C32 C56 S / C14 C15 S / C56 C57 S / C15 C26 S /  &
+        387            C57 C58 S / C17 C18 S / C58 C59 S / C18 C19 S /  &
+        388            C59 C60 S / C19 C20 S / C60 C61 S / C20 C21 S /  &
+        389            C61 C62 S / C21 C22 S / C62 C63 S
+        390
+        391    PROP-DATA
+        392        PROP-LIST ATOMNO / NOATOM
+        393        PVAL OOLI 6 8 1 / 57.0 6.0 102.0
+        394
+        395    STRUCTURES
+        396        STRUCTURES OOO C1 C2 S / C1 O3 S / C2 C4 S / C2 O5  &
+        397            S / O3 C7 S / C4 O6 S / O5 C8 S / O6 C9 S /  &
+        398            C7 O10 D / C7 C11 S / C8 O13 D / C8 C14 S /  &
+        399            C9 O16 D / C9 C17 S / C11 C12 S / C12 C63 S /  &
+        400            C14 C15 S / C15 C34 S / C17 C18 S / C18 C19 S /  &
+        401            C19 C20 S / C20 C21 S / C21 C22 S / C22 C23 S /  &
+        402            C23 C24 S / C24 C25 D / C25 C26 S / C26 C27 S /  &
+        403            C27 C28 S / C28 C29 S / C29 C30 S / C30 C31 S /  &
+        404            C31 C32 S / C32 C33 S / C34 C35 S / C35 C36 S /  &
+        405            C36 C37 S / C37 C38 S / C38 C39 S / C39 C40 D /  &
+        406            C40 C41 S / C41 C42 S / C42 C43 S / C43 C44 S /  &
+        407            C44 C45 S / C45 C46 S / C46 C47 S / C47 C48 S /  &
+        408            C49 C50 S / C50 C51 S / C51 C52 S / C52 C53 S /  &
+        409            C53 C54 S / C54 C55 S / C55 C56 S / C56 C57 S /  &
+        410            C57 C58 D / C58 C59 S / C59 C60 S / C60 C61 S /  &
+        411            C61 C62 S / C62 C63 S
+        412        UNIFAC OOO 1005 1 / 1010 41 / 1015 3 / 1200 1 /  &
+        413            1500 3 / 1065 3
+        414
+        415    PROP-DATA
+        416        PROP-LIST ATOMNO / NOATOM
+        417        PVAL OOO 6 8 1 / 57.0 6.0 104.0
+        418
+        419    STRUCTURES
+        420        STRUCTURES OOS C22 C23 S / C23 C24 S / C24 C25 S /  &
+        421            C26 C27 S / C27 C28 S / C28 C29 S / C29 C30 S /  &
+        422            C30 C31 S / C31 C32 D / C33 C34 D / C34 C35 S /  &
+        423            C35 C36 S / C36 C37 S / C37 C38 S / C38 C39 S /  &
+        424            C33 C40 S / C1 C2 S / C40 C41 S / C1 O3 S /  &
+        425            C41 C42 S / C2 C4 S / C42 C43 S / C2 O5 S /  &
+        426            C43 C44 S / O3 C7 S / C44 C45 S / C4 O6 S /  &
+        427            C45 C46 S / O5 C8 S / C46 C47 S / O6 C9 S /  &
+        428            C25 C48 S / C7 O10 D / C48 C49 S / C7 C11 S /  &
+        429            C8 O13 D / C8 C14 S / C9 O16 D / C9 C17 S /  &
+        430            C11 C12 S / C12 C39 S / C32 C50 S / C14 C15 S /  &
+        431            C50 C51 S / C15 C26 S / C51 C52 S / C17 C18 S /  &
+        432            C52 C53 S / C18 C19 S / C53 C54 S / C19 C20 S /  &
+        433            C54 C55 S / C20 C21 S / C55 C56 S / C21 C22 S /  &
+        434            C56 C57 S / C49 C58 S / C58 C59 S / C59 C60 S /  &
+        435            C60 C61 S / C61 C62 S / C62 C63 S
+        436
+        437    PROP-DATA
+        438        PROP-LIST ATOMNO / NOATOM
+        439        PVAL OOS 8 6 1 / 6.0 57.0 106.0
+        440
+        441    STRUCTURES
+        442        STRUCTURES OS O1 C2 S / C2 C3 S / C2 C4 S / C3 O5  &
+        443            S / C4 O6 S / O5 C7 S / O6 C8 S / C7 C9 S /  &
+        444            C7 O10 D / C8 C11 S / C8 O12 D / C9 C13 S /  &
+        445            C11 C14 S / C13 C15 S / C14 C16 S / C15 C17 S /  &
+        446            C16 C18 S / C17 C19 S / C18 C20 S / C19 C21 S /  &
+        447            C20 C22 S / C21 C23 S / C22 C24 S / C23 C25 S /  &
+        448            C24 C26 S / C25 C27 S / C26 C28 D / C27 C29 S /  &
+        449            C28 C30 S / C29 C31 S / C30 C32 S / C32 C33 S /  &
+        450            C33 C34 S / C34 C35 S / C35 C36 S / C36 C37 S /  &
+        451            C37 C38 S / C31 C39 S / C39 C40 S / C40 C41 S /  &
+        452            C41 C42 S / C42 C43 S / C43 C44 S
+        453
+        454    PROP-DATA
+        455        PROP-LIST ATOMNO / NOATOM
+        456        PVAL OS 6 8 1 / 39. 5. 74.
+        457
+        458    STRUCTURES
+        459        STRUCTURES PLI C1 C2 S / C2 C3 S / C3 C4 S / C4 C5  &
+        460            S / C5 C6 S / C6 C7 S / C7 C8 S / C8 C9 S /  &
+        461            C9 C10 S / C10 C11 S / C11 C12 S / C12 O13 S /  &
+        462            C12 O14 D / O13 C15 S / C15 C16 S / C16 C17 S /  &
+        463            C16 O18 S / C17 O19 S / O19 C20 S / C20 O21 D /  &
+        464            C20 C22 S / C22 C23 S / C23 C24 S / C24 C25 S /  &
+        465            C25 C26 S / C26 C27 S / C27 C28 S / C28 C29 S /  &
+        466            C29 C30 D / C30 C31 S / C31 C32 S / C1 C33 S /  &
+        467            C33 C34 S / C34 C35 S / C35 C36 S / C32 C37 D /  &
+        468            C37 C38 S / C38 C39 S / C39 C40 S / C40 C41 S /  &
+        469            C41 C42 S
+        470
+        471    PROP-DATA
+        472        PROP-LIST ATOMNO / NOATOM
+        473        PVAL PLI 6 8 1 / 37.0 5.0 68.0
+        474
+        475    STRUCTURES
+        476        STRUCTURES PLIO C1 C2 S / C2 C3 S / C3 C4 S / C4  &
+        477            C5 S / C5 C6 S / C6 C7 S / C7 C8 S / C8 C9  &
+        478            S / C9 C10 S / C10 C11 S / C11 C12 S / C12 O13  &
+        479            S / C12 O14 D / O13 C15 S / C15 C16 S / C16  &
+        480            C17 S / C16 O18 S / C17 O19 S / O18 C33 S /  &
+        481            O19 C20 S / C20 O21 D / C20 C22 S / C22 C23 S /  &
+        482            C23 C24 S / C24 C25 S / C25 C26 S / C26 C27 S /  &
+        483            C27 C28 S / C28 C29 S / C29 C30 D / C30 C31 S /  &
+        484            C31 C32 S / C33 C34 S / C33 O35 D / C34 C36 S /  &
+        485            C36 C37 S / C37 C38 S / C38 C39 S / C39 C40 S /  &
+        486            C40 C41 S / C41 C42 S / C42 C43 D / C43 C44 S /  &
+        487            C44 C45 S / C45 C46 S / C46 C47 S / C32 C48 D /  &
+        488            C48 C49 S / C47 C50 S / C50 C51 S / C51 C52 S /  &
+        489            C52 C53 S / C49 C54 S / C54 C55 S / C55 C56 S /  &
+        490            C56 C57 S / C1 C58 S / C58 C59 S / C59 C60 S /  &
+        491            C60 C61 S
+        492
+        493    PROP-DATA
+        494        PROP-LIST ATOMNO / NOATOM
+        495        PVAL PLIO 6 8 1 / 55.0 6.0 100.0
+        496
+        497    STRUCTURES
+        498        STRUCTURES PO C1 C2 S / C2 C3 S / C3 C4 S / C4 C5  &
+        499            S / C5 C6 S / C6 C7 S / C7 C8 S / C8 C9 S /  &
+        500            C9 C10 S / C10 C11 S / C11 C12 S / C12 O13 S /  &
+        501            C12 O14 D / O13 C15 S / C15 C16 S / C16 C17 S /  &
+        502            C16 O18 S / C17 O19 S / O19 C20 S / C20 O21 D /  &
+        503            C20 C22 S / C22 C23 S / C23 C24 S / C24 C25 S /  &
+        504            C25 C26 S / C26 C27 S / C27 C28 S / C28 C29 S /  &
+        505            C29 C30 D / C30 C31 S / C31 C32 S / C1 C33 S /  &
+        506            C33 C34 S / C34 C35 S / C35 C36 S / C32 C37 S /  &
+        507            C37 C38 S / C38 C39 S / C39 C40 S / C40 C41 S /  &
+        508            C41 C42 S
+        509
+        510    PROP-DATA
+        511        PROP-LIST ATOMNO / NOATOM
+        512        PVAL PO 6 8 1 / 37.0 5.0 70.0
+        513
+        514    STRUCTURES
+        515        STRUCTURES POO C22 C23 S / C23 C24 S / C24 C25 S /  &
+        516            C26 C27 S / C27 C28 S / C28 C29 S / C29 C30 S /  &
+        517            C30 C31 S / C31 C32 D / C33 C34 D / C34 C35 S /  &
+        518            C35 C36 S / C36 C37 S / C37 C38 S / C38 C39 S /  &
+        519            C33 C40 S / C1 C2 S / C40 C41 S / C1 O3 S /  &
+        520            C41 C42 S / C2 C4 S / C42 C43 S / C2 O5 S /  &
+        521            C43 C44 S / O3 C7 S / C44 C45 S / C4 O6 S /  &
+        522            C45 C46 S / O5 C8 S / C46 C47 S / O6 C9 S /  &
+        523            C25 C48 S / C7 O10 D / C48 C49 S / C7 C11 S /  &
+        524            C8 O13 D / C8 C14 S / C9 O16 D / C9 C17 S /  &
+        525            C11 C12 S / C12 C39 S / C32 C50 S / C14 C15 S /  &
+        526            C50 C51 S / C15 C26 S / C51 C52 S / C17 C18 S /  &
+        527            C52 C53 S / C18 C19 S / C53 C54 S / C19 C20 S /  &
+        528            C54 C55 S / C20 C21 S / C55 C56 S / C21 C22 S /  &
+        529            C56 C57 S / C49 C58 S / C58 C59 S / C59 C60 S /  &
+        530            C60 C61 S
+        531
+        532    PROP-DATA
+        533        PROP-LIST ATOMNO / NOATOM
+        534        PVAL POO 6 8 1 / 55.0 6.0 102.0
+        535
+        536    STRUCTURES
+        537        STRUCTURES POS C1 C2 S / C2 C3 S / C3 C4 S / C4 C5  &
+        538            S / C5 C6 S / C6 C7 S / C7 C8 S / C8 C9 S /  &
+        539            C9 C10 S / C10 C11 S / C11 C12 S / C12 O13 S /  &
+        540            C12 O14 D / O13 C15 S / C15 C16 S / C16 C17 S /  &
+        541            C16 O18 S / C17 O19 S / O18 C33 S / O19 C20 S /  &
+        542            C20 O21 D / C20 C22 S / C22 C23 S / C23 C24 S /  &
+        543            C24 C25 S / C25 C26 S / C26 C27 S / C27 C28 S /  &
+        544            C28 C29 S / C29 C30 S / C30 C31 S / C31 C32 S /  &
+        545            C33 C34 S / C33 O35 D / C34 C36 S / C36 C37 S /  &
+        546            C37 C38 S / C38 C39 S / C39 C40 S / C40 C41 S /  &
+        547            C41 C42 S / C42 C43 D / C43 C44 S / C44 C45 S /  &
+        548            C45 C46 S / C46 C47 S / C32 C48 S / C48 C49 S /  &
+        549            C47 C50 S / C50 C51 S / C51 C52 S / C52 C53 S /  &
+        550            C49 C54 S / C54 C55 S / C55 C56 S / C56 C57 S /  &
+        551            C1 C58 S / C58 C59 S / C59 C60 S / C60 C61 S
+        552
+        553    PROP-DATA
+        554        PROP-LIST ATOMNO / NOATOM
+        555        PVAL POS 6 8 1 / 55.0 6.0 104.0
+        556
+        557    STRUCTURES
+        558        STRUCTURES PP C1 C2 S / C2 C3 S / C3 C4 S / C4 C5  &
+        559            S / C5 C6 S / C6 C7 S / C7 C8 S / C8 C9 S /  &
+        560            C9 C10 S / C10 C11 S / C11 C12 S / C12 O13 S /  &
+        561            C12 O14 D / O13 C15 S / C15 C16 S / C16 C17 S /  &
+        562            C16 O18 S / C17 O19 S / O19 C20 S / C20 O21 D /  &
+        563            C20 C22 S / C22 C23 S / C23 C24 S / C24 C25 S /  &
+        564            C25 C26 S / C26 C27 S / C27 C28 S / C28 C29 S /  &
+        565            C29 C30 S / C30 C31 S / C31 C32 S / C1 C33 S /  &
+        566            C33 C34 S / C32 C35 S / C35 C36 S / C34 C37 S /  &
+        567            C37 C38 S / C36 C39 S / C39 C40 S
+        568
+        569    PROP-DATA
+        570        PROP-LIST ATOMNO / NOATOM
+        571        PVAL PP 6 8 1 / 35.0 5.0 68.0
+        572
+        573    STRUCTURES
+        574        STRUCTURES PPLI C1 C2 S / C2 C3 S / C3 C4 S / C4  &
+        575            C5 S / C5 C6 S / C6 C7 S / C7 C8 S / C8 C9  &
+        576            S / C9 C10 S / C10 C11 S / C11 C12 S / C12 O13  &
+        577            S / C12 O14 D / O13 C15 S / C15 C16 S / C16  &
+        578            C17 S / C16 O18 S / C17 O19 S / O18 C33 S /  &
+        579            O19 C20 S / C20 O21 D / C20 C22 S / C22 C23 S /  &
+        580            C23 C24 S / C24 C25 S / C25 C26 S / C26 C27 S /  &
+        581            C27 C28 S / C28 C29 S / C29 C30 S / C30 C31 S /  &
+        582            C31 C32 S / C33 C34 S / C33 O35 D / C34 C36 S /  &
+        583            C36 C37 S / C37 C38 S / C38 C39 S / C39 C40 S /  &
+        584            C40 C41 S / C41 C42 S / C42 C43 D / C43 C44 S /  &
+        585            C44 C45 S / C45 C46 D / C46 C47 S / C47 C48 S /  &
+        586            C48 C49 S / C49 C50 S / C50 C51 S / C1 C52 S /  &
+        587            C52 C53 S / C32 C54 S / C54 C55 S / C53 C56 S /  &
+        588            C56 C57 S / C55 C58 S / C58 C59 S
+        589
+        590    PROP-DATA
+        591        PROP-LIST ATOMNO / NOATOM
+        592        PVAL PPLI 8 6 1 / 6.0 53.0 98.0
+        593
+        594    STRUCTURES
+        595        STRUCTURES PPO C1 C2 S / C2 C3 S / C3 C4 S / C4 C5  &
+        596            S / C5 C6 S / C6 C7 S / C7 C8 S / C8 C9 S /  &
+        597            C9 C10 S / C10 C11 S / C11 C12 S / C12 O13 S /  &
+        598            C12 O14 D / O13 C15 S / C15 C16 S / C16 C17 S /  &
+        599            C16 O18 S / C17 O19 S / O18 C33 S / O19 C20 S /  &
+        600            C20 O21 D / C20 C22 S / C22 C23 S / C23 C24 S /  &
+        601            C24 C25 S / C25 C26 S / C26 C27 S / C27 C28 S /  &
+        602            C28 C29 S / C29 C30 S / C30 C31 S / C31 C32 S /  &
+        603            C33 C34 S / C33 O35 D / C34 C36 S / C36 C37 S /  &
+        604            C37 C38 S / C38 C39 S / C39 C40 S / C40 C41 S /  &
+        605            C41 C42 S / C42 C43 D / C43 C44 S / C44 C45 S /  &
+        606            C45 C46 S / C46 C47 S / C32 C48 S / C48 C49 S /  &
+        607            C47 C50 S / C50 C51 S / C51 C52 S / C52 C53 S /  &
+        608            C49 C54 S / C54 C55 S / C1 C56 S / C56 C57 S /  &
+        609            C57 C58 S / C58 C59 S
+        610
+        611    PROP-DATA
+        612        PROP-LIST ATOMNO / NOATOM
+        613        PVAL PPO 8 6 1 / 6.0 53.0 100.0
+        614
+        615    STRUCTURES
+        616        STRUCTURES PPP O1 C2 S / O1 C3 S / C2 C20 S / C3  &
+        617            O4 D / C3 C5 S / C5 C6 S / C6 C7 S / C7 C8  &
+        618            S / C8 C9 S / C9 C10 S / C10 C11 S / C11 C12  &
+        619            S / C12 C13 S / C13 C14 S / C14 C15 S / C15  &
+        620            C16 S / C16 C17 S / C17 C18 S / C18 C19 S /  &
+        621            C20 C21 S / C20 O22 S / C21 O23 S / O22 C24 S /  &
+        622            O23 C41 S / C24 C25 S / C24 O26 D / C25 C27 S /  &
+        623            C27 C28 S / C28 C29 S / C29 C30 S / C30 C31 S /  &
+        624            C31 C32 S / C32 C33 S / C33 C34 S / C34 C35 S /  &
+        625            C35 C36 S / C36 C37 S / C37 C38 S / C38 C39 S /  &
+        626            C39 C40 S / C41 C42 S / C41 O43 D / C42 C44 S /  &
+        627            C44 C45 S / C45 C46 S / C46 C47 S / C47 C48 S /  &
+        628            C48 C49 S / C49 C50 S / C50 C51 S / C51 C52 S /  &
+        629            C52 C53 S / C53 C54 S / C54 C55 S / C55 C56 S /  &
+        630            C56 C57 S
+        631
+        632    PROP-DATA
+        633        PROP-LIST ATOMNO / NOATOM
+        634        PVAL PPP 6 8 1 / 51.0 6.0 98.0
+        635
+        636    STRUCTURES
+        637        STRUCTURES PPS O1 C2 S / O1 C3 S / C2 C16 S / C3  &
+        638            O4 D / C3 C5 S / C5 C6 S / C6 C7 S / C7 C8  &
+        639            S / C8 C9 S / C9 C10 S / C10 C11 S / C11 C12  &
+        640            S / C12 C13 S / C13 C14 S / C14 C15 S / C16  &
+        641            C17 S / C16 O18 S / C17 O19 S / O18 C20 S /  &
+        642            O19 C37 S / C20 C21 S / C20 O22 D / C21 C23 S /  &
+        643            C23 C24 S / C24 C25 S / C25 C26 S / C26 C27 S /  &
+        644            C27 C28 S / C28 C29 S / C29 C30 S / C30 C31 S /  &
+        645            C31 C32 S / C32 C33 S / C33 C34 S / C34 C35 S /  &
+        646            C35 C36 S / C37 C38 S / C37 O39 D / C38 C40 S /  &
+        647            C40 C41 S / C41 C42 S / C42 C43 S / C43 C44 S /  &
+        648            C44 C45 S / C45 C46 S / C46 C47 S / C47 C48 S /  &
+        649            C48 C49 S / C49 C50 S / C50 C51 S / C51 C52 S /  &
+        650            C52 C53 S / C15 C54 S / C54 C55 S / C55 C56 S /  &
+        651            C56 C57 S / C57 C58 S / C58 C59 S
+        652
+        653    PROP-DATA
+        654        PROP-LIST ATOMNO / NOATOM
+        655        PVAL PPS 8 6 1 / 6.0 53.0 102.0
+        656
+        657    STRUCTURES
+        658        STRUCTURES PS O1 C2 S / C2 C3 S / C2 C4 S / C3 O5  &
+        659            S / C4 O6 S / O5 C7 S / O6 C8 S / C7 C9 S /  &
+        660            C7 O10 D / C8 C11 S / C8 O12 D / C9 C13 S /  &
+        661            C11 C14 S / C13 C15 S / C14 C16 S / C15 C17 S /  &
+        662            C16 C18 S / C17 C19 S / C18 C20 S / C19 C21 S /  &
+        663            C20 C22 S / C21 C23 S / C22 C24 S / C23 C25 S /  &
+        664            C24 C26 S / C25 C27 S / C26 C28 S / C27 C29 S /  &
+        665            C28 C30 S / C29 C31 S / C30 C32 S / C32 C33 S /  &
+        666            C33 C34 S / C34 C35 S / C35 C36 S / C31 C37 S /  &
+        667            C37 C38 S / C38 C39 S / C39 C40 S / C40 C41 S /  &
+        668            C41 C42 S
+        669
+        670    PROP-DATA
+        671        PROP-LIST ATOMNO / NOATOM
+        672        PVAL PS 6 8 1 / 37. 5. 72.
+        673
+        674    PROP-DATA PURE-1
+        675        IN-UNITS MET DENSITY='kg/cum' ENERGY=kJ ENTHALPY='J/kmol'  &
+        676            ENTROPY='J/kmol-K' VOLUME-FLOW='cum/hr' ENTHALPY-FLO=kW  &
+        677            FORCE=Newton MOLE-HEAT-CA='kJ/kmol-K'  &
+        678            HEAT-TRANS-C='kW/sqm-K' PRESSURE=bar TEMPERATURE=C  &
+        679            THERMAL-COND='kW/m-K' VOLUME=cum DELTA-T=C HEAD=meter  &
+        680            MOLE-DENSITY='kmol/cum' MASS-DENSITY='kg/cum'  &
+        681            MOLE-ENTHALP='kJ/kmol' MASS-ENTHALP='kJ/kg'  &
+        682            MOLE-ENTROPY='kJ/kmol-K' MASS-ENTROPY='kJ/kg-K'  &
+        683            MOLE-VOLUME='cum/kmol' MASS-HEAT-CA='kJ/kg-K' UA='kJ/sec-K'  &
+        684            WORK=kJ HEAT=kJ MOLE-CONC='mol/l'  &
+        685            MASS-TRANS-C='kg/s-sqm-kg/cum' PDROP=bar  &
+        686            VOL-HEAT-CAP='kJ/cum-K' HEAT-FLUX='Watt/m'  &
+        687            VFLOW-LENGTH='sqm/hr' INVERSE-HT-C='sqm-K/kW'  &
+        688            VOL-ENTHALPY='kJ/cum' MASS-VOLUME='cum/kg'
+        689        PROP-LIST MW
+        690        PVAL NAOH 39.997110
+        691        PVAL H3PO4 97.995180
+        692        PVAL NA3PO4 163.940670
+        693
+        694    PROP-DATA CPIG-1
+        695        IN-UNITS SI MOLE-HEAT-CA='cal/mol-K' TEMPERATURE=C  &
+        696            SHORT-LENGTH=mm
+        697        PROP-LIST CPIG
+        698        PVAL METHY-LI 96.12198434 .2909333058 -1.7622022E-4  &
+        699            3.19481286E-8 0.0 0.0 6.850000000 826.8500000  &
+        700            8.605426579 .0191025689 1.500000000
+        701
+        702    PROP-DATA PLXANT-1
+        703        IN-UNITS SI PRESSURE=bar TEMPERATURE=C PDROP='N/sqm'  &
+        704            SHORT-LENGTH=mm
+        705        PROP-LIST PLXANT
+        706        PVAL NAOH -1.000000E+20 0.0 273.1500000 0.0 0.0 0.0 0.0  &
+        707            -273.1500000 1726.850000
+        708        PVAL H3PO4 -31.51292546 0.0 273.1500000 0.0 0.0 0.0 0.0  &
+        709            -.1500000000 199.8500000
+        710        PVAL NA3PO4 -1E20 0 273.15
+        711
+        712    PROP-DATA NRTL-1
+        713        IN-UNITS MET DENSITY='kg/cum' ENERGY=kJ ENTHALPY='J/kmol'  &
+        714            ENTROPY='J/kmol-K' VOLUME-FLOW='cum/hr' ENTHALPY-FLO=kW  &
+        715            FORCE=Newton MOLE-HEAT-CA='kJ/kmol-K'  &
+        716            HEAT-TRANS-C='kW/sqm-K' PRESSURE=bar TEMPERATURE=C  &
+        717            THERMAL-COND='kW/m-K' VOLUME=cum DELTA-T=C HEAD=meter  &
+        718            MOLE-DENSITY='kmol/cum' MASS-DENSITY='kg/cum'  &
+        719            MOLE-ENTHALP='kJ/kmol' MASS-ENTHALP='kJ/kg'  &
+        720            MOLE-ENTROPY='kJ/kmol-K' MASS-ENTROPY='kJ/kg-K'  &
+        721            MOLE-VOLUME='cum/kmol' MASS-HEAT-CA='kJ/kg-K' UA='kJ/sec-K'  &
+        722            WORK=kJ HEAT=kJ MOLE-CONC='mol/l'  &
+        723            MASS-TRANS-C='kg/s-sqm-kg/cum' PDROP=bar  &
+        724            VOL-HEAT-CAP='kJ/cum-K' HEAT-FLUX='Watt/m'  &
+        725            VFLOW-LENGTH='sqm/hr' INVERSE-HT-C='sqm-K/kW'  &
+        726            VOL-ENTHALPY='kJ/cum' MASS-VOLUME='cum/kg'
+        727        PROP-LIST NRTL
+        728        BPVAL METHANOL GLYCEROL 0.0 547.83010 .30 0.0 0.0 0.0  &
+        729            25.0 62.50
+        730        BPVAL GLYCEROL METHANOL 0.0 -218.52170 .30 0.0 0.0 0.0  &
+        731            25.0 62.50
+        732        BPVAL METHANOL NAOH -.6930 172.98710 .30 0.0 0.0 0.0  &
+        733            24.990 100.0
+        734        BPVAL NAOH METHANOL 2.73220 -617.26870 .30 0.0 0.0 0.0  &
+        735            24.990 100.0
+        736        BPVAL METHANOL WATER -.6930 172.98710 .30 0.0 0.0 0.0  &
+        737            24.990 100.0
+        738        BPVAL WATER METHANOL 2.73220 -617.26870 .30 0.0 0.0 0.0  &
+        739            24.990 100.0
+        740        BPVAL METHANOL H3PO4 -.6930 172.98710 .30 0.0 0.0 0.0  &
+        741            24.990 100.0
+        742        BPVAL H3PO4 METHANOL 2.73220 -617.26870 .30 0.0 0.0 0.0  &
+        743            24.990 100.0
+        744        BPVAL METHANOL NA3PO4 -.6930 172.98710 .30 0.0 0.0 0.0  &
+        745            24.990 100.0
+        746        BPVAL NA3PO4 METHANOL 2.73220 -617.26870 .30 0.0 0.0 0.0  &
+        747            24.990 100.0
+        748        BPVAL GLYCEROL NAOH -.73180 170.91670 .30 0.0 0.0 0.0  &
+        749            25.0 290.0
+        750        BPVAL NAOH GLYCEROL -1.25150 272.60750 .30 0.0 0.0 0.0  &
+        751            25.0 290.0
+        752        BPVAL GLYCEROL WATER -.73180 170.91670 .30 0.0 0.0 0.0  &
+        753            25.0 290.0
+        754        BPVAL WATER GLYCEROL -1.25150 272.60750 .30 0.0 0.0 0.0  &
+        755            25.0 290.0
+        756        BPVAL GLYCEROL H3PO4 -.73180 170.91670 .30 0.0 0.0 0.0  &
+        757            25.0 290.0
+        758        BPVAL H3PO4 GLYCEROL -1.25150 272.60750 .30 0.0 0.0 0.0  &
+        759            25.0 290.0
+        760        BPVAL GLYCEROL NA3PO4 -.73180 170.91670 .30 0.0 0.0 0.0  &
+        761            25.0 290.0
+        762        BPVAL NA3PO4 GLYCEROL -1.25150 272.60750 .30 0.0 0.0 0.0  &
+        763            25.0 290.0
+        764
+        765    PROP-SET PS-2 RHOMX UNITS='kg/cum' SUBSTREAM=MIXED PHASE=L  &
+        766            TEMP=288.1500000
+        767
+        768    STREAM EST1
+        769        SUBSTREAM MIXED TEMP=332.3642708 PRES=20000.00000
+        770        MOLE-FLOW METHANOL 6.64092786E-5 / OOO 2.74519206E-7 /  &
+        771            MMM 2.62845694E-8 / METHYL-O 3.74076964E-4 / GLYCEROL  &
+        772            3.52417339E-4 / NAOH 6.94494475E-5 / WATER  &
+        773            6.16763067E-4 / PPP 4.35030147E-7 / METHYL-P  &
+        774            5.34055114E-4 / PPS 7.73181611E-8 / PPO 1.89543885E-6 /  &
+        775            POS 2.89403892E-7 / MMP 1.05038553E-7 / PPLI  &
+        776            5.59154894E-7 / POO 1.43516654E-6 / PLIO 3.53368583E-7 / &
+        777            OOS 1.26602419E-7 / OOLI 5.58478333E-8 / MPLI  &
+        778            1.29977283E-7 / METHYL-M 2.59903553E-5 / METHYL-S  &
+        779            2.78403586E-5 / METHY-LI 7.53939292E-5 / 1-M  &
+        780            3.76158342E-7 / 1-P 5.95796556E-6 / 1-S 4.04247581E-7 /  &
+        781            1-O 5.45477292E-6 / 1-LI 1.05880392E-6 / MM  &
+        782            1.16876583E-8 / PP 6.12508228E-7 / OO 3.47164056E-7 /  &
+        783            PO 9.79198117E-7 / PLI 1.95388344E-7 / MP  &
+        784            5.92565694E-8 / PS 6.46697778E-8 / OS 6.20945389E-8 /  &
+        785            LIO 1.09948961E-7 / MLI 1.34756778E-8
+        786
+        787    STREAM H3PO4
+        788        SUBSTREAM MIXED TEMP=293.1500000 PRES=1.10000000E+5  &
+        789            MASS-FLOW=.0138888888
+        790        MASS-FRAC WATER .80 / H3PO4 .20
+        791
+        792    STREAM MEOH
+        793        SUBSTREAM MIXED TEMP=298.1500000 PRES=1.00000000E+5  &
+        794            MASS-FLOW=.0325555555
+        795        MASS-FRAC METHANOL 1.0
+        796
+        797    STREAM MEOHREC
+        798        SUBSTREAM MIXED TEMP=301.9539786 PRES=20000.00000
+        799        MASS-FLOW METHANOL .0333378421 / OOO 3.9104806E-37 / MMM  &
+        800            1.1696547E-31 / METHYL-O 1.7955783E-14 / GLYCEROL  &
+        801            2.4897975E-18 / NAOH 1.2617906E-63 / WATER  &
+        802            6.69259508E-4 / PPP 4.4396861E-33 / METHYL-P  &
+        803            8.2122500E-12 / PPS 6.2769667E-34 / PPO 6.8098444E-33 /  &
+        804            POS 8.2868778E-34 / MMP 6.0638889E-32 / PPLI  &
+        805            9.1602556E-34 / POO 1.8547672E-33 / PLIO 2.1186192E-34 / &
+        806            OOS 1.3064722E-34 / OOLI 1.2512439E-35 / MPLI  &
+        807            1.6043967E-33 / METHYL-M 1.8384331E-11 / METHYL-S  &
+        808            1.1866722E-14 / METHY-LI 2.6279353E-15 / 1-M  &
+        809            9.1822667E-26 / 1-P 1.0418467E-25 / 1-S 3.1669250E-27 /  &
+        810            1-O 2.3479475E-26 / 1-LI 2.6308542E-27 / MM  &
+        811            1.7509119E-30 / PP 1.1082122E-30 / OO 6.5429167E-32 /  &
+        812            PO 5.6302944E-31 / PLI 5.5529139E-32 / MP  &
+        813            9.6243222E-31 / PS 7.8338000E-32 / OS 2.4069758E-32 /  &
+        814            LIO 1.0466281E-32 / MLI 3.4720528E-32
+        815
+        816    STREAM NAOH
+        817        SUBSTREAM MIXED TEMP=298.1500000 PRES=1.00000000E+5  &
+        818            MASS-FLOW=.0138888888 FREE-WATER=NO NPHASE=2 PHASE=V
+        819        MASS-FRAC NAOH .20 / WATER .80
+        820
+        821    STREAM OIL
+        822        SUBSTREAM MIXED TEMP=298.1500000 PRES=1.00000000E+5  &
+        823            MASS-FLOW=.2916666667
+        824        MASS-FRAC OOO .0440 / MMM .00420 / PPP .05510 / PPS  &
+        825            .01060 / PPO .29620 / POS .0490 / MMP .0170 /  &
+        826            PPLI .09230 / POO .23260 / PLIO .09680 / OOS  &
+        827            .02240 / OOLI .00580 / MPLI .0220 / PP .0520
+        828
+        829    STREAM WATER
+        830        SUBSTREAM MIXED TEMP=298.1500000 PRES=1.10000000E+5  &
+        831            MASS-FLOW=.0138888888
+        832        MASS-FRAC WATER 1.0
+        833
+        834    BLOCK B3 MIXER
+        835        PARAM NPHASE=2
+        836        BLOCK-OPTION FREE-WATER=NO
+        837
+        838    BLOCK MIXER1 MIXER
+        839        PARAM NPHASE=2
+        840        BLOCK-OPTION FREE-WATER=NO
+        841
+        842    BLOCK MIXER2 MIXER
+        843        PARAM
+        844
+        845    BLOCK FILTER SEP
+        846        FRAC STREAM=SOLIDS SUBSTREAM=MIXED COMPS=METHANOL OOO  &
+        847            METHYL-O GLYCEROL NAOH WATER H3PO4 NA3PO4 FRACS=0.0  &
+        848            0.0 0.0 0.0 1.0 0.0 1.0 1.0
+        849
+        850    BLOCK B2 HEATER
+        851        PARAM TEMP=298.15 PRES=0.0 DPPARMOPT=NO
+        852
+        853    BLOCK HX1 HEATER
+        854        PARAM TEMP=353.57444612 PRES=0.0 NPHASE=2 DPPARMOPT=NO
+        855        BLOCK-OPTION FREE-WATER=NO
+        856
+        857    BLOCK HX2 HEATER
+        858        PARAM TEMP=323.95315551 PRES=0.0 DPPARMOPT=NO
+        859
+        860    BLOCK ESTCOL RADFRAC
+        861        PARAM NSTAGE=7 ALGORITHM=STANDARD MAXOL=25 DAMPING=NONE
+        862        PARAM2
+        863        COL-CONFIG CONDENSER=PARTIAL-V-L
+        864        FEEDS EST4 4
+        865        PRODUCTS MEOHWAT 1 V / FAME 1 L / OILREC 7 L
+        866        P-SPEC 1 10000.00000
+        867        COL-SPECS DP-COL=10000.00000 MASS-B=0.01209614016  &
+        868            MASS-RR=3.8243689006 T1=421.4500000
+        869        UTILITIES COND-UTIL=CW REB-UTIL=FH
+        870
+        871    BLOCK GLYCRCOL RADFRAC
+        872        PARAM NSTAGE=6 ALGORITHM=STANDARD MAXOL=25 NPHASE=3  &
+        873            DAMPING=NONE
+        874        PARAM2
+        875        COL-CONFIG CONDENSER=TOTAL
+        876        FEEDS AQU3 5
+        877        PRODUCTS WATMEOH 1 L / GLYCEROL 6 L
+        878        P-SPEC 1 40000.00000
+        879        COL-SPECS DP-COL=10000.00000 MASS-B=0.01694065534  &
+        880            MASS-RR=2.1540988379
+        881        L2-COMPS METHYL-O
+        882        L2-STAGES 1 6
+        883        BLOCK-OPTION FREE-WATER=NO
+        884
+        885    BLOCK MEOHCOL RADFRAC
+        886        PARAM NSTAGE=9 ALGORITHM=STANDARD MAXOL=25 NPHASE=3  &
+        887            DAMPING=NONE
+        888        PARAM2
+        889        COL-CONFIG CONDENSER=TOTAL
+        890        FEEDS REACOUT 3
+        891        PRODUCTS MEOHREC 1 L / EST1 9 L
+        892        P-SPEC 1 20000.00000
+        893        COL-SPECS MASS-D=0.04195591224 MASS-RR=2.5138967877
+        894        L2-COMPS OOO
+        895        L2-STAGES 1 9
+        896        BLOCK-OPTION FREE-WATER=NO
+        897
+        898    BLOCK WASHCOL EXTRACT
+        899        PARAM NSTAGE=9
+        900        FEEDS WATER 1 / EST3 9
+        901        PRODUCTS EST4 1 L2 / AQU1 9 L1
+        902        P-SPEC 1 1.00000000E+5
+        903        L1-COMPS GLYCEROL
+        904        L2-COMPS METHYL-O
+        905        T-EST 1 331.2500000
+        906        X1-EST 1 METHANOL 0.005479 / 1 METHYL-O 3.922E-10 / 1  &
+        907            GLYCEROL 9.906E-11 / 1 NAOH 2.203E-07 / 1 WATER  &
+        908            0.9945 / 1 METHYL-P 2.243E-09 / 1 METHYL-M 1.098E-09 / &
+        909            1 METHYL-S 1.319E-11 / 1 METHY-LI 1.898E-10 / 1 1-M  &
+        910            7.333E-10 / 1 1-P 1.239E-09 / 1 1-S 8.323E-12 / 1  &
+        911            1-O 2.509E-10 / 1 1-LI 2.658E-11
+        912        X2-EST 1 METHANOL 0.002959 / 1 METHYL-O 0.3436 / 1  &
+        913            GLYCEROL 1.218E-12 / 1 NAOH 1.214E-08 / 1 WATER  &
+        914            0.05478 / 1 METHYL-P 0.4576 / 1 METHYL-M 0.02222 /  &
+        915            1 METHYL-S 0.02734 / 1 METHY-LI 0.07034 / 1 1-M  &
+        916            0.000342 / 1 1-P 0.005935 / 1 1-S 0.000412 / 1  &
+        917            1-O 0.005253 / 1 1-LI 0.001034 / 1 MM 1.111E-05 /  &
+        918            1 PP 0.0006151 / 1 OO 0.0003604 / 1 PO 0.0009929 /  &
+        919            1 PLI 0.0001994 / 1 MP 5.809E-05 / 1 PS 6.893E-05 /  &
+        920            1 OS 6.584E-05 / 1 LIO 0.0001177 / 1 MLI 1.332E-05 / &
+        921            1 OOO 0.000272 / 1 MMM 2.499E-05 / 1 PPP 0.0004267 / &
+        922            1 PPS 7.747E-05 / 1 PPO 0.001841 / 1 POS 0.0002824 / &
+        923            1 MMP 0.0001 / 1 PPLI 0.00054 / 1 POO 0.001402 /  &
+        924            1 PLIO 0.0003453 / 1 OOS 0.0001237 / 1 OOLI  &
+        925            5.956E-05 / 1 MPLI 0.0001243
+        926
+        927    BLOCK NEUTR RSTOIC
+        928        PARAM TEMP=298.85357796 PRES=1.10000000E+5
+        929        STOIC 1 MIXED NAOH -3.0 / H3PO4 -1.0 / NA3PO4 1.0 /  &
+        930            WATER 3.0
+        931        CONV 1 MIXED NAOH 1.0
+        932
+        933    BLOCK REACTOR RCSTR
+        934        PARAM TEMP=353.57444612 PRES=4.00000000E+5  &
+        935            RES-TIME=7565.9429305
+        936        CONVERGENCE SOLVER=NEWTON
+        937        REACTIONS RXN-IDS=PALM-OIL
+        938        PARAM-MSSTR VAPOR-INLET=NO
+        939
+        940    BLOCK PUMP1 PUMP
+        941        PARAM PRES=4.00000000E+5
+        942
+        943    BLOCK PUMP2 PUMP
+        944        PARAM PRES=4.00000000E+5
+        945
+        946    BLOCK PUMP3 PUMP
+        947        PARAM PRES=1.10000000E+5
+        948
+        949    UTILITY CW GENERAL
+        950        DESCRIPTION 'Cooling Water, Inlet Temp=20 C, Outlet Temp=25 C'
+        951        COST ENERGY-PRICE=2.1200000E-10
+        952        PARAM UTILITY-TYPE=WATER PRES=1.01325000E+5  &
+        953            PRES-OUT=1.01325000E+5 TIN=293.1500000 TOUT=298.1500000  &
+        954            CALOPT=FLASH MIN-TAPP=5.000000000 CALCCO2=NO  &
+        955            HTC=3750.000000
+        956
+        957    UTILITY FH GENERAL
+        958        DESCRIPTION  &
+        959            'Fired Heater, Inlet Temp=1000 C, Outlet Temp=400 C'
+        960        COST ENERGY-PRICE=4.25000000E-9
+        961        PARAM UTILITY-TYPE=GENERAL COOLING-VALU=6.00000000E+5  &
+        962            TIN=1273.150000 TOUT=673.1500000 MIN-TAPP=25.00000000  &
+        963            CALCCO2=NO HTC=111.0000000
+        964
+        965    DESIGN-SPEC MEOHCONC
+        966        DEFINE XMEOH MASS-FRAC STREAM=REACOUT SUBSTREAM=MIXED  &
+        967            COMPONENT=METHANOL
+        968        SPEC "XMEOH" TO "0.092"
+        969        TOL-SPEC "0.092*1.0E-4"
+        970        VARY STREAM-VAR STREAM=MEOH SUBSTREAM=MIXED  &
+        971            VARIABLE=MASS-FLOW UOM="kg/hr"
+        972        LIMITS "10" "1000"
+        973
+        974    EO-CONV-OPTI
+        975
+        976    CALCULATOR PO3FLOW
+        977        DEFINE FNAOH MOLE-FLOW STREAM=AQU1 SUBSTREAM=MIXED  &
+        978            COMPONENT=NAOH UOM="kmol/hr"
+        979        DEFINE ACIDM2 STREAM-VAR STREAM=H3PO4 SUBSTREAM=MIXED  &
+        980            VARIABLE=MASS-FLOW UOM="kg/hr"
+        981    F     ACID = FNAOH / 3.0
+        982    F     ACIDM = ACID * 97.99518
+        983    F     ACIDM2 = 1.0001*(ACIDM * 5.0)
+        984        READ-VARS FNAOH
+        985        WRITE-VARS ACIDM2
+        986
+        987    CONV-OPTIONS
+        988        PARAM CHECKSEQ=NO
+        989
+        990    CONVERGENCE C-1 BROYDEN
+        991        TEAR MEOHREC / EST1
+        992        SPEC MEOHCONC
+        993
+        994    STREAM-REPOR MOLEFLOW MASSFLOW MASSFRAC PROPERTIES=PS-2
+        995
+        996    PROPERTY-REP PCES
+        997
+        998    REACTIONS PALM-OIL POWERLAW
+        999        REAC-DATA 1 CBASIS=MOLARITY
+       1000        REAC-DATA 2 CBASIS=MOLARITY
+       1001        REAC-DATA 3 CBASIS=MOLARITY
+       1002        REAC-DATA 4
+       1003        REAC-DATA 5
+       1004        REAC-DATA 6
+       1005        REAC-DATA 7 KINETIC
+       1006        REAC-DATA 8 KINETIC
+       1007        REAC-DATA 9 KINETIC
+       1008        REAC-DATA 10 KINETIC
+       1009        REAC-DATA 11 KINETIC
+       1010        REAC-DATA 12 KINETIC
+       1011        REAC-DATA 13 KINETIC
+       1012        REAC-DATA 14 KINETIC
+       1013        REAC-DATA 15 KINETIC
+       1014        REAC-DATA 16 KINETIC
+       1015        REAC-DATA 17 KINETIC
+       1016        REAC-DATA 18 KINETIC
+       1017        REAC-DATA 19 KINETIC
+       1018        REAC-DATA 20 KINETIC
+       1019        REAC-DATA 21 KINETIC
+       1020        REAC-DATA 22 KINETIC
+       1021        REAC-DATA 23 KINETIC
+       1022        REAC-DATA 24 KINETIC
+       1023        REAC-DATA 25 KINETIC
+       1024        REAC-DATA 26 KINETIC
+       1025        REAC-DATA 27 KINETIC
+       1026        REAC-DATA 28 KINETIC
+       1027        REAC-DATA 29 KINETIC
+       1028        REAC-DATA 30 KINETIC
+       1029        REAC-DATA 31 KINETIC
+       1030        REAC-DATA 32 KINETIC
+       1031        REAC-DATA 33 KINETIC
+       1032        REAC-DATA 34 KINETIC
+       1033        REAC-DATA 35 KINETIC
+       1034        REAC-DATA 36 KINETIC
+       1035        REAC-DATA 37 KINETIC
+       1036        REAC-DATA 38 KINETIC
+       1037        REAC-DATA 39 KINETIC
+       1038        REAC-DATA 40 KINETIC
+       1039        REAC-DATA 41 KINETIC
+       1040        REAC-DATA 42 KINETIC
+       1041        REAC-DATA 43 KINETIC
+       1042        REAC-DATA 44 KINETIC
+       1043        REAC-DATA 45 KINETIC
+       1044        REAC-DATA 46 KINETIC
+       1045        REAC-DATA 47 KINETIC
+       1046        REAC-DATA 48 KINETIC
+       1047        REAC-DATA 49 KINETIC
+       1048        REAC-DATA 50 KINETIC
+       1049        REAC-DATA 51 KINETIC
+       1050        REAC-DATA 52 KINETIC
+       1051        REAC-DATA 53 KINETIC
+       1052        REAC-DATA 54 KINETIC
+       1053        REAC-DATA 55 KINETIC
+       1054        REAC-DATA 56 KINETIC
+       1055        REAC-DATA 57 KINETIC
+       1056        REAC-DATA 58 KINETIC
+       1057        REAC-DATA 59 KINETIC
+       1058        REAC-DATA 60 KINETIC
+       1059        REAC-DATA 61 KINETIC
+       1060        REAC-DATA 62 KINETIC
+       1061        REAC-DATA 63 KINETIC
+       1062        REAC-DATA 64 KINETIC
+       1063        REAC-DATA 65 KINETIC
+       1064        REAC-DATA 66 KINETIC
+       1065        REAC-DATA 67 KINETIC
+       1066        REAC-DATA 68 KINETIC
+       1067        REAC-DATA 69 KINETIC
+       1068        REAC-DATA 70 KINETIC
+       1069        REAC-DATA 71 KINETIC
+       1070        REAC-DATA 72 KINETIC
+       1071        REAC-DATA 73 KINETIC
+       1072        REAC-DATA 74 KINETIC
+       1073        REAC-DATA 75 KINETIC
+       1074        REAC-DATA 76 KINETIC
+       1075        REAC-DATA 77 KINETIC
+       1076        REAC-DATA 78 KINETIC
+       1077        REAC-DATA 79 KINETIC
+       1078        REAC-DATA 80 KINETIC
+       1079        REAC-DATA 81 KINETIC
+       1080        REAC-DATA 82 KINETIC
+       1081        REAC-DATA 83 KINETIC
+       1082        REAC-DATA 84 KINETIC
+       1083        REAC-DATA 85 KINETIC
+       1084        REAC-DATA 86 KINETIC
+       1085        REAC-DATA 87 KINETIC
+       1086        REAC-DATA 88 KINETIC
+       1087        REAC-DATA 89 KINETIC
+       1088        REAC-DATA 90 KINETIC
+       1089        REAC-DATA 91 KINETIC
+       1090        REAC-DATA 92 KINETIC
+       1091        REAC-DATA 93 KINETIC
+       1092        REAC-DATA 94 KINETIC
+       1093        REAC-DATA 95 KINETIC
+       1094        REAC-DATA 96 KINETIC
+       1095        RATE-CON 1 PRE-EXP=.0231107550 ACT-ENERGY=5.65218000E+7  &
+       1096            T-REF=323.1500000
+       1097        RATE-CON 2 PRE-EXP=.0018666670 ACT-ENERGY=4.31240400E+7  &
+       1098            T-REF=323.1500000
+       1099        RATE-CON 3 PRE-EXP=.106592460 ACT-ENERGY=7.28503200E+7  &
+       1100            T-REF=323.1500000
+       1101        RATE-CON 4 PRE-EXP=.0022166670 ACT-ENERGY=6.78261600E+7  &
+       1102            T-REF=323.1500000
+       1103        RATE-CON 5 PRE-EXP=.0575410620 ACT-ENERGY=2.59581600E+7  &
+       1104            T-REF=323.1500000
+       1105        RATE-CON 6 PRE-EXP=.0002666670 ACT-ENERGY=4.98229200E+7  &
+       1106            T-REF=323.1500000
+       1107        RATE-CON 7 PRE-EXP=.0231107550 ACT-ENERGY=5.65218000E+7  &
+       1108            T-REF=323.1500000
+       1109        RATE-CON 8 PRE-EXP=.0018666670 ACT-ENERGY=4.31240400E+7  &
+       1110            T-REF=323.1500000
+       1111        RATE-CON 9 PRE-EXP=.106592460 ACT-ENERGY=7.28503200E+7  &
+       1112            T-REF=323.1500000
+       1113        RATE-CON 10 PRE-EXP=.0022166670 ACT-ENERGY=6.78261600E+7  &
+       1114            T-REF=323.1500000
+       1115        RATE-CON 11 PRE-EXP=.0575410620 ACT-ENERGY=2.59581600E+7  &
+       1116            T-REF=323.1500000
+       1117        RATE-CON 12 PRE-EXP=.0002666670 ACT-ENERGY=4.98229200E+7  &
+       1118            T-REF=323.1500000
+       1119        RATE-CON 13 PRE-EXP=.0231107550 ACT-ENERGY=5.65218000E+7  &
+       1120            T-REF=323.1500000
+       1121        RATE-CON 14 PRE-EXP=.0018666670 ACT-ENERGY=4.31240400E+7  &
+       1122            T-REF=323.1500000
+       1123        RATE-CON 15 PRE-EXP=.106592460 ACT-ENERGY=7.28503200E+7  &
+       1124            T-REF=323.1500000
+       1125        RATE-CON 16 PRE-EXP=.0022166670 ACT-ENERGY=6.78261600E+7  &
+       1126            T-REF=323.1500000
+       1127        RATE-CON 17 PRE-EXP=.0575410620 ACT-ENERGY=2.59581600E+7  &
+       1128            T-REF=323.1500000
+       1129        RATE-CON 18 PRE-EXP=.0002666670 ACT-ENERGY=4.98229200E+7  &
+       1130            T-REF=323.1500000
+       1131        RATE-CON 19 PRE-EXP=0.0077 ACT-ENERGY=5.65218000E+7  &
+       1132            T-REF=323.1500000
+       1133        RATE-CON 20 PRE-EXP=.0018666670 ACT-ENERGY=4.31240400E+7  &
+       1134            T-REF=323.1500000
+       1135        RATE-CON 21 PRE-EXP=0.0154 ACT-ENERGY=5.65218000E+7  &
+       1136            T-REF=323.1500000
+       1137        RATE-CON 22 PRE-EXP=.0018666670 ACT-ENERGY=4.31240400E+7  &
+       1138            T-REF=323.1500000
+       1139        RATE-CON 23 PRE-EXP=0.0533 ACT-ENERGY=7.28503200E+7  &
+       1140            T-REF=323.1500000
+       1141        RATE-CON 24 PRE-EXP=.0022166670 ACT-ENERGY=6.78261600E+7  &
+       1142            T-REF=323.1500000
+       1143        RATE-CON 25 PRE-EXP=.0575410620 ACT-ENERGY=2.59581600E+7  &
+       1144            T-REF=323.1500000
+       1145        RATE-CON 26 PRE-EXP=.0002666670 ACT-ENERGY=4.98229200E+7  &
+       1146            T-REF=323.1500000
+       1147        RATE-CON 27 PRE-EXP=0.0533 ACT-ENERGY=7.28503200E+7  &
+       1148            T-REF=323.1500000
+       1149        RATE-CON 28 PRE-EXP=.0022166670 ACT-ENERGY=6.78261600E+7  &
+       1150            T-REF=323.1500000
+       1151        RATE-CON 29 PRE-EXP=0.0077 ACT-ENERGY=5.65218000E+7  &
+       1152            T-REF=323.1500000
+       1153        RATE-CON 30 PRE-EXP=.0018666670 ACT-ENERGY=4.31240400E+7  &
+       1154            T-REF=323.1500000
+       1155        RATE-CON 31 PRE-EXP=0.0154 ACT-ENERGY=5.65218000E+7  &
+       1156            T-REF=323.1500000
+       1157        RATE-CON 32 PRE-EXP=.0018666670 ACT-ENERGY=4.31240400E+7  &
+       1158            T-REF=323.1500000
+       1159        RATE-CON 33 PRE-EXP=0.0533 ACT-ENERGY=7.28503200E+7  &
+       1160            T-REF=323.1500000
+       1161        RATE-CON 34 PRE-EXP=.0022166670 ACT-ENERGY=6.78261600E+7  &
+       1162            T-REF=323.1500000
+       1163        RATE-CON 35 PRE-EXP=0.0533 ACT-ENERGY=7.28503200E+7  &
+       1164            T-REF=323.1500000
+       1165        RATE-CON 36 PRE-EXP=.0022166670 ACT-ENERGY=6.78261600E+7  &
+       1166            T-REF=323.1500000
+       1167        RATE-CON 37 PRE-EXP=0.0077 ACT-ENERGY=5.65218000E+7  &
+       1168            T-REF=323.1500000
+       1169        RATE-CON 38 PRE-EXP=.0018666670 ACT-ENERGY=4.31240400E+7  &
+       1170            T-REF=323.1500000
+       1171        RATE-CON 39 PRE-EXP=0.0154 ACT-ENERGY=5.65218000E+7  &
+       1172            T-REF=323.1500000
+       1173        RATE-CON 40 PRE-EXP=.0018666670 ACT-ENERGY=4.31240400E+7  &
+       1174            T-REF=323.1500000
+       1175        RATE-CON 41 PRE-EXP=0.0533 ACT-ENERGY=7.28503200E+7  &
+       1176            T-REF=323.1500000
+       1177        RATE-CON 42 PRE-EXP=.0022166670 ACT-ENERGY=6.78261600E+7  &
+       1178            T-REF=323.1500000
+       1179        RATE-CON 43 PRE-EXP=0.0533 ACT-ENERGY=7.28503200E+7  &
+       1180            T-REF=323.1500000
+       1181        RATE-CON 44 PRE-EXP=.0022166670 ACT-ENERGY=6.78261600E+7  &
+       1182            T-REF=323.1500000
+       1183        RATE-CON 45 PRE-EXP=0.0077 ACT-ENERGY=5.65218000E+7  &
+       1184            T-REF=323.1500000
+       1185        RATE-CON 46 PRE-EXP=.0018666670 ACT-ENERGY=4.31240400E+7  &
+       1186            T-REF=323.1500000
+       1187        RATE-CON 47 PRE-EXP=0.0154 ACT-ENERGY=5.65218000E+7  &
+       1188            T-REF=323.1500000
+       1189        RATE-CON 48 PRE-EXP=.0018666670 ACT-ENERGY=4.31240400E+7  &
+       1190            T-REF=323.1500000
+       1191        RATE-CON 49 PRE-EXP=0.0533 ACT-ENERGY=7.28503200E+7  &
+       1192            T-REF=323.1500000
+       1193        RATE-CON 50 PRE-EXP=.0022166670 ACT-ENERGY=6.78261600E+7  &
+       1194            T-REF=323.1500000
+       1195        RATE-CON 51 PRE-EXP=0.0533 ACT-ENERGY=7.28503200E+7  &
+       1196            T-REF=323.1500000
+       1197        RATE-CON 52 PRE-EXP=.0022166670 ACT-ENERGY=6.78261600E+7  &
+       1198            T-REF=323.1500000
+       1199        RATE-CON 53 PRE-EXP=.0575410620 ACT-ENERGY=2.59581600E+7  &
+       1200            T-REF=323.1500000
+       1201        RATE-CON 54 PRE-EXP=.0002666670 ACT-ENERGY=4.98229200E+7  &
+       1202            T-REF=323.1500000
+       1203        RATE-CON 55 PRE-EXP=0.0154 ACT-ENERGY=5.65218000E+7  &
+       1204            T-REF=323.1500000
+       1205        RATE-CON 56 PRE-EXP=.0018666670 ACT-ENERGY=4.31240400E+7  &
+       1206            T-REF=323.1500000
+       1207        RATE-CON 57 PRE-EXP=0.0077 ACT-ENERGY=5.65218000E+7  &
+       1208            T-REF=323.1500000
+       1209        RATE-CON 58 PRE-EXP=.0018666670 ACT-ENERGY=4.31240400E+7  &
+       1210            T-REF=323.1500000
+       1211        RATE-CON 59 PRE-EXP=0.0077 ACT-ENERGY=5.65218000E+7  &
+       1212            T-REF=323.1500000
+       1213        RATE-CON 60 PRE-EXP=.0018666670 ACT-ENERGY=4.31240400E+7  &
+       1214            T-REF=323.1500000
+       1215        RATE-CON 61 PRE-EXP=0.0077 ACT-ENERGY=5.65218000E+7  &
+       1216            T-REF=323.1500000
+       1217        RATE-CON 62 PRE-EXP=.0018666670 ACT-ENERGY=4.31240400E+7  &
+       1218            T-REF=323.1500000
+       1219        RATE-CON 63 PRE-EXP=0.0077 ACT-ENERGY=5.65218000E+7  &
+       1220            T-REF=323.1500000
+       1221        RATE-CON 64 PRE-EXP=.0018666670 ACT-ENERGY=4.31240400E+7  &
+       1222            T-REF=323.1500000
+       1223        RATE-CON 65 PRE-EXP=0.0077 ACT-ENERGY=5.65218000E+7  &
+       1224            T-REF=323.1500000
+       1225        RATE-CON 66 PRE-EXP=.0018666670 ACT-ENERGY=4.31240400E+7  &
+       1226            T-REF=323.1500000
+       1227        RATE-CON 67 PRE-EXP=0.0077 ACT-ENERGY=5.65218000E+7  &
+       1228            T-REF=323.1500000
+       1229        RATE-CON 68 PRE-EXP=.0018666670 ACT-ENERGY=4.31240400E+7  &
+       1230            T-REF=323.1500000
+       1231        RATE-CON 69 PRE-EXP=.0231107550 ACT-ENERGY=5.65218000E+7  &
+       1232            T-REF=323.1500000
+       1233        RATE-CON 70 PRE-EXP=.0018666670 ACT-ENERGY=4.31240400E+7  &
+       1234            T-REF=323.1500000
+       1235        RATE-CON 71 PRE-EXP=0.0533 ACT-ENERGY=7.28503200E+7  &
+       1236            T-REF=323.1500000
+       1237        RATE-CON 72 PRE-EXP=.0022166670 ACT-ENERGY=6.78261600E+7  &
+       1238            T-REF=323.1500000
+       1239        RATE-CON 73 PRE-EXP=0.0533 ACT-ENERGY=7.28503200E+7  &
+       1240            T-REF=323.1500000
+       1241        RATE-CON 74 PRE-EXP=.0022166670 ACT-ENERGY=6.78261600E+7  &
+       1242            T-REF=323.1500000
+       1243        RATE-CON 75 PRE-EXP=0.0077 ACT-ENERGY=5.65218000E+7  &
+       1244            T-REF=323.1500000
+       1245        RATE-CON 76 PRE-EXP=.0018666670 ACT-ENERGY=4.31240400E+7  &
+       1246            T-REF=323.1500000
+       1247        RATE-CON 77 PRE-EXP=0.0154 ACT-ENERGY=5.65218000E+7  &
+       1248            T-REF=323.1500000
+       1249        RATE-CON 78 PRE-EXP=.0018666670 ACT-ENERGY=4.31240400E+7  &
+       1250            T-REF=323.1500000
+       1251        RATE-CON 79 PRE-EXP=0.0533 ACT-ENERGY=7.28503200E+7  &
+       1252            T-REF=323.1500000
+       1253        RATE-CON 80 PRE-EXP=.0022166670 ACT-ENERGY=6.78261600E+7  &
+       1254            T-REF=323.1500000
+       1255        RATE-CON 81 PRE-EXP=0.0533 ACT-ENERGY=7.28503200E+7  &
+       1256            T-REF=323.1500000
+       1257        RATE-CON 82 PRE-EXP=.0022166670 ACT-ENERGY=6.78261600E+7  &
+       1258            T-REF=323.1500000
+       1259        RATE-CON 83 PRE-EXP=0.0077 ACT-ENERGY=5.65218000E+7  &
+       1260            T-REF=323.1500000
+       1261        RATE-CON 84 PRE-EXP=.0018666670 ACT-ENERGY=4.31240400E+7  &
+       1262            T-REF=323.1500000
+       1263        RATE-CON 85 PRE-EXP=0.0154 ACT-ENERGY=5.65218000E+7  &
+       1264            T-REF=323.1500000
+       1265        RATE-CON 86 PRE-EXP=.0018666670 ACT-ENERGY=4.31240400E+7  &
+       1266            T-REF=323.1500000
+       1267        RATE-CON 87 PRE-EXP=0.0077 ACT-ENERGY=5.65218000E+7  &
+       1268            T-REF=323.1500000
+       1269        RATE-CON 88 PRE-EXP=.0018666670 ACT-ENERGY=4.31240400E+7  &
+       1270            T-REF=323.1500000
+       1271        RATE-CON 89 PRE-EXP=0.0077 ACT-ENERGY=5.65218000E+7  &
+       1272            T-REF=323.1500000
+       1273        RATE-CON 90 PRE-EXP=.0018666670 ACT-ENERGY=4.31240400E+7  &
+       1274            T-REF=323.1500000
+       1275        RATE-CON 91 PRE-EXP=0.0077 ACT-ENERGY=5.65218000E+7  &
+       1276            T-REF=323.1500000
+       1277        RATE-CON 92 PRE-EXP=.0018666670 ACT-ENERGY=4.31240400E+7  &
+       1278            T-REF=323.1500000
+       1279        RATE-CON 93 PRE-EXP=0.0533 ACT-ENERGY=7.28503200E+7  &
+       1280            T-REF=323.1500000
+       1281        RATE-CON 94 PRE-EXP=.0022166670 ACT-ENERGY=6.78261600E+7  &
+       1282            T-REF=323.1500000
+       1283        RATE-CON 95 PRE-EXP=0.0533 ACT-ENERGY=7.28503200E+7  &
+       1284            T-REF=323.1500000
+       1285        RATE-CON 96 PRE-EXP=.0022166670 ACT-ENERGY=6.78261600E+7  &
+       1286            T-REF=323.1500000
+       1287        STOIC 1 MIXED OOO -1.0 / METHANOL -1.0 / NAOH 0.0 /  &
+       1288            METHYL-O 1.0 / OO 1.0
+       1289        STOIC 2 MIXED OO -1.0 / METHYL-O -1.0 / OOO 1.0 /  &
+       1290            METHANOL 1.0
+       1291        STOIC 3 MIXED OO -1.0 / METHANOL -1.0 / NAOH 0.0 /  &
+       1292            METHYL-O 1.0 / 1-O 1.0
+       1293        STOIC 4 MIXED METHYL-O -1.0 / 1-O -1.0 / OO 1.0 /  &
+       1294            METHANOL 1.0
+       1295        STOIC 5 MIXED 1-O -1.0 / METHANOL -1.0 / NAOH 0.0 /  &
+       1296            GLYCEROL 1.0 / METHYL-O 1.0
+       1297        STOIC 6 MIXED GLYCEROL -1.0 / METHYL-O -1.0 / METHANOL  &
+       1298            1.0 / 1-O 1.0
+       1299        STOIC 7 MIXED MMM -1.0 / METHANOL -1.0 / NAOH 0.0 /  &
+       1300            METHYL-M 1.0 / MM 1.0
+       1301        STOIC 8 MIXED METHYL-M -1.0 / MM -1.0 / MMM 1.0 /  &
+       1302            METHANOL 1.0
+       1303        STOIC 9 MIXED MM -1.0 / METHANOL -1.0 / NAOH 0.0 /  &
+       1304            METHYL-M 1.0 / 1-M 1.0
+       1305        STOIC 10 MIXED METHYL-M -1.0 / 1-M -1.0 / MM 1.0 /  &
+       1306            METHANOL 1.0
+       1307        STOIC 11 MIXED 1-M -1.0 / METHANOL -1.0 / NAOH 0.0 /  &
+       1308            GLYCEROL 1.0 / METHYL-M 1.0
+       1309        STOIC 12 MIXED GLYCEROL -1.0 / METHYL-M -1.0 / METHANOL  &
+       1310            1.0 / 1-M 1.0
+       1311        STOIC 13 MIXED PPP -1.0 / METHANOL -1.0 / NAOH 0.0 /  &
+       1312            METHYL-P 1.0 / PP 1.0
+       1313        STOIC 14 MIXED METHYL-P -1.0 / PP -1.0 / PPP 1.0 /  &
+       1314            METHANOL 1.0
+       1315        STOIC 15 MIXED PP -1.0 / METHANOL -1.0 / NAOH 0.0 /  &
+       1316            METHYL-P 1.0 / 1-P 1.0
+       1317        STOIC 16 MIXED METHYL-P -1.0 / 1-P -1.0 / METHANOL 1.0 / &
+       1318            PP 1.0
+       1319        STOIC 17 MIXED 1-P -1.0 / METHANOL -1.0 / NAOH 0.0 /  &
+       1320            GLYCEROL 1.0 / METHYL-P 1.0
+       1321        STOIC 18 MIXED GLYCEROL -1.0 / METHYL-P -1.0 / METHANOL  &
+       1322            1.0 / 1-P 1.0
+       1323        STOIC 19 MIXED PPS -1.0 / METHANOL -1.0 / NAOH 0.0 /  &
+       1324            METHYL-S 1.0 / PP 1.0
+       1325        STOIC 20 MIXED METHYL-S -1.0 / PP -1.0 / PPS 1.0 /  &
+       1326            METHANOL 1.0
+       1327        STOIC 21 MIXED PPS -1.0 / METHANOL -1.0 / NAOH 0.0 /  &
+       1328            METHYL-P 1.0 / PS 1.0
+       1329        STOIC 22 MIXED METHYL-P -1.0 / PS -1.0 / PPS 1.0 /  &
+       1330            METHANOL 1.0
+       1331        STOIC 23 MIXED PS -1.0 / METHANOL -1.0 / NAOH 0.0 /  &
+       1332            METHYL-P 1.0 / 1-S 1.0
+       1333        STOIC 24 MIXED METHYL-P -1.0 / 1-S -1.0 / METHANOL 1.0 / &
+       1334            PS 1.0
+       1335        STOIC 25 MIXED 1-S -1.0 / METHANOL -1.0 / NAOH 0.0 /  &
+       1336            GLYCEROL 1.0 / METHYL-S 1.0
+       1337        STOIC 26 MIXED GLYCEROL -1.0 / METHYL-S -1.0 / METHANOL  &
+       1338            1.0 / 1-S 1.0
+       1339        STOIC 27 MIXED PS -1.0 / METHANOL -1.0 / NAOH 0.0 /  &
+       1340            METHYL-S 1.0 / 1-P 1.0
+       1341        STOIC 28 MIXED METHYL-S -1.0 / 1-P -1.0 / METHANOL 1.0 / &
+       1342            PS 1.0
+       1343        STOIC 29 MIXED PPO -1.0 / METHANOL -1.0 / NAOH 0.0 /  &
+       1344            METHYL-O 1.0 / PP 1.0
+       1345        STOIC 30 MIXED METHYL-O -1.0 / PP -1.0 / PPO 1.0 /  &
+       1346            METHANOL 1.0
+       1347        STOIC 31 MIXED PPO -1.0 / METHANOL -1.0 / NAOH 0.0 /  &
+       1348            METHYL-P 1.0 / PO 1.0
+       1349        STOIC 32 MIXED METHYL-P -1.0 / PO -1.0 / PPO 1.0 /  &
+       1350            METHANOL 1.0
+       1351        STOIC 33 MIXED PO -1.0 / METHANOL -1.0 / NAOH 0.0 /  &
+       1352            METHYL-P 1.0 / 1-O 1.0
+       1353        STOIC 34 MIXED METHYL-P -1.0 / 1-O -1.0 / METHANOL 1.0 / &
+       1354            PO 1.0
+       1355        STOIC 35 MIXED PO -1.0 / METHANOL -1.0 / NAOH 0.0 /  &
+       1356            1-P 1.0 / METHYL-O 1.0
+       1357        STOIC 36 MIXED METHYL-O -1.0 / 1-P -1.0 / PO 1.0 /  &
+       1358            METHANOL 1.0
+       1359        STOIC 37 MIXED MMP -1.0 / METHANOL -1.0 / NAOH 0.0 /  &
+       1360            METHYL-P 1.0 / MM 1.0
+       1361        STOIC 38 MIXED MM -1.0 / METHYL-P -1.0 / METHANOL 1.0 /  &
+       1362            MMP 1.0
+       1363        STOIC 39 MIXED MMP -1.0 / METHANOL -1.0 / NAOH 0.0 /  &
+       1364            METHYL-M 1.0 / MP 1.0
+       1365        STOIC 40 MIXED MP -1.0 / METHYL-M -1.0 / METHANOL 1.0 /  &
+       1366            MMP 1.0
+       1367        STOIC 41 MIXED MP -1.0 / METHANOL -1.0 / NAOH 0.0 /  &
+       1368            METHYL-P 1.0 / 1-M 1.0
+       1369        STOIC 42 MIXED METHYL-P -1.0 / 1-M -1.0 / MP 1.0 /  &
+       1370            METHANOL 1.0
+       1371        STOIC 43 MIXED MP -1.0 / METHANOL -1.0 / NAOH 0.0 /  &
+       1372            METHYL-M 1.0 / 1-P 1.0
+       1373        STOIC 44 MIXED METHYL-M -1.0 / 1-P -1.0 / MP 1.0 /  &
+       1374            METHANOL 1.0
+       1375        STOIC 45 MIXED PPLI -1.0 / METHANOL -1.0 / NAOH 0.0 /  &
+       1376            METHY-LI 1.0 / PP 1.0
+       1377        STOIC 46 MIXED METHY-LI -1.0 / PP -1.0 / PPLI 1.0 /  &
+       1378            METHANOL 1.0
+       1379        STOIC 47 MIXED PPLI -1.0 / METHANOL -1.0 / NAOH 0.0 /  &
+       1380            METHYL-P 1.0 / PLI 1.0
+       1381        STOIC 48 MIXED METHYL-P -1.0 / PLI -1.0 / PPLI 1.0 /  &
+       1382            METHANOL 1.0
+       1383        STOIC 49 MIXED PLI -1.0 / METHANOL -1.0 / NAOH 0.0 /  &
+       1384            METHY-LI 1.0 / 1-P 1.0
+       1385        STOIC 50 MIXED METHY-LI -1.0 / 1-P -1.0 / PLI 1.0 /  &
+       1386            METHANOL 1.0
+       1387        STOIC 51 MIXED PLI -1.0 / METHANOL -1.0 / NAOH 0.0 /  &
+       1388            METHYL-P 1.0 / 1-LI 1.0
+       1389        STOIC 52 MIXED METHYL-P -1.0 / 1-LI -1.0 / PLI 1.0 /  &
+       1390            METHANOL 1.0
+       1391        STOIC 53 MIXED 1-LI -1.0 / METHANOL -1.0 / NAOH 0.0 /  &
+       1392            GLYCEROL 1.0 / METHY-LI 1.0
+       1393        STOIC 54 MIXED GLYCEROL -1.0 / METHY-LI -1.0 / METHANOL  &
+       1394            1.0 / 1-LI 1.0
+       1395        STOIC 55 MIXED POO -1.0 / METHANOL -1.0 / NAOH 0.0 /  &
+       1396            METHYL-O 1.0 / PO 1.0
+       1397        STOIC 56 MIXED METHYL-O -1.0 / PO -1.0 / METHANOL 1.0 /  &
+       1398            POO 1.0
+       1399        STOIC 57 MIXED POO -1.0 / METHANOL -1.0 / NAOH 0.0 /  &
+       1400            METHYL-P 1.0 / OO 1.0
+       1401        STOIC 58 MIXED METHYL-P -1.0 / OO -1.0 / POO 1.0 /  &
+       1402            METHANOL 1.0
+       1403        STOIC 59 MIXED POS -1.0 / METHANOL -1.0 / NAOH 0.0 /  &
+       1404            METHYL-S 1.0 / PO 1.0
+       1405        STOIC 60 MIXED METHYL-S -1.0 / PO -1.0 / METHANOL 1.0 /  &
+       1406            POS 1.0
+       1407        STOIC 61 MIXED POS -1.0 / METHANOL -1.0 / NAOH 0.0 /  &
+       1408            METHYL-P 1.0 / OS 1.0
+       1409        STOIC 62 MIXED METHYL-P -1.0 / OS -1.0 / METHANOL 1.0 /  &
+       1410            POS 1.0
+       1411        STOIC 63 MIXED POS -1.0 / METHANOL -1.0 / NAOH 0.0 /  &
+       1412            METHYL-O 1.0 / PS 1.0
+       1413        STOIC 64 MIXED METHYL-O -1.0 / PS -1.0 / METHANOL 1.0 /  &
+       1414            POS 1.0
+       1415        STOIC 65 MIXED PLIO -1.0 / METHANOL -1.0 / NAOH 0.0 /  &
+       1416            METHYL-O 1.0 / PLI 1.0
+       1417        STOIC 66 MIXED METHYL-O -1.0 / PLI -1.0 / METHANOL 1.0 / &
+       1418            PLIO 1.0
+       1419        STOIC 67 MIXED PLIO -1.0 / METHANOL -1.0 / NAOH 0.0 /  &
+       1420            METHYL-P 1.0 / LIO 1.0
+       1421        STOIC 68 MIXED METHYL-P -1.0 / LIO -1.0 / METHANOL 1.0 / &
+       1422            PLIO 1.0
+       1423        STOIC 69 MIXED PLIO -1.0 / METHANOL -1.0 / NAOH 0.0 /  &
+       1424            METHY-LI 1.0 / PO 1.0
+       1425        STOIC 70 MIXED METHY-LI -1.0 / PO -1.0 / METHANOL 1.0 /  &
+       1426            PLIO 1.0
+       1427        STOIC 71 MIXED LIO -1.0 / METHANOL -1.0 / NAOH 0.0 /  &
+       1428            METHYL-O 1.0 / 1-LI 1.0
+       1429        STOIC 72 MIXED METHYL-O -1.0 / 1-LI -1.0 / LIO 1.0 /  &
+       1430            METHANOL 1.0
+       1431        STOIC 73 MIXED LIO -1.0 / METHANOL -1.0 / NAOH 0.0 /  &
+       1432            METHY-LI 1.0 / 1-O 1.0
+       1433        STOIC 74 MIXED METHY-LI -1.0 / 1-O -1.0 / LIO 1.0 /  &
+       1434            METHANOL 1.0
+       1435        STOIC 75 MIXED OOS -1.0 / METHANOL -1.0 / NAOH 0.0 /  &
+       1436            METHYL-S 1.0 / OO 1.0
+       1437        STOIC 76 MIXED METHYL-S -1.0 / OO -1.0 / OOS 1.0 /  &
+       1438            METHANOL 1.0
+       1439        STOIC 77 MIXED OOS -1.0 / METHANOL -1.0 / NAOH 0.0 /  &
+       1440            METHYL-O 1.0 / OS 1.0
+       1441        STOIC 78 MIXED METHYL-O -1.0 / OS -1.0 / OOS 1.0 /  &
+       1442            METHANOL 1.0
+       1443        STOIC 79 MIXED OS -1.0 / METHANOL -1.0 / NAOH 0.0 /  &
+       1444            METHYL-O 1.0 / 1-S 1.0
+       1445        STOIC 80 MIXED METHYL-O -1.0 / 1-S -1.0 / METHANOL 1.0 / &
+       1446            OS 1.0
+       1447        STOIC 81 MIXED OS -1.0 / METHANOL -1.0 / NAOH 0.0 /  &
+       1448            METHYL-S 1.0 / 1-O 1.0
+       1449        STOIC 82 MIXED METHYL-S -1.0 / 1-O -1.0 / METHANOL 1.0 / &
+       1450            OS 1.0
+       1451        STOIC 83 MIXED OOLI -1.0 / METHANOL -1.0 / NAOH 0.0 /  &
+       1452            METHY-LI 1.0 / OO 1.0
+       1453        STOIC 84 MIXED METHY-LI -1.0 / OO -1.0 / OOLI 1.0 /  &
+       1454            METHANOL 1.0
+       1455        STOIC 85 MIXED OOLI -1.0 / METHANOL -1.0 / NAOH 0.0 /  &
+       1456            METHYL-O 1.0 / LIO 1.0
+       1457        STOIC 86 MIXED METHYL-O -1.0 / LIO -1.0 / OOLI 1.0 /  &
+       1458            METHANOL 1.0
+       1459        STOIC 87 MIXED MPLI -1.0 / METHANOL -1.0 / NAOH 0.0 /  &
+       1460            METHY-LI 1.0 / MP 1.0
+       1461        STOIC 88 MIXED METHY-LI -1.0 / MP -1.0 / MPLI 1.0 /  &
+       1462            METHANOL 1.0
+       1463        STOIC 89 MIXED MPLI -1.0 / METHANOL -1.0 / NAOH 0.0 /  &
+       1464            METHYL-M 1.0 / PLI 1.0
+       1465        STOIC 90 MIXED METHYL-M -1.0 / PLI -1.0 / MPLI 1.0 /  &
+       1466            METHANOL 1.0
+       1467        STOIC 91 MIXED MPLI -1.0 / METHANOL -1.0 / NAOH 0.0 /  &
+       1468            METHYL-P 1.0 / MLI 1.0
+       1469        STOIC 92 MIXED METHYL-P -1.0 / MLI -1.0 / MPLI 1.0 /  &
+       1470            METHANOL 1.0
+       1471        STOIC 93 MIXED MLI -1.0 / METHANOL -1.0 / NAOH 0.0 /  &
+       1472            METHYL-M 1.0 / 1-LI 1.0
+       1473        STOIC 94 MIXED METHYL-M -1.0 / 1-LI -1.0 / MLI 1.0 /  &
+       1474            METHANOL 1.0
+       1475        STOIC 95 MIXED MLI -1.0 / METHANOL -1.0 / NAOH 0.0 /  &
+       1476            METHY-LI 1.0 / 1-M 1.0
+       1477        STOIC 96 MIXED METHY-LI -1.0 / 1-M -1.0 / MLI 1.0 /  &
+       1478            METHANOL 1.0
+       1479        POWLAW-EXP 1 MIXED OOO 1.0 / MIXED METHANOL 1.0 / MIXED  &
+       1480            NAOH 1.0
+       1481        POWLAW-EXP 2 MIXED OO 1.0 / MIXED METHYL-O 1.0
+       1482        POWLAW-EXP 3 MIXED OO 1.0 / MIXED METHANOL 1.0 / MIXED  &
+       1483            NAOH 1.0
+       1484        POWLAW-EXP 4 MIXED METHYL-O 1.0 / MIXED 1-O 1.0
+       1485        POWLAW-EXP 5 MIXED 1-O 1.0 / MIXED METHANOL 1.0 / MIXED  &
+       1486            NAOH 1.0
+       1487        POWLAW-EXP 6 MIXED GLYCEROL 1.0 / MIXED METHYL-O 1.0
+       1488        POWLAW-EXP 7 MIXED MMM 1.0 / MIXED METHANOL 1.0 / MIXED  &
+       1489            NAOH 1.0
+       1490        POWLAW-EXP 8 MIXED METHYL-M 1.0 / MIXED MM 1.0
+       1491        POWLAW-EXP 9 MIXED MM 1.0 / MIXED METHANOL 1.0 / MIXED  &
+       1492            NAOH 1.0
+       1493        POWLAW-EXP 10 MIXED METHYL-M 1.0 / MIXED 1-M 1.0
+       1494        POWLAW-EXP 11 MIXED 1-M 1.0 / MIXED METHANOL 1.0 /  &
+       1495            MIXED NAOH 1.0
+       1496        POWLAW-EXP 12 MIXED GLYCEROL 1.0 / MIXED METHYL-M 1.0
+       1497        POWLAW-EXP 13 MIXED PPP 1.0 / MIXED METHANOL 1.0 /  &
+       1498            MIXED NAOH 1.0
+       1499        POWLAW-EXP 14 MIXED METHYL-P 1.0 / MIXED PP 1.0
+       1500        POWLAW-EXP 15 MIXED PP 1.0 / MIXED METHANOL 1.0 / MIXED  &
+       1501            NAOH 1.0
+       1502        POWLAW-EXP 16 MIXED METHYL-P 1.0 / MIXED 1-P 1.0
+       1503        POWLAW-EXP 17 MIXED 1-P 1.0 / MIXED METHANOL 1.0 /  &
+       1504            MIXED NAOH 1.0
+       1505        POWLAW-EXP 18 MIXED GLYCEROL 1.0 / MIXED METHYL-P -1.0
+       1506        POWLAW-EXP 19 MIXED PPS 1.0 / MIXED METHANOL 1.0 /  &
+       1507            MIXED NAOH 1.0
+       1508        POWLAW-EXP 20 MIXED METHYL-S 1.0 / MIXED PP 1.0
+       1509        POWLAW-EXP 21 MIXED PPS 1.0 / MIXED METHANOL 1.0 /  &
+       1510            MIXED NAOH 1.0
+       1511        POWLAW-EXP 22 MIXED METHYL-P 1.0 / MIXED PS 1.0
+       1512        POWLAW-EXP 23 MIXED PS 1.0 / MIXED METHANOL 1.0 / MIXED  &
+       1513            NAOH 1.0
+       1514        POWLAW-EXP 24 MIXED METHYL-P 1.0 / MIXED 1-S 1.0
+       1515        POWLAW-EXP 25 MIXED 1-S 1.0 / MIXED METHANOL 1.0 /  &
+       1516            MIXED NAOH 1.0
+       1517        POWLAW-EXP 26 MIXED GLYCEROL 1.0 / MIXED METHYL-S 1.0
+       1518        POWLAW-EXP 27 MIXED PS 1.0 / MIXED METHANOL 1.0 / MIXED  &
+       1519            NAOH 1.0
+       1520        POWLAW-EXP 28 MIXED METHYL-S 1.0 / MIXED 1-P 1.0
+       1521        POWLAW-EXP 29 MIXED PPO 1.0 / MIXED METHANOL 1.0 /  &
+       1522            MIXED NAOH 1.0
+       1523        POWLAW-EXP 30 MIXED METHYL-O 1.0 / MIXED PP 1.0
+       1524        POWLAW-EXP 31 MIXED PPO 1.0 / MIXED METHANOL 1.0 /  &
+       1525            MIXED NAOH 1.0
+       1526        POWLAW-EXP 32 MIXED METHYL-P 1.0 / MIXED PO 1.0
+       1527        POWLAW-EXP 33 MIXED PO 1.0 / MIXED METHANOL 1.0 / MIXED  &
+       1528            NAOH 1.0
+       1529        POWLAW-EXP 34 MIXED METHYL-P 1.0 / MIXED 1-O 1.0
+       1530        POWLAW-EXP 35 MIXED PO 1.0 / MIXED METHANOL 1.0 / MIXED  &
+       1531            NAOH 1.0
+       1532        POWLAW-EXP 36 MIXED METHYL-O 1.0 / MIXED 1-P 1.0
+       1533        POWLAW-EXP 37 MIXED MMP 1.0 / MIXED METHANOL 1.0 /  &
+       1534            MIXED NAOH 1.0
+       1535        POWLAW-EXP 38 MIXED MM 1.0 / MIXED METHYL-P 1.0
+       1536        POWLAW-EXP 39 MIXED MMP 1.0 / MIXED METHANOL 1.0 /  &
+       1537            MIXED NAOH 1.0
+       1538        POWLAW-EXP 40 MIXED MP 1.0 / MIXED METHYL-M 1.0
+       1539        POWLAW-EXP 41 MIXED MP 1.0 / MIXED METHANOL 1.0 / MIXED  &
+       1540            NAOH 1.0
+       1541        POWLAW-EXP 42 MIXED METHYL-P 1.0 / MIXED 1-M 1.0
+       1542        POWLAW-EXP 43 MIXED MP 1.0 / MIXED METHANOL 1.0 / MIXED  &
+       1543            NAOH 1.0
+       1544        POWLAW-EXP 44 MIXED METHYL-M 1.0 / MIXED 1-P 1.0
+       1545        POWLAW-EXP 45 MIXED PPLI 1.0 / MIXED METHANOL 1.0 /  &
+       1546            MIXED NAOH 1.0
+       1547        POWLAW-EXP 46 MIXED METHY-LI 1.0 / MIXED PP 1.0
+       1548        POWLAW-EXP 47 MIXED PPLI 1.0 / MIXED METHANOL 1.0 /  &
+       1549            MIXED NAOH 1.0
+       1550        POWLAW-EXP 48 MIXED METHYL-P 1.0 / MIXED PLI 1.0
+       1551        POWLAW-EXP 49 MIXED PLI 1.0 / MIXED METHANOL 1.0 /  &
+       1552            MIXED NAOH 1.0
+       1553        POWLAW-EXP 50 MIXED METHY-LI 1.0 / MIXED 1-P 1.0
+       1554        POWLAW-EXP 51 MIXED PLI 1.0 / MIXED METHANOL 1.0 /  &
+       1555            MIXED NAOH 1.0
+       1556        POWLAW-EXP 52 MIXED METHYL-P 1.0 / MIXED 1-LI 1.0
+       1557        POWLAW-EXP 53 MIXED 1-LI 1.0 / MIXED METHANOL 1.0 /  &
+       1558            MIXED NAOH 1.0
+       1559        POWLAW-EXP 54 MIXED GLYCEROL 1.0 / MIXED METHY-LI 1.0
+       1560        POWLAW-EXP 55 MIXED POO 1.0 / MIXED METHANOL 1.0 /  &
+       1561            MIXED NAOH 1.0
+       1562        POWLAW-EXP 56 MIXED METHYL-O 1.0 / MIXED PO 1.0
+       1563        POWLAW-EXP 57 MIXED POO 1.0 / MIXED METHANOL 1.0 /  &
+       1564            MIXED NAOH 1.0
+       1565        POWLAW-EXP 58 MIXED METHYL-P 1.0 / MIXED OO 1.0
+       1566        POWLAW-EXP 59 MIXED POS 1.0 / MIXED METHANOL 1.0 /  &
+       1567            MIXED NAOH 1.0
+       1568        POWLAW-EXP 60 MIXED METHYL-S 1.0 / MIXED PO 1.0
+       1569        POWLAW-EXP 61 MIXED POS 1.0 / MIXED METHANOL 1.0 /  &
+       1570            MIXED NAOH 1.0
+       1571        POWLAW-EXP 62 MIXED METHYL-P 1.0 / MIXED OS 1.0
+       1572        POWLAW-EXP 63 MIXED POS 1.0 / MIXED METHANOL 1.0 /  &
+       1573            MIXED NAOH 1.0
+       1574        POWLAW-EXP 64 MIXED METHYL-O 1.0 / MIXED PS 1.0
+       1575        POWLAW-EXP 65 MIXED PLIO 1.0 / MIXED METHANOL 1.0 /  &
+       1576            MIXED NAOH 1.0
+       1577        POWLAW-EXP 66 MIXED METHYL-O 1.0 / MIXED PLI 1.0
+       1578        POWLAW-EXP 67 MIXED PLIO 1.0 / MIXED METHANOL 1.0 /  &
+       1579            MIXED NAOH 1.0
+       1580        POWLAW-EXP 68 MIXED METHYL-P 1.0 / MIXED LIO 1.0
+       1581        POWLAW-EXP 69 MIXED PLIO 1.0 / MIXED METHANOL 1.0 /  &
+       1582            MIXED NAOH 1.0
+       1583        POWLAW-EXP 70 MIXED METHY-LI 1.0 / MIXED PO 1.0
+       1584        POWLAW-EXP 71 MIXED LIO 1.0 / MIXED METHANOL 1.0 /  &
+       1585            MIXED NAOH 1.0
+       1586        POWLAW-EXP 72 MIXED METHYL-O 1.0 / MIXED 1-LI 1.0
+       1587        POWLAW-EXP 73 MIXED LIO 1.0 / MIXED METHANOL 1.0 /  &
+       1588            MIXED NAOH 1.0
+       1589        POWLAW-EXP 74 MIXED METHY-LI 1.0 / MIXED 1-O 1.0
+       1590        POWLAW-EXP 75 MIXED OOS 1.0 / MIXED METHANOL 1.0 /  &
+       1591            MIXED NAOH 1.0
+       1592        POWLAW-EXP 76 MIXED METHYL-S 1.0 / MIXED OO 1.0
+       1593        POWLAW-EXP 77 MIXED OOS 1.0 / MIXED METHANOL 1.0 /  &
+       1594            MIXED NAOH 1.0
+       1595        POWLAW-EXP 78 MIXED METHYL-O 1.0 / MIXED OS 1.0
+       1596        POWLAW-EXP 79 MIXED OS 1.0 / MIXED METHANOL 1.0 / MIXED  &
+       1597            NAOH 1.0
+       1598        POWLAW-EXP 80 MIXED METHYL-O 1.0 / MIXED 1-S 1.0
+       1599        POWLAW-EXP 81 MIXED OS 1.0 / MIXED METHANOL 1.0 / MIXED  &
+       1600            NAOH 1.0
+       1601        POWLAW-EXP 82 MIXED METHYL-S 1.0 / MIXED 1-O 1.0
+       1602        POWLAW-EXP 83 MIXED OOLI 1.0 / MIXED METHANOL 1.0 /  &
+       1603            MIXED NAOH 1.0
+       1604        POWLAW-EXP 84 MIXED METHY-LI 1.0 / MIXED OO 1.0
+       1605        POWLAW-EXP 85 MIXED OOLI 1.0 / MIXED METHANOL 1.0 /  &
+       1606            MIXED NAOH 1.0
+       1607        POWLAW-EXP 86 MIXED METHYL-O 1.0 / MIXED LIO 1.0
+       1608        POWLAW-EXP 87 MIXED MPLI 1.0 / MIXED METHANOL 1.0 /  &
+       1609            MIXED NAOH 1.0
+       1610        POWLAW-EXP 88 MIXED METHY-LI 1.0 / MIXED MP 1.0
+       1611        POWLAW-EXP 89 MIXED MPLI 1.0 / MIXED METHANOL 1.0 /  &
+       1612            MIXED NAOH 1.0
+       1613        POWLAW-EXP 90 MIXED METHYL-M 1.0 / MIXED PLI 1.0
+       1614        POWLAW-EXP 91 MIXED MPLI 1.0 / MIXED METHANOL 1.0 /  &
+       1615            MIXED NAOH 1.0
+       1616        POWLAW-EXP 92 MIXED METHYL-P 1.0 / MIXED MLI 1.0
+       1617        POWLAW-EXP 93 MIXED MLI 1.0 / MIXED METHANOL 1.0 /  &
+       1618            MIXED NAOH 1.0
+       1619        POWLAW-EXP 94 MIXED METHYL-M 1.0 / MIXED 1-LI 1.0
+       1620        POWLAW-EXP 95 MIXED MLI 1.0 / MIXED METHANOL 1.0 /  &
+       1621            MIXED NAOH 1.0
+       1622        POWLAW-EXP 96 MIXED METHY-LI 1.0 / MIXED 1-M 1.0
+       1623
+       1624    DISABLE
+       1625        DESIGN-SPEC MEOHCONC
+       1626    ;
+       1627    ;
+       1628    ;
+       1629    ;
+       1630    ;
+ *** INPUT TRANSLATOR MESSAGES ***
+
+      SQLLOCALDB.APESV150 : (DATAVERSION - 41.0.0.10)                         
+      SQLLOCALDB.APV150 : (DATAVERSION - 41.0.0.9)                            
+      SQLLOCALDB.FACTV150 : (DATAVERSION - 41.0.0.6)                          
+      SQLLOCALDB.NISTV150 : (DATAVERSION - 41.0.0.7)                          
+  *** THIS RUN USES THE PROPERTIES ENTERPRISE DATABASE ***
+
+   Disable CONVERGENCE BLOCK C-1 due to disabled spec
+
+ 
+ DESIGN SPEC: MEOHCONC WILL BE INTERPRETED 
+ CALCULATOR BLOCK: PO3FLOW WILL BE INTERPRETED 
+ 
+
+ PDF updated                                                                      TIME =      4.21
+
+ *** CALCULATION TRACE ***
+
+ ALKALI CATALYSED PRODUCTION OF BIODIESEL FROM VEGETABLE OIL     
+
+ *** FLOWSHEET ANALYSIS MESSAGES ***
+
+ FLOWSHEET CONNECTIVITY BY STREAMS       
+
+   STREAM     SOURCE     DEST           STREAM     SOURCE     DEST
+   NAOH       ----       MIXER1         MEOH       ----       MIXER1  
+   H3PO4      ----       NEUTR          WATER      ----       WASHCOL 
+   OIL        ----       B3             MIX1       MIXER1     PUMP1   
+   MIX2       PUMP1      MIXER2         MIX3       MIXER2     REACTOR 
+   OIL2       PUMP2      HX1            OIL3       HX1        REACTOR 
+   MEOHREC    MEOHCOL    MIXER2         EST1       MEOHCOL    PUMP3   
+   EST2       PUMP3      HX2            EST3       HX2        WASHCOL 
+   MEOHWAT    ESTCOL     ----           FAME       ESTCOL     ----    
+   OILREC     ESTCOL     B2             AQU2       NEUTR      FILTER  
+   AQU3       FILTER     GLYCRCOL       SOLIDS     FILTER     ----    
+   WATMEOH    GLYCRCOL   ----           GLYCEROL   GLYCRCOL   ----    
+   EST4       WASHCOL    ESTCOL         AQU1       WASHCOL    NEUTR   
+   1          B2         B3             2          B3         PUMP2   
+   REACOUT    REACTOR    MEOHCOL                                      
+
+ FLOWSHEET CONNECTIVITY BY BLOCKS        
+
+   BLOCK        INLETS                         OUTLETS
+   MIXER1       MEOH NAOH                      MIX1                        
+   PUMP1        MIX1                           MIX2                        
+   MIXER2       MEOHREC MIX2                   MIX3                        
+   PUMP2        2                              OIL2                        
+   HX1          OIL2                           OIL3                        
+   MEOHCOL      REACOUT                        MEOHREC EST1                
+   PUMP3        EST1                           EST2                        
+   HX2          EST2                           EST3                        
+   ESTCOL       EST4                           MEOHWAT FAME OILREC         
+   NEUTR        H3PO4 AQU1                     AQU2                        
+   FILTER       AQU2                           AQU3 SOLIDS                 
+   GLYCRCOL     AQU3                           WATMEOH GLYCEROL            
+   WASHCOL      WATER EST3                     EST4 AQU1                   
+   B2           OILREC                         1                           
+   B3           OIL 1                          2                           
+   REACTOR      MIX3 OIL3                      REACOUT                     
+
+      BLOCK $OLVER01 (METHOD: WEGSTEIN) HAS BEEN DEFINED TO CONVERGE
+               STREAMS: MEOHREC   EST1
+
+      COMPUTATION ORDER FOR THE FLOWSHEET IS:
+      FH CW MIXER1 PUMP1 
+      $OLVER01 MIXER2 PUMP3 HX2 WASHCOL ESTCOL B2 B3 PUMP2 HX1 REACTOR 
+      |  MEOHCOL 
+      (RETURN $OLVER01) 
+      PO3FLOW NEUTR FILTER GLYCRCOL 
+
+Calculations begin                                                              time      0.10
+
+
+ SIMULATION CALCULATIONS BEGIN                                                    TIME =      0.10
+
+      UTILITY BLOCK FH       MODEL: GENERAL                                       TIME =      0.10
+      HEATING/COOLING VALUE     6.000000D+05 J/KG
+
+      UTILITY BLOCK CW       MODEL: GENERAL                                       TIME =      0.11
+      KODE = 2  NTRIAL =   1  T = 293.1500  P =  101325.      V =  0.00000      BETA =  1.00000      Q =  0.00000    
+      KODE = 3  NTRIAL =   4  T = 373.1406  P =  101325.      V =  0.00000      BETA =  1.00000      Q = 6.027094E+06
+      KODE = 2  NTRIAL =   1  T = 298.1500  P =  101325.      V =  0.00000      BETA =  1.00000      Q =  0.00000    
+      KODE = 3  NTRIAL =   4  T = 373.1406  P =  101325.      V =  0.00000      BETA =  1.00000      Q = 5.650898E+06
+      HEATING/COOLING VALUE    -2.088203D+04 J/KG
+
+      ENTHALPY CALCULATION FOR INLET STREAM MEOH OF BLOCK MIXER1                  TIME =      0.11
+      KODE = 2  NTRIAL =   1  T = 298.1500  P =  100000.      V =  0.00000      BETA =  1.00000      Q =  0.00000    
+
+      ENTHALPY CALCULATION FOR INLET STREAM NAOH OF BLOCK MIXER1                  TIME =      0.11
+      KODE = 2  NTRIAL =   3  T = 298.1500  P =  100000.      V =  0.00000      Q =  0.00000    
+
+      UOS BLOCK MIXER1   MODEL: MIXER                                             TIME =      0.11
+      NO. TEMP ITER =    5     TEMP =  306.708    
+      KODE = 1  NTRIAL =   3  T = 306.7082  P =  100000.      V =  0.00000      Q =  0.00000    
+
+      UOS BLOCK PUMP1    MODEL: PUMP                                              TIME =      0.11
+      VOL-FLOW   =  0.5433E-04 , DELTA P    =  0.3000E+06 , PUMP EFF   =  0.2957    
+      FLUID PWR  =   16.30     , BRAKE PWR  =   55.13     , ELEC PWR   =   55.13    
+
+      CONVERGENCE BLOCK $OLVER01  METHOD: WEGSTEIN                                TIME =      0.12
+      ITER   0 For Tear Streams: MEOHREC   EST1
+
+      ENTHALPY CALCULATION FOR INLET STREAM MEOHREC OF BLOCK MIXER2               TIME =      0.12
+      KODE = 2  NTRIAL =   5  T = 301.9540  P =  20000.0      V = 2.418593E-05  BETA =  1.00000      Q =  0.00000    
+
+      ENTHALPY CALCULATION FOR INLET STREAM EST1 OF BLOCK PUMP3                   TIME =      0.12
+      KODE = 2  NTRIAL =   7  T = 332.3643  P =  20000.0      V =  0.00000      BETA = 0.521815      Q =  0.00000    
+
+      UOS BLOCK MIXER2   MODEL: MIXER                                             TIME =      0.13
+      KODE = 1  NTRIAL =   8  T = 305.4791  P =  20000.0      V = 1.720149E-03  BETA =  1.00000      Q =  0.00000    
+
+      UOS BLOCK PUMP3    MODEL: PUMP                                              TIME =      0.13
+      VOL-FLOW   =  0.4007E-03 , DELTA P    =  0.9000E+05 , PUMP EFF   =  0.2957    
+      FLUID PWR  =   36.06     , BRAKE PWR  =   122.0     , ELEC PWR   =   122.0    
+
+      UOS BLOCK HX2      MODEL: HEATER                                            TIME =      0.17
+      KODE = 2  NTRIAL =   7  T = 323.9532  P =  110000.      V =  0.00000      BETA = 0.517136      Q = -6793.84    
+
+      ENTHALPY CALCULATION FOR INLET STREAM WATER OF BLOCK WASHCOL                TIME =      0.18
+      KODE = 2  NTRIAL =   1  T = 298.1500  P =  110000.      V =  0.00000      BETA =  1.00000      Q =  0.00000    
+
+      UOS BLOCK WASHCOL  MODEL: EXTRACT                                           TIME =      0.18
+
+      Convergence iterations:
+         OL   IL     Err/Tol
+          1    1      132.54    
+ 
+          2    3      8.2927    
+ 
+          3    2      3.7618    
+ 
+          4    3     0.46655    
+ 
+
+      UOS BLOCK ESTCOL   MODEL: RADFRAC                                           TIME =      0.21
+
+       Convergence iterations:
+         OL   ML   IL     Err/Tol
+          1    1    2      438.80    
+          2    1    1      155.51    
+          3    1    1      28.375    
+          4    1    1      14.390    
+          5    1    1     0.68553    
+
+      UOS BLOCK B2       MODEL: HEATER                                            TIME =      0.31
+      KODE = 2  NTRIAL =  16  T = 298.1500  P =  20000.0      V =  0.00000      BETA = 0.549921      Q = -9956.67    
+
+      ENTHALPY CALCULATION FOR INLET STREAM OIL OF BLOCK B3                       TIME =      0.33
+      KODE = 2  NTRIAL =   3  T = 298.1500  P =  100000.      V =  0.00000      BETA =  1.00000      Q =  0.00000    
+
+      UOS BLOCK B3       MODEL: MIXER                                             TIME =      0.34
+      NO. TEMP ITER =    6     TEMP =  298.027    
+      KODE = 1  NTRIAL =   5  T = 298.0265  P =  20000.0      V =  0.00000      Q =  0.00000    
+
+      UOS BLOCK PUMP2    MODEL: PUMP                                              TIME =      0.35
+      VOL-FLOW   =  0.3314E-03 , DELTA P    =  0.3800E+06 , PUMP EFF   =  0.2957    
+      FLUID PWR  =   125.9     , BRAKE PWR  =   425.9     , ELEC PWR   =   425.9    
+
+      UOS BLOCK HX1      MODEL: HEATER                                            TIME =      0.39
+      KODE = 2  NTRIAL =   4  T = 353.5744  P =  400000.      V =  0.00000      Q =  35372.3    
+
+      UOS BLOCK REACTOR  MODEL: RCSTR                                             TIME =      0.40
+      REACTOR DUTY =   15058.5      VOLUME =   3.41904      RES TIME =   7565.94    
+      REACTOR T =   353.574      P =   400000.      V =   0.00000      BETA =  0.432395    
+
+      UOS BLOCK MEOHCOL  MODEL: RADFRAC                                           TIME =      4.56
+
+       Convergence iterations:
+         OL   ML   IL     Err/Tol
+          1    1    2   14.456    
+          2    1    5   2.7596    
+          3    1    4  0.47434    
+
+      CONVERGENCE BLOCK $OLVER01  METHOD: WEGSTEIN                                TIME =      4.87
+      ITER   1 For Tear Streams: MEOHREC   EST1
+
+      --FLASH TEAR STREAM MEOHREC 
+      KODE = 1  NTRIAL =  15  T = 306.6062  P =  20000.0      V =  0.00000      BETA =  1.00000      Q =  0.00000    
+
+      --FLASH TEAR STREAM EST1    
+      KODE = 1  NTRIAL =  11  T = 353.8623  P =  20000.0      V = 2.271207E-06  BETA = 0.302641      Q =  0.00000    
+
+  LOOP $OLVER01 ITER    1:  42 VARS NOT CONVERGED, MAX ERR/TOL     0.13124E+06    TIME =      4.88
+
+      UOS BLOCK MIXER2   MODEL: MIXER                                             TIME =      4.92
+      NO. TEMP ITER =    4     TEMP =  306.878    
+      KODE = 1  NTRIAL =   4  T = 306.8781  P =  20000.0      V =  0.00000      BETA =  1.00000      Q =  0.00000    
+
+      UOS BLOCK PUMP3    MODEL: PUMP                                              TIME =      4.93
+      VOL-FLOW   =  0.3984E-03 , DELTA P    =  0.9000E+05 , PUMP EFF   =  0.2957    
+      FLUID PWR  =   35.86     , BRAKE PWR  =   121.3     , ELEC PWR   =   121.3    
+
+      UOS BLOCK HX2      MODEL: HEATER                                            TIME =      4.96
+      KODE = 2  NTRIAL =   8  T = 323.9532  P =  110000.      V =  0.00000      BETA = 0.317764      Q = -22679.0    
+
+      UOS BLOCK WASHCOL  MODEL: EXTRACT                                           TIME =      4.97
+
+      Convergence iterations:
+         OL   IL     Err/Tol
+          1    2      45.138    
+ 
+          2    2     0.31932    
+ 
+
+      UOS BLOCK ESTCOL   MODEL: RADFRAC                                           TIME =      4.99
+
+       Convergence iterations:
+         OL   ML   IL     Err/Tol
+          1    1    3      358.43    
+          2    1    2      243.21    
+          3    1    2      32.808    
+          4    1    1      8.8677    
+          5    1    1      1.5098    
+          6    1    1     0.32949    
+
+      UOS BLOCK B2       MODEL: HEATER                                            TIME =      5.05
+      KODE = 2  NTRIAL =   3  T = 298.1500  P =  20000.0      V =  0.00000      BETA =  1.00000      Q = -10109.5    
+
+      UOS BLOCK B3       MODEL: MIXER                                             TIME =      5.08
+      NO. TEMP ITER =    6     TEMP =  297.907    
+      KODE = 1  NTRIAL =   4  T = 297.9074  P =  20000.0      V =  0.00000      Q =  0.00000    
+
+      UOS BLOCK PUMP2    MODEL: PUMP                                              TIME =      5.09
+      VOL-FLOW   =  0.3313E-03 , DELTA P    =  0.3800E+06 , PUMP EFF   =  0.2957    
+      FLUID PWR  =   125.9     , BRAKE PWR  =   425.8     , ELEC PWR   =   425.8    
+
+      UOS BLOCK HX1      MODEL: HEATER                                            TIME =      5.14
+      KODE = 2  NTRIAL =   4  T = 353.5744  P =  400000.      V =  0.00000      Q =  35570.5    
+
+      UOS BLOCK REACTOR  MODEL: RCSTR                                             TIME =      5.14
+      REACTOR DUTY =   16746.2      VOLUME =   3.47814      RES TIME =   7565.94    
+      REACTOR T =   353.574      P =   400000.      V =   0.00000      BETA =  0.365395    
+
+      UOS BLOCK MEOHCOL  MODEL: RADFRAC                                           TIME =      7.70
+
+       Convergence iterations:
+         OL   ML   IL     Err/Tol
+          1    1    5  0.17059    
+
+      CONVERGENCE BLOCK $OLVER01  METHOD: WEGSTEIN                                TIME =      7.87
+      ITER   2 For Tear Streams: MEOHREC   EST1
+
+      --FLASH TEAR STREAM MEOHREC 
+      KODE = 1  NTRIAL =  24  T = 307.4298  P =  20000.0      V = 6.120191E-02  BETA =  1.00000      Q =  0.00000    
+
+      --FLASH TEAR STREAM EST1    
+      NO. TEMP ITER =    5     TEMP =  324.300    
+      KODE = 1  NTRIAL =   9  T = 337.1723  P =  20000.0      V =  0.00000      BETA = 0.547666      Q =  0.00000    
+
+  LOOP $OLVER01 ITER    2:  44 VARS NOT CONVERGED, MAX ERR/TOL      35063.        TIME =      7.89
+
+      UOS BLOCK MIXER2   MODEL: MIXER                                             TIME =      7.93
+      KODE = 1  NTRIAL =   7  T = 307.6987  P =  20000.0      V = 2.757443E-02  BETA =  1.00000      Q =  0.00000    
+
+      UOS BLOCK PUMP3    MODEL: PUMP                                              TIME =      7.95
+      VOL-FLOW   =  0.4006E-03 , DELTA P    =  0.9000E+05 , PUMP EFF   =  0.2957    
+      FLUID PWR  =   36.05     , BRAKE PWR  =   121.9     , ELEC PWR   =   121.9    
+
+      UOS BLOCK HX2      MODEL: HEATER                                            TIME =      7.97
+      KODE = 2  NTRIAL =   7  T = 323.9532  P =  110000.      V =  0.00000      BETA = 0.540078      Q = -10617.4    
+
+      UOS BLOCK WASHCOL  MODEL: EXTRACT                                           TIME =      7.99
+
+      Convergence iterations:
+         OL   IL     Err/Tol
+          1    2      43.855    
+ 
+          2    2     0.35325    
+ 
+
+      UOS BLOCK ESTCOL   MODEL: RADFRAC                                           TIME =      8.01
+
+       Convergence iterations:
+         OL   ML   IL     Err/Tol
+          1    1    3      419.59    
+          2    1    2      331.22    
+          3    1    2      40.381    
+          4    1    1      23.115    
+          5    1    1      1.8537    
+          6    1    1     0.63688    
+
+      UOS BLOCK B2       MODEL: HEATER                                            TIME =      8.07
+      KODE = 2  NTRIAL =   3  T = 298.1500  P =  20000.0      V =  0.00000      BETA =  1.00000      Q = -10363.2    
+
+      UOS BLOCK B3       MODEL: MIXER                                             TIME =      8.09
+      NO. TEMP ITER =    6     TEMP =  297.882    
+      KODE = 1  NTRIAL =   5  T = 297.8820  P =  20000.0      V =  0.00000      Q =  0.00000    
+
+      UOS BLOCK PUMP2    MODEL: PUMP                                              TIME =      8.11
+      VOL-FLOW   =  0.3312E-03 , DELTA P    =  0.3800E+06 , PUMP EFF   =  0.2957    
+      FLUID PWR  =   125.9     , BRAKE PWR  =   425.7     , ELEC PWR   =   425.7    
+
+      UOS BLOCK HX1      MODEL: HEATER                                            TIME =      8.15
+      KODE = 2  NTRIAL =   4  T = 353.5744  P =  400000.      V =  0.00000      Q =  35613.1    
+
+      UOS BLOCK REACTOR  MODEL: RCSTR                                             TIME =      8.16
+      REACTOR DUTY =   12757.1      VOLUME =   3.45766      RES TIME =   7565.94    
+      REACTOR T =   353.574      P =   400000.      V =   0.00000      BETA =  0.365772    
+
+      UOS BLOCK MEOHCOL  MODEL: RADFRAC                                           TIME =     11.10
+
+       Convergence iterations:
+         OL   ML   IL     Err/Tol
+          1    1    4  0.14476    
+
+      CONVERGENCE BLOCK $OLVER01  METHOD: WEGSTEIN                                TIME =     11.30
+      ITER   3 For Tear Streams: MEOHREC   EST1
+
+      --FLASH TEAR STREAM MEOHREC 
+      KODE = 1  NTRIAL =   9  T = 309.3126  P =  20000.0      V = 0.125039      BETA = 0.999995      Q =  0.00000    
+
+      --FLASH TEAR STREAM EST1    
+      KODE = 1  NTRIAL =  11  T = 338.1491  P =  20000.0      V = 6.999787E-04  BETA = 0.424731      Q =  0.00000    
+
+  LOOP $OLVER01 ITER    3:  44 VARS NOT CONVERGED, MAX ERR/TOL     -4809.2        TIME =     11.32
+
+      UOS BLOCK MIXER2   MODEL: MIXER                                             TIME =     11.37
+      KODE = 1  NTRIAL =  27  T = 308.5474  P =  20000.0      V = 5.808781E-02  BETA =  1.00000      Q =  0.00000    
+
+      UOS BLOCK PUMP3    MODEL: PUMP                                              TIME =     11.38
+      VOL-FLOW   =  0.5935E-03 , DELTA P    =  0.9000E+05 , PUMP EFF   =  0.2957    
+      FLUID PWR  =   53.42     , BRAKE PWR  =   180.7     , ELEC PWR   =   180.7    
+
+      UOS BLOCK HX2      MODEL: HEATER                                            TIME =     11.41
+      KODE = 2  NTRIAL =   7  T = 323.9532  P =  110000.      V =  0.00000      BETA = 0.566380      Q = -11421.0    
+
+      UOS BLOCK WASHCOL  MODEL: EXTRACT                                           TIME =     11.42
+
+      Convergence iterations:
+         OL   IL     Err/Tol
+          1    1      8.1768    
+ 
+          2    2     0.96790E-01
+ 
+
+      UOS BLOCK ESTCOL   MODEL: RADFRAC                                           TIME =     11.44
+
+       Convergence iterations:
+         OL   ML   IL     Err/Tol
+          1    1    6      1622.0    
+          2    1    5      1448.9    
+          3    1    2      247.79    
+          4    1    2      171.08    
+          5    1    1      16.832    
+          6    1    1      11.905    
+          7    1    1      1.2154    
+          8    1    1     0.75754    
+
+      UOS BLOCK B2       MODEL: HEATER                                            TIME =     11.53
+      KODE = 2  NTRIAL =   4  T = 298.1500  P =  20000.0      V =  0.00000      BETA =  1.00000      Q = -10622.4    
+
+      UOS BLOCK B3       MODEL: MIXER                                             TIME =     11.56
+      NO. TEMP ITER =    6     TEMP =  297.859    
+      KODE = 1  NTRIAL =   5  T = 297.8592  P =  20000.0      V =  0.00000      Q =  0.00000    
+
+      UOS BLOCK PUMP2    MODEL: PUMP                                              TIME =     11.57
+      VOL-FLOW   =  0.3311E-03 , DELTA P    =  0.3800E+06 , PUMP EFF   =  0.2957    
+      FLUID PWR  =   125.8     , BRAKE PWR  =   425.6     , ELEC PWR   =   425.6    
+
+      UOS BLOCK HX1      MODEL: HEATER                                            TIME =     11.62
+      KODE = 2  NTRIAL =   4  T = 353.5744  P =  400000.      V =  0.00000      Q =  35651.5    
+
+      UOS BLOCK REACTOR  MODEL: RCSTR                                             TIME =     11.62
+      REACTOR DUTY =   8365.69      VOLUME =   3.43835      RES TIME =   7565.94    
+      REACTOR T =   353.574      P =   400000.      V =   0.00000      BETA =  0.357861    
+
+      UOS BLOCK MEOHCOL  MODEL: RADFRAC                                           TIME =     14.95
+
+       Convergence iterations:
+         OL   ML   IL     Err/Tol
+          1    1    4  0.70031E-01
+
+      CONVERGENCE BLOCK $OLVER01  METHOD: WEGSTEIN                                TIME =     15.14
+      ITER   4 For Tear Streams: MEOHREC   EST1
+
+      --FLASH TEAR STREAM MEOHREC 
+      KODE = 1  NTRIAL =   9  T = 311.2380  P =  20000.0      V = 0.121793      BETA = 0.999989      Q =  0.00000    
+
+      --FLASH TEAR STREAM EST1    
+      KODE = 1  NTRIAL =  11  T = 342.1412  P =  20000.0      V = 1.095267E-02  BETA = 0.637558      Q =  0.00000    
+
+  LOOP $OLVER01 ITER    4:  44 VARS NOT CONVERGED, MAX ERR/TOL     -5037.5        TIME =     15.15
+
+      UOS BLOCK MIXER2   MODEL: MIXER                                             TIME =     15.18
+      KODE = 1  NTRIAL =  12  T = 309.4102  P =  20000.0      V = 5.960967E-02  BETA = 0.999998      Q =  0.00000    
+
+      UOS BLOCK PUMP3    MODEL: PUMP                                              TIME =     15.19
+      VOL-FLOW   =  0.3180E-02 , DELTA P    =  0.9000E+05 , PUMP EFF   =  0.4410    
+      FLUID PWR  =   286.2     , BRAKE PWR  =   649.0     , ELEC PWR   =   649.0    
+
+      UOS BLOCK HX2      MODEL: HEATER                                            TIME =     15.21
+      KODE = 2  NTRIAL =   8  T = 323.9532  P =  110000.      V =  0.00000      BETA = 0.379970      Q = -15486.2    
+
+      UOS BLOCK WASHCOL  MODEL: EXTRACT                                           TIME =     15.22
+
+      Convergence iterations:
+         OL   IL     Err/Tol
+          1    1      15.878    
+ 
+          2    2     0.18239    
+ 
+
+      UOS BLOCK ESTCOL   MODEL: RADFRAC                                           TIME =     15.24
+
+       Convergence iterations:
+         OL   ML   IL     Err/Tol
+          1    1    4      1052.1    
+          2    1    3      1005.4    
+          3    1    2      83.373    
+          4    1    1      54.094    
+          5    1    1      16.490    
+          6    1    1      9.2842    
+          7    1    1      1.7905    
+          8    1    1      1.1318    
+          9    1    1     0.21881    
+
+      UOS BLOCK B2       MODEL: HEATER                                            TIME =     15.32
+      KODE = 2  NTRIAL =   4  T = 298.1500  P =  20000.0      V =  0.00000      BETA =  1.00000      Q = -10649.0    
+
+      UOS BLOCK B3       MODEL: MIXER                                             TIME =     15.34
+      NO. TEMP ITER =    6     TEMP =  297.891    
+      KODE = 1  NTRIAL =   5  T = 297.8912  P =  20000.0      V =  0.00000      Q =  0.00000    
+
+      UOS BLOCK PUMP2    MODEL: PUMP                                              TIME =     15.35
+      VOL-FLOW   =  0.3311E-03 , DELTA P    =  0.3800E+06 , PUMP EFF   =  0.2957    
+      FLUID PWR  =   125.8     , BRAKE PWR  =   425.6     , ELEC PWR   =   425.6    
+
+      UOS BLOCK HX1      MODEL: HEATER                                            TIME =     15.40
+      KODE = 2  NTRIAL =   4  T = 353.5744  P =  400000.      V =  0.00000      Q =  35599.9    
+
+      UOS BLOCK REACTOR  MODEL: RCSTR                                             TIME =     15.40
+      REACTOR DUTY =   7905.69      VOLUME =   3.43504      RES TIME =   7565.94    
+      REACTOR T =   353.574      P =   400000.      V =   0.00000      BETA =  0.343051    
+
+      UOS BLOCK MEOHCOL  MODEL: RADFRAC                                           TIME =     18.27
+
+       Convergence iterations:
+         OL   ML   IL     Err/Tol
+          1    1    3  0.29278E-01
+
+      CONVERGENCE BLOCK $OLVER01  METHOD: WEGSTEIN                                TIME =     18.45
+      ITER   5 For Tear Streams: MEOHREC   EST1
+
+      --FLASH TEAR STREAM MEOHREC 
+      NO. TEMP ITER =    3     TEMP =  120.000    
+      KODE = 1  NTRIAL =   7  T =  37.3590  P =  20000.0      V =  0.00000      BETA =  1.00000      Q =  0.00000    
+
+      --FLASH TEAR STREAM EST1    
+      KODE = 1  NTRIAL =  11  T = 338.3750  P =  20000.0      V = 8.375223E-04  BETA = 0.583536      Q =  0.00000    
+
+  LOOP $OLVER01 ITER    5:  43 VARS NOT CONVERGED, MAX ERR/TOL      5062.2        TIME =     18.46
+
+      UOS BLOCK MIXER2   MODEL: MIXER                                             TIME =     18.50
+      NO. TEMP ITER =    7     TEMP =  140.918    
+      KODE = 1  NTRIAL =   7  T = 140.9180  P =  20000.0      V =  0.00000      BETA = 0.999992      Q =  0.00000    
+
+      UOS BLOCK PUMP3    MODEL: PUMP                                              TIME =     18.51
+      VOL-FLOW   =  0.6259E-03 , DELTA P    =  0.9000E+05 , PUMP EFF   =  0.2957    
+      FLUID PWR  =   56.33     , BRAKE PWR  =   190.5     , ELEC PWR   =   190.5    
+
+      UOS BLOCK HX2      MODEL: HEATER                                            TIME =     18.53
+      KODE = 2  NTRIAL =   7  T = 323.9532  P =  110000.      V =  0.00000      BETA = 0.574276      Q = -11576.4    
+
+      UOS BLOCK WASHCOL  MODEL: EXTRACT                                           TIME =     18.54
+
+      Convergence iterations:
+         OL   IL     Err/Tol
+          1    1      16.563    
+ 
+          2    2     0.16962    
+ 
+
+      UOS BLOCK ESTCOL   MODEL: RADFRAC                                           TIME =     18.56
+
+       Convergence iterations:
+         OL   ML   IL     Err/Tol
+          1    1    6      1726.8    
+          2    1    5      1802.0    
+          3    1    3      52.836    
+          4    1    1      47.274    
+          5    1    1      15.928    
+          6    1    1      3.6491    
+          7    1    1      1.7826    
+          8    1    1     0.56790    
+
+      UOS BLOCK B2       MODEL: HEATER                                            TIME =     18.64
+      KODE = 2  NTRIAL =   4  T = 298.1500  P =  20000.0      V =  0.00000      BETA =  1.00000      Q = -10700.5    
+
+      UOS BLOCK B3       MODEL: MIXER                                             TIME =     18.66
+      NO. TEMP ITER =    6     TEMP =  297.938    
+      KODE = 1  NTRIAL =   5  T = 297.9376  P =  20000.0      V =  0.00000      Q =  0.00000    
+
+      UOS BLOCK PUMP2    MODEL: PUMP                                              TIME =     18.67
+      VOL-FLOW   =  0.3312E-03 , DELTA P    =  0.3800E+06 , PUMP EFF   =  0.2957    
+      FLUID PWR  =   125.9     , BRAKE PWR  =   425.7     , ELEC PWR   =   425.7    
+
+      UOS BLOCK HX1      MODEL: HEATER                                            TIME =     18.71
+      KODE = 2  NTRIAL =   4  T = 353.5744  P =  400000.      V =  0.00000      Q =  35525.0    
+
+      UOS BLOCK REACTOR  MODEL: RCSTR                                             TIME =     18.72
+      REACTOR DUTY =   71952.1      VOLUME =   3.52414      RES TIME =   7565.94    
+      REACTOR T =   353.574      P =   400000.      V =   0.00000      BETA =  0.282181    
+
+      UOS BLOCK MEOHCOL  MODEL: RADFRAC                                           TIME =     21.21
+
+       Convergence iterations:
+         OL   ML   IL     Err/Tol
+          1    1    4  0.16397    
+
+      CONVERGENCE BLOCK $OLVER01  METHOD: WEGSTEIN                                TIME =     21.38
+      ITER   6 For Tear Streams: MEOHREC   EST1
+
+      --FLASH TEAR STREAM MEOHREC 
+      KODE = 1  NTRIAL =   9  T = 312.7032  P =  20000.0      V = 9.589990E-02  BETA = 0.999986      Q =  0.00000    
+
+      --FLASH TEAR STREAM EST1    
+      NO. TEMP ITER =    5     TEMP =  319.847    
+      KODE = 1  NTRIAL =   5  T = 334.5849  P =  20000.0      V =  0.00000      BETA = 0.564643      Q =  0.00000    
+
+  LOOP $OLVER01 ITER    6:  43 VARS NOT CONVERGED, MAX ERR/TOL      14680.        TIME =     21.40
+
+      UOS BLOCK MIXER2   MODEL: MIXER                                             TIME =     21.44
+      KODE = 1  NTRIAL =  11  T = 310.0803  P =  20000.0      V = 4.914220E-02  BETA = 0.999996      Q =  0.00000    
+
+      UOS BLOCK PUMP3    MODEL: PUMP                                              TIME =     21.45
+      VOL-FLOW   =  0.4122E-03 , DELTA P    =  0.9000E+05 , PUMP EFF   =  0.2957    
+      FLUID PWR  =   37.10     , BRAKE PWR  =   125.5     , ELEC PWR   =   125.5    
+
+      UOS BLOCK HX2      MODEL: HEATER                                            TIME =     21.47
+      KODE = 2  NTRIAL =   7  T = 323.9532  P =  110000.      V =  0.00000      BETA = 0.430463      Q = -9153.10    
+
+      UOS BLOCK WASHCOL  MODEL: EXTRACT                                           TIME =     21.48
+
+      Convergence iterations:
+         OL   IL     Err/Tol
+          1    2      43.686    
+ 
+          2    2     0.59851    
+ 
+
+      UOS BLOCK ESTCOL   MODEL: RADFRAC                                           TIME =     21.50
+
+       Convergence iterations:
+         OL   ML   IL     Err/Tol
+          1    1    6      1643.7    
+          2    1    5      1768.6    
+          3    1    3      57.684    
+          4    1    1      54.591    
+          5    1    1      13.530    
+          6    1    1      2.8099    
+          7    1    1      1.6176    
+          8    1    1     0.26243    
+
+      UOS BLOCK B2       MODEL: HEATER                                            TIME =     21.58
+      KODE = 2  NTRIAL =   4  T = 298.1500  P =  20000.0      V =  0.00000      BETA =  1.00000      Q = -10766.2    
+
+      UOS BLOCK B3       MODEL: MIXER                                             TIME =     21.61
+      NO. TEMP ITER =    6     TEMP =  297.987    
+      KODE = 1  NTRIAL =   5  T = 297.9866  P =  20000.0      V =  0.00000      Q =  0.00000    
+
+      UOS BLOCK PUMP2    MODEL: PUMP                                              TIME =     21.62
+      VOL-FLOW   =  0.3313E-03 , DELTA P    =  0.3800E+06 , PUMP EFF   =  0.2957    
+      FLUID PWR  =   125.9     , BRAKE PWR  =   425.8     , ELEC PWR   =   425.8    
+
+      UOS BLOCK HX1      MODEL: HEATER                                            TIME =     21.66
+      KODE = 2  NTRIAL =   4  T = 353.5744  P =  400000.      V =  0.00000      Q =  35446.0    
+
+      UOS BLOCK REACTOR  MODEL: RCSTR                                             TIME =     21.66
+      REACTOR DUTY =   9026.04      VOLUME =   3.43511      RES TIME =   7565.94    
+      REACTOR T =   353.574      P =   400000.      V =   0.00000      BETA =  0.330666    
+
+      UOS BLOCK MEOHCOL  MODEL: RADFRAC                                           TIME =     24.17
+
+       Convergence iterations:
+         OL   ML   IL     Err/Tol
+          1    1    4  0.15304    
+
+      CONVERGENCE BLOCK $OLVER01  METHOD: WEGSTEIN                                TIME =     24.34
+      ITER   7 For Tear Streams: MEOHREC   EST1
+
+      --FLASH TEAR STREAM MEOHREC 
+      KODE = 1  NTRIAL =   8  T = 312.3667  P =  20000.0      V = 4.034057E-07  BETA = 1.426986E-05  Q =  0.00000    
+
+      --FLASH TEAR STREAM EST1    
+      NO. TEMP ITER =    5     TEMP =  325.632    
+      KODE = 1  NTRIAL =   8  T = 337.7595  P =  20000.0      V =  0.00000      BETA = 0.571067      Q =  0.00000    
+
+  LOOP $OLVER01 ITER    7:  43 VARS NOT CONVERGED, MAX ERR/TOL     -5521.2        TIME =     24.36
+
+      UOS BLOCK MIXER2   MODEL: MIXER                                             TIME =     24.42
+      KODE = 1  NTRIAL =   8  T = 310.0445  P =  20000.0      V = 3.222772E-04  BETA = 4.723796E-06  Q =  0.00000    
+
+      UOS BLOCK PUMP3    MODEL: PUMP                                              TIME =     24.42
+      VOL-FLOW   =  0.3985E-03 , DELTA P    =  0.9000E+05 , PUMP EFF   =  0.2957    
+      FLUID PWR  =   35.86     , BRAKE PWR  =   121.3     , ELEC PWR   =   121.3    
+
+      UOS BLOCK HX2      MODEL: HEATER                                            TIME =     24.45
+      KODE = 2  NTRIAL =   7  T = 323.9532  P =  110000.      V =  0.00000      BETA = 0.562715      Q = -11014.1    
+
+      UOS BLOCK WASHCOL  MODEL: EXTRACT                                           TIME =     24.47
+
+      Convergence iterations:
+         OL   IL     Err/Tol
+          1    2      37.067    
+ 
+          2    2     0.51738    
+ 
+
+      UOS BLOCK ESTCOL   MODEL: RADFRAC                                           TIME =     24.48
+
+       Convergence iterations:
+         OL   ML   IL     Err/Tol
+          1    1    3      573.87    
+          2    1    2      559.83    
+          3    1    2      88.106    
+          4    1    2      71.995    
+          5    1    1      10.813    
+          6    1    1      5.8742    
+          7    1    1      1.7930    
+          8    1    1     0.73244    
+
+      UOS BLOCK B2       MODEL: HEATER                                            TIME =     24.55
+      KODE = 2  NTRIAL =   4  T = 298.1500  P =  20000.0      V =  0.00000      BETA =  1.00000      Q = -10772.8    
+
+      UOS BLOCK B3       MODEL: MIXER                                             TIME =     24.57
+      NO. TEMP ITER =    6     TEMP =  297.985    
+      KODE = 1  NTRIAL =   5  T = 297.9848  P =  20000.0      V =  0.00000      Q =  0.00000    
+
+      UOS BLOCK PUMP2    MODEL: PUMP                                              TIME =     24.58
+      VOL-FLOW   =  0.3313E-03 , DELTA P    =  0.3800E+06 , PUMP EFF   =  0.2957    
+      FLUID PWR  =   125.9     , BRAKE PWR  =   425.7     , ELEC PWR   =   425.7    
+
+      UOS BLOCK HX1      MODEL: HEATER                                            TIME =     24.62
+      KODE = 2  NTRIAL =   4  T = 353.5744  P =  400000.      V =  0.00000      Q =  35448.5    
+
+      UOS BLOCK REACTOR  MODEL: RCSTR                                             TIME =     24.62
+      REACTOR DUTY =   15934.4      VOLUME =   3.44841      RES TIME =   7565.94    
+      REACTOR T =   353.574      P =   400000.      V =   0.00000      BETA =  0.321202    
+
+      UOS BLOCK MEOHCOL  MODEL: RADFRAC                                           TIME =     27.13
+
+       Convergence iterations:
+         OL   ML   IL     Err/Tol
+          1    1    3  0.34822E-01
+
+      CONVERGENCE BLOCK $OLVER01  METHOD: WEGSTEIN                                TIME =     27.30
+      ITER   8 For Tear Streams: MEOHREC   EST1
+
+      --FLASH TEAR STREAM MEOHREC 
+      KODE = 1  NTRIAL =   9  T = 312.7667  P =  20000.0      V = 2.318925E-02  BETA = 1.475859E-05  Q =  0.00000    
+
+      --FLASH TEAR STREAM EST1    
+      NO. TEMP ITER =    5     TEMP =  323.716    
+      KODE = 1  NTRIAL =   8  T = 336.3571  P =  20000.0      V =  0.00000      BETA = 0.543859      Q =  0.00000    
+
+  LOOP $OLVER01 ITER    8:  43 VARS NOT CONVERGED, MAX ERR/TOL      1953.1        TIME =     27.32
+
+      UOS BLOCK MIXER2   MODEL: MIXER                                             TIME =     27.36
+      KODE = 1  NTRIAL =   7  T = 310.1983  P =  20000.0      V = 1.259620E-02  BETA = 5.103672E-06  Q =  0.00000    
+
+      UOS BLOCK PUMP3    MODEL: PUMP                                              TIME =     27.36
+      VOL-FLOW   =  0.3997E-03 , DELTA P    =  0.9000E+05 , PUMP EFF   =  0.2957    
+      FLUID PWR  =   35.98     , BRAKE PWR  =   121.7     , ELEC PWR   =   121.7    
+
+      UOS BLOCK HX2      MODEL: HEATER                                            TIME =     27.39
+      KODE = 2  NTRIAL =   7  T = 323.9532  P =  110000.      V =  0.00000      BETA = 0.536689      Q = -10000.7    
+
+      UOS BLOCK WASHCOL  MODEL: EXTRACT                                           TIME =     27.40
+
+      Convergence iterations:
+         OL   IL     Err/Tol
+          1    1      7.9038    
+ 
+          2    2     0.10410    
+ 
+
+      UOS BLOCK ESTCOL   MODEL: RADFRAC                                           TIME =     27.42
+
+       Convergence iterations:
+         OL   ML   IL     Err/Tol
+          1    1    3      141.35    
+          2    1    2      153.17    
+          3    1    1      15.451    
+          4    1    1      12.015    
+          5    1    1      1.5142    
+          6    1    1      1.0714    
+          7    1    1     0.24117    
+
+      UOS BLOCK B2       MODEL: HEATER                                            TIME =     27.48
+      KODE = 2  NTRIAL =   4  T = 298.1500  P =  20000.0      V =  0.00000      BETA =  1.00000      Q = -10788.9    
+
+      UOS BLOCK B3       MODEL: MIXER                                             TIME =     27.50
+      NO. TEMP ITER =    6     TEMP =  297.991    
+      KODE = 1  NTRIAL =   5  T = 297.9912  P =  20000.0      V =  0.00000      Q =  0.00000    
+
+      UOS BLOCK PUMP2    MODEL: PUMP                                              TIME =     27.51
+      VOL-FLOW   =  0.3313E-03 , DELTA P    =  0.3800E+06 , PUMP EFF   =  0.2957    
+      FLUID PWR  =   125.9     , BRAKE PWR  =   425.8     , ELEC PWR   =   425.8    
+
+      UOS BLOCK HX1      MODEL: HEATER                                            TIME =     27.56
+      KODE = 2  NTRIAL =   4  T = 353.5744  P =  400000.      V =  0.00000      Q =  35438.0    
+
+      UOS BLOCK REACTOR  MODEL: RCSTR                                             TIME =     27.56
+      REACTOR DUTY =   14101.9      VOLUME =   3.44395      RES TIME =   7565.94    
+      REACTOR T =   353.574      P =   400000.      V =   0.00000      BETA =  0.321395    
+
+      UOS BLOCK MEOHCOL  MODEL: RADFRAC                                           TIME =     30.05
+
+       Convergence iterations:
+         OL   ML   IL     Err/Tol
+          1    1    3  0.50323E-02
+
+      CONVERGENCE BLOCK $OLVER01  METHOD: WEGSTEIN                                TIME =     30.23
+      ITER   9 For Tear Streams: MEOHREC   EST1
+
+      --FLASH TEAR STREAM MEOHREC 
+      KODE = 1  NTRIAL =   8  T = 312.9997  P =  20000.0      V = 2.137161E-02  BETA = 1.520841E-05  Q =  0.00000    
+
+      --FLASH TEAR STREAM EST1    
+      KODE = 1  NTRIAL =   8  T = 337.1856  P =  20000.0      V = 3.041200E-03  BETA = 0.449328      Q =  0.00000    
+
+  LOOP $OLVER01 ITER    9:  43 VARS NOT CONVERGED, MAX ERR/TOL      567.28        TIME =     30.24
+
+      UOS BLOCK MIXER2   MODEL: MIXER                                             TIME =     30.28
+      KODE = 1  NTRIAL =   7  T = 310.3040  P =  20000.0      V = 1.181837E-02  BETA = 5.511832E-06  Q =  0.00000    
+
+      UOS BLOCK PUMP3    MODEL: PUMP                                              TIME =     30.28
+      VOL-FLOW   =  0.1274E-02 , DELTA P    =  0.9000E+05 , PUMP EFF   =  0.2973    
+      FLUID PWR  =   114.7     , BRAKE PWR  =   385.7     , ELEC PWR   =   385.7    
+
+      UOS BLOCK HX2      MODEL: HEATER                                            TIME =     30.31
+      KODE = 2  NTRIAL =   7  T = 323.9532  P =  110000.      V =  0.00000      BETA = 0.541262      Q = -11187.1    
+
+      UOS BLOCK WASHCOL  MODEL: EXTRACT                                           TIME =     30.33
+
+      Convergence iterations:
+         OL   IL     Err/Tol
+          1    1      1.9290    
+ 
+          2    2     0.21531E-01
+ 
+
+      UOS BLOCK ESTCOL   MODEL: RADFRAC                                           TIME =     30.35
+
+       Convergence iterations:
+         OL   ML   IL     Err/Tol
+          1    1    3      240.01    
+          2    1    2      260.52    
+          3    1    1      24.659    
+          4    1    1      18.749    
+          5    1    1      2.6346    
+          6    1    1      1.6550    
+          7    1    1     0.41152    
+
+      UOS BLOCK B2       MODEL: HEATER                                            TIME =     30.40
+      KODE = 2  NTRIAL =   4  T = 298.1500  P =  20000.0      V =  0.00000      BETA =  1.00000      Q = -10823.5    
+
+      UOS BLOCK B3       MODEL: MIXER                                             TIME =     30.42
+      NO. TEMP ITER =    6     TEMP =  298.003    
+      KODE = 1  NTRIAL =   5  T = 298.0034  P =  20000.0      V =  0.00000      Q =  0.00000    
+
+      UOS BLOCK PUMP2    MODEL: PUMP                                              TIME =     30.43
+      VOL-FLOW   =  0.3313E-03 , DELTA P    =  0.3800E+06 , PUMP EFF   =  0.2957    
+      FLUID PWR  =   125.9     , BRAKE PWR  =   425.8     , ELEC PWR   =   425.8    
+
+      UOS BLOCK HX1      MODEL: HEATER                                            TIME =     30.47
+      KODE = 2  NTRIAL =   4  T = 353.5744  P =  400000.      V =  0.00000      Q =  35418.1    
+
+      UOS BLOCK REACTOR  MODEL: RCSTR                                             TIME =     30.47
+      REACTOR DUTY =   14144.3      VOLUME =   3.44322      RES TIME =   7565.94    
+      REACTOR T =   353.574      P =   400000.      V =   0.00000      BETA =  0.319789    
+
+      UOS BLOCK MEOHCOL  MODEL: RADFRAC                                           TIME =     33.16
+
+       Convergence iterations:
+         OL   ML   IL     Err/Tol
+          1    1    2  0.25166E-02
+
+      CONVERGENCE BLOCK $OLVER01  METHOD: WEGSTEIN                                TIME =     33.36
+      ITER  10 For Tear Streams: MEOHREC   EST1
+
+      --FLASH TEAR STREAM MEOHREC 
+      NO. TEMP ITER =    5     TEMP =  261.147    
+      KODE = 1  NTRIAL =   7  T = 261.1476  P =  20000.0      V =  0.00000      BETA = 0.999985      Q =  0.00000    
+
+      --FLASH TEAR STREAM EST1    
+      NO. TEMP ITER =    5     TEMP =  324.565    
+      KODE = 1  NTRIAL =   7  T = 337.0349  P =  20000.0      V =  0.00000      BETA = 0.549141      Q =  0.00000    
+
+  LOOP $OLVER01 ITER   10:  43 VARS NOT CONVERGED, MAX ERR/TOL      495.65        TIME =     33.38
+
+      UOS BLOCK MIXER2   MODEL: MIXER                                             TIME =     33.42
+      NO. TEMP ITER =    5     TEMP =  284.356    
+      KODE = 1  NTRIAL =   7  T = 284.3569  P =  20000.0      V =  0.00000      BETA = 0.999993      Q =  0.00000    
+
+      UOS BLOCK PUMP3    MODEL: PUMP                                              TIME =     33.42
+      VOL-FLOW   =  0.4011E-03 , DELTA P    =  0.9000E+05 , PUMP EFF   =  0.2957    
+      FLUID PWR  =   36.10     , BRAKE PWR  =   122.1     , ELEC PWR   =   122.1    
+
+      UOS BLOCK HX2      MODEL: HEATER                                            TIME =     33.45
+      KODE = 2  NTRIAL =   7  T = 323.9532  P =  110000.      V =  0.00000      BETA = 0.541427      Q = -10589.7    
+
+      UOS BLOCK WASHCOL  MODEL: EXTRACT                                           TIME =     33.46
+
+      Convergence iterations:
+         OL   IL     Err/Tol
+          1    1      5.1859    
+ 
+          2    1     0.13999E-01
+ 
+
+      UOS BLOCK ESTCOL   MODEL: RADFRAC                                           TIME =     33.48
+
+       Convergence iterations:
+         OL   ML   IL     Err/Tol
+          1    1    4      1235.7    
+          2    1    3      1256.8    
+          3    1    2      46.636    
+          4    1    1      34.621    
+          5    1    1      22.024    
+          6    1    1      2.8815    
+          7    1    1      1.5212    
+          8    1    1     0.43530    
+
+      UOS BLOCK B2       MODEL: HEATER                                            TIME =     33.55
+      KODE = 2  NTRIAL =   4  T = 298.1500  P =  20000.0      V =  0.00000      BETA =  1.00000      Q = -11167.9    
+
+      UOS BLOCK B3       MODEL: MIXER                                             TIME =     33.57
+      NO. TEMP ITER =    6     TEMP =  298.067    
+      KODE = 1  NTRIAL =   5  T = 298.0674  P =  20000.0      V =  0.00000      Q =  0.00000    
+
+      UOS BLOCK PUMP2    MODEL: PUMP                                              TIME =     33.58
+      VOL-FLOW   =  0.3314E-03 , DELTA P    =  0.3800E+06 , PUMP EFF   =  0.2957    
+      FLUID PWR  =   125.9     , BRAKE PWR  =   425.9     , ELEC PWR   =   425.9    
+
+      UOS BLOCK HX1      MODEL: HEATER                                            TIME =     33.62
+      KODE = 2  NTRIAL =   4  T = 353.5744  P =  400000.      V =  0.00000      Q =  35310.7    
+
+      UOS BLOCK REACTOR  MODEL: RCSTR                                             TIME =     33.62
+      REACTOR DUTY =   24599.2      VOLUME =   3.46058      RES TIME =   7565.94    
+      REACTOR T =   353.574      P =   400000.      V =   0.00000      BETA =  0.309243    
+
+      UOS BLOCK MEOHCOL  MODEL: RADFRAC                                           TIME =     36.26
+
+       Convergence iterations:
+         OL   ML   IL     Err/Tol
+          1    1    3  0.37287E-01
+
+      CONVERGENCE BLOCK $OLVER01  METHOD: WEGSTEIN                                TIME =     36.44
+      ITER  11 For Tear Streams: MEOHREC   EST1
+
+      --FLASH TEAR STREAM MEOHREC 
+      KODE = 1  NTRIAL =  10  T = 313.0584  P =  20000.0      V = 9.523716E-03  BETA = 0.999985      Q =  0.00000    
+
+      --FLASH TEAR STREAM EST1    
+      NO. TEMP ITER =    5     TEMP =  323.127    
+      KODE = 1  NTRIAL =   8  T = 336.3461  P =  20000.0      V =  0.00000      BETA = 0.518594      Q =  0.00000    
+
+  LOOP $OLVER01 ITER   11:  43 VARS NOT CONVERGED, MAX ERR/TOL      2056.0        TIME =     36.46
+
+      UOS BLOCK MIXER2   MODEL: MIXER                                             TIME =     36.49
+      KODE = 1  NTRIAL =  10  T = 310.3449  P =  20000.0      V = 5.686113E-03  BETA = 0.999994      Q =  0.00000    
+
+      UOS BLOCK PUMP3    MODEL: PUMP                                              TIME =     36.50
+      VOL-FLOW   =  0.4018E-03 , DELTA P    =  0.9000E+05 , PUMP EFF   =  0.2957    
+      FLUID PWR  =   36.16     , BRAKE PWR  =   122.3     , ELEC PWR   =   122.3    
+
+      UOS BLOCK HX2      MODEL: HEATER                                            TIME =     36.53
+      KODE = 2  NTRIAL =   6  T = 323.9532  P =  110000.      V =  0.00000      BETA = 0.511715      Q = -10113.3    
+
+      UOS BLOCK WASHCOL  MODEL: EXTRACT                                           TIME =     36.55
+
+      Convergence iterations:
+         OL   IL     Err/Tol
+          1    1      9.5282    
+ 
+          2    2     0.12454    
+ 
+
+      UOS BLOCK ESTCOL   MODEL: RADFRAC                                           TIME =     36.57
+
+       Convergence iterations:
+         OL   ML   IL     Err/Tol
+          1    1    4      883.94    
+          2    1    3      937.92    
+          3    1    2      98.181    
+          4    1    2      74.420    
+          5    1    1      9.0441    
+          6    1    2      6.3611    
+          7    1    1      1.0819    
+          8    1    1     0.67106    
+
+      UOS BLOCK B2       MODEL: HEATER                                            TIME =     36.64
+      KODE = 2  NTRIAL =   4  T = 298.1500  P =  20000.0      V =  0.00000      BETA =  1.00000      Q = -10869.9    
+
+      UOS BLOCK B3       MODEL: MIXER                                             TIME =     36.66
+      NO. TEMP ITER =    6     TEMP =  298.017    
+      KODE = 1  NTRIAL =   5  T = 298.0166  P =  20000.0      V =  0.00000      Q =  0.00000    
+
+      UOS BLOCK PUMP2    MODEL: PUMP                                              TIME =     36.67
+      VOL-FLOW   =  0.3313E-03 , DELTA P    =  0.3800E+06 , PUMP EFF   =  0.2957    
+      FLUID PWR  =   125.9     , BRAKE PWR  =   425.8     , ELEC PWR   =   425.8    
+
+      UOS BLOCK HX1      MODEL: HEATER                                            TIME =     36.71
+      KODE = 2  NTRIAL =   4  T = 353.5744  P =  400000.      V =  0.00000      Q =  35396.4    
+
+      UOS BLOCK REACTOR  MODEL: RCSTR                                             TIME =     36.71
+      REACTOR DUTY =   14981.6      VOLUME =   3.44436      RES TIME =   7565.94    
+      REACTOR T =   353.574      P =   400000.      V =   0.00000      BETA =  0.318105    
+
+      UOS BLOCK MEOHCOL  MODEL: RADFRAC                                           TIME =     39.17
+
+       Convergence iterations:
+         OL   ML   IL     Err/Tol
+          1    1    3  0.32768E-01
+
+      CONVERGENCE BLOCK $OLVER01  METHOD: WEGSTEIN                                TIME =     39.35
+      ITER  12 For Tear Streams: MEOHREC   EST1
+
+      --FLASH TEAR STREAM MEOHREC 
+      KODE = 1  NTRIAL =   7  T = 313.0174  P =  20000.0      V = 4.898278E-04  BETA = 1.539531E-05  Q =  0.00000    
+
+      --FLASH TEAR STREAM EST1    
+      KODE = 1  NTRIAL =   9  T = 337.0298  P =  20000.0      V = 1.156182E-04  BETA = 0.454477      Q =  0.00000    
+
+  LOOP $OLVER01 ITER   12:  43 VARS NOT CONVERGED, MAX ERR/TOL     -1531.6        TIME =     39.37
+
+      UOS BLOCK MIXER2   MODEL: MIXER                                             TIME =     39.41
+      KODE = 1  NTRIAL =   7  T = 310.3379  P =  20000.0      V = 9.251956E-04  BETA = 5.751113E-06  Q =  0.00000    
+
+      UOS BLOCK PUMP3    MODEL: PUMP                                              TIME =     39.41
+      VOL-FLOW   =  0.4334E-03 , DELTA P    =  0.9000E+05 , PUMP EFF   =  0.2957    
+      FLUID PWR  =   39.00     , BRAKE PWR  =   131.9     , ELEC PWR   =   131.9    
+
+      UOS BLOCK HX2      MODEL: HEATER                                            TIME =     39.43
+      KODE = 2  NTRIAL =   7  T = 323.9532  P =  110000.      V =  0.00000      BETA = 0.537822      Q = -10569.8    
+
+      UOS BLOCK WASHCOL  MODEL: EXTRACT                                           TIME =     39.45
+
+      Convergence iterations:
+         OL   IL     Err/Tol
+          1    1      7.5631    
+ 
+          2    2     0.11074    
+ 
+
+      UOS BLOCK ESTCOL   MODEL: RADFRAC                                           TIME =     39.46
+
+       Convergence iterations:
+         OL   ML   IL     Err/Tol
+          1    1    2      84.172    
+          2    1    2      90.493    
+          3    1    1      9.0910    
+          4    1    2      7.0250    
+          5    1    1     0.87908    
+
+      UOS BLOCK B2       MODEL: HEATER                                            TIME =     39.51
+      KODE = 2  NTRIAL =   4  T = 298.1500  P =  20000.0      V =  0.00000      BETA =  1.00000      Q = -10887.2    
+
+      UOS BLOCK B3       MODEL: MIXER                                             TIME =     39.53
+      NO. TEMP ITER =    6     TEMP =  298.021    
+      KODE = 1  NTRIAL =   5  T = 298.0211  P =  20000.0      V =  0.00000      Q =  0.00000    
+
+      UOS BLOCK PUMP2    MODEL: PUMP                                              TIME =     39.55
+      VOL-FLOW   =  0.3313E-03 , DELTA P    =  0.3800E+06 , PUMP EFF   =  0.2957    
+      FLUID PWR  =   125.9     , BRAKE PWR  =   425.8     , ELEC PWR   =   425.8    
+
+      UOS BLOCK HX1      MODEL: HEATER                                            TIME =     39.59
+      KODE = 2  NTRIAL =   4  T = 353.5744  P =  400000.      V =  0.00000      Q =  35388.9    
+
+      UOS BLOCK REACTOR  MODEL: RCSTR                                             TIME =     39.59
+      REACTOR DUTY =   15664.5      VOLUME =   3.44555      RES TIME =   7565.94    
+      REACTOR T =   353.574      P =   400000.      V =   0.00000      BETA =  0.317324    
+
+      UOS BLOCK MEOHCOL  MODEL: RADFRAC                                           TIME =     41.71
+
+       Convergence iterations:
+         OL   ML   IL     Err/Tol
+          1    1    2  0.22292E-02
+
+      CONVERGENCE BLOCK $OLVER01  METHOD: WEGSTEIN                                TIME =     41.88
+      ITER  13 For Tear Streams: MEOHREC   EST1
+
+      --FLASH TEAR STREAM MEOHREC 
+      KODE = 1  NTRIAL =   7  T = 313.0754  P =  20000.0      V = 3.508301E-03  BETA = 1.545489E-05  Q =  0.00000    
+
+      --FLASH TEAR STREAM EST1    
+      NO. TEMP ITER =    5     TEMP =  324.302    
+      KODE = 1  NTRIAL =   7  T = 336.9749  P =  20000.0      V =  0.00000      BETA = 0.543283      Q =  0.00000    
+
+  LOOP $OLVER01 ITER   13:  40 VARS NOT CONVERGED, MAX ERR/TOL      141.58        TIME =     41.89
+
+      UOS BLOCK MIXER2   MODEL: MIXER                                             TIME =     41.93
+      KODE = 1  NTRIAL =   6  T = 310.3600  P =  20000.0      V = 2.543896E-03  BETA = 5.801901E-06  Q =  0.00000    
+
+      UOS BLOCK PUMP3    MODEL: PUMP                                              TIME =     41.93
+      VOL-FLOW   =  0.4000E-03 , DELTA P    =  0.9000E+05 , PUMP EFF   =  0.2957    
+      FLUID PWR  =   36.00     , BRAKE PWR  =   121.8     , ELEC PWR   =   121.8    
+
+      UOS BLOCK HX2      MODEL: HEATER                                            TIME =     41.96
+      KODE = 2  NTRIAL =   7  T = 323.9532  P =  110000.      V =  0.00000      BETA = 0.535704      Q = -10515.1    
+
+      UOS BLOCK WASHCOL  MODEL: EXTRACT                                           TIME =     41.97
+
+      Convergence iterations:
+         OL   IL     Err/Tol
+          1    1     0.63960    
+ 
+
+      UOS BLOCK ESTCOL   MODEL: RADFRAC                                           TIME =     41.99
+
+       Convergence iterations:
+         OL   ML   IL     Err/Tol
+          1    1    2      12.832    
+          2    1    1      13.704    
+          3    1    1      1.3939    
+          4    1    1      1.0723    
+          5    1    1     0.12759    
+
+      UOS BLOCK B2       MODEL: HEATER                                            TIME =     42.03
+      KODE = 2  NTRIAL =   4  T = 298.1500  P =  20000.0      V =  0.00000      BETA =  1.00000      Q = -10890.2    
+
+      UOS BLOCK B3       MODEL: MIXER                                             TIME =     42.05
+      NO. TEMP ITER =    6     TEMP =  298.022    
+      KODE = 1  NTRIAL =   5  T = 298.0218  P =  20000.0      V =  0.00000      Q =  0.00000    
+
+      UOS BLOCK PUMP2    MODEL: PUMP                                              TIME =     42.06
+      VOL-FLOW   =  0.3313E-03 , DELTA P    =  0.3800E+06 , PUMP EFF   =  0.2957    
+      FLUID PWR  =   125.9     , BRAKE PWR  =   425.8     , ELEC PWR   =   425.8    
+
+      UOS BLOCK HX1      MODEL: HEATER                                            TIME =     42.10
+      KODE = 2  NTRIAL =   4  T = 353.5744  P =  400000.      V =  0.00000      Q =  35387.7    
+
+      UOS BLOCK REACTOR  MODEL: RCSTR                                             TIME =     42.10
+      REACTOR DUTY =   15418.1      VOLUME =   3.44497      RES TIME =   7565.94    
+      REACTOR T =   353.574      P =   400000.      V =   0.00000      BETA =  0.317322    
+
+      UOS BLOCK MEOHCOL  MODEL: RADFRAC                                           TIME =     44.59
+
+       Convergence iterations:
+         OL   ML   IL     Err/Tol
+          1    1    2  0.42022E-03
+
+      CONVERGENCE BLOCK $OLVER01  METHOD: WEGSTEIN                                TIME =     44.76
+      ITER  14 For Tear Streams: MEOHREC   EST1
+
+      --FLASH TEAR STREAM MEOHREC 
+      KODE = 1  NTRIAL =   5  T = 313.0784  P =  20000.0      V = 1.413765E-03  BETA = 1.548040E-05  Q =  0.00000    
+
+      --FLASH TEAR STREAM EST1    
+      NO. TEMP ITER =    5     TEMP =  324.066    
+      KODE = 1  NTRIAL =   8  T = 336.6993  P =  20000.0      V =  0.00000      BETA = 0.543944      Q =  0.00000    
+
+  LOOP $OLVER01 ITER   14:  43 VARS NOT CONVERGED, MAX ERR/TOL      74.161        TIME =     44.78
+
+      UOS BLOCK MIXER2   MODEL: MIXER                                             TIME =     44.82
+      KODE = 1  NTRIAL =   6  T = 310.3639  P =  20000.0      V = 1.445083E-03  BETA = 5.830928E-06  Q =  0.00000    
+
+      UOS BLOCK PUMP3    MODEL: PUMP                                              TIME =     44.82
+      VOL-FLOW   =  0.3998E-03 , DELTA P    =  0.9000E+05 , PUMP EFF   =  0.2957    
+      FLUID PWR  =   35.98     , BRAKE PWR  =   121.7     , ELEC PWR   =   121.7    
+
+      UOS BLOCK HX2      MODEL: HEATER                                            TIME =     44.85
+      KODE = 2  NTRIAL =   7  T = 323.9532  P =  110000.      V =  0.00000      BETA = 0.536532      Q = -10285.6    
+
+      UOS BLOCK WASHCOL  MODEL: EXTRACT                                           TIME =     44.86
+
+      Convergence iterations:
+         OL   IL     Err/Tol
+          1    1     0.13031    
+ 
+
+      UOS BLOCK ESTCOL   MODEL: RADFRAC                                           TIME =     44.88
+
+       Convergence iterations:
+         OL   ML   IL     Err/Tol
+          1    1    2      32.311    
+          2    1    1      34.762    
+          3    1    1      3.4890    
+          4    1    1      2.6623    
+          5    1    1     0.33159    
+
+      UOS BLOCK B2       MODEL: HEATER                                            TIME =     44.92
+      KODE = 2  NTRIAL =   4  T = 298.1500  P =  20000.0      V =  0.00000      BETA =  1.00000      Q = -10897.6    
+
+      UOS BLOCK B3       MODEL: MIXER                                             TIME =     44.94
+      NO. TEMP ITER =    6     TEMP =  298.024    
+      KODE = 1  NTRIAL =   5  T = 298.0236  P =  20000.0      V =  0.00000      Q =  0.00000    
+
+      UOS BLOCK PUMP2    MODEL: PUMP                                              TIME =     44.96
+      VOL-FLOW   =  0.3313E-03 , DELTA P    =  0.3800E+06 , PUMP EFF   =  0.2957    
+      FLUID PWR  =   125.9     , BRAKE PWR  =   425.8     , ELEC PWR   =   425.8    
+
+      UOS BLOCK HX1      MODEL: HEATER                                            TIME =     44.99
+      KODE = 2  NTRIAL =   4  T = 353.5744  P =  400000.      V =  0.00000      Q =  35384.8    
+
+      UOS BLOCK REACTOR  MODEL: RCSTR                                             TIME =     45.00
+      REACTOR DUTY =   15571.5      VOLUME =   3.44497      RES TIME =   7565.46    
+      REACTOR T =   353.574      P =   400000.      V =   0.00000      BETA =  0.317067    
+
+      UOS BLOCK MEOHCOL  MODEL: RADFRAC                                           TIME =     45.73
+
+       Convergence iterations:
+         OL   ML   IL     Err/Tol
+          1    1    2  0.61931E-03
+
+      CONVERGENCE BLOCK $OLVER01  METHOD: WEGSTEIN                                TIME =     45.91
+      ITER  15 For Tear Streams: MEOHREC   EST1
+
+      --FLASH TEAR STREAM MEOHREC 
+      NO. TEMP ITER =    4     TEMP =  312.903    
+      KODE = 1  NTRIAL =   5  T = 312.9058  P =  20000.0      V =  0.00000      BETA = 0.999985      Q =  0.00000    
+
+      --FLASH TEAR STREAM EST1    
+      KODE = 1  NTRIAL =   9  T = 336.9828  P =  20000.0      V = 4.000893E-04  BETA = 0.456378      Q =  0.00000    
+
+  LOOP $OLVER01 ITER   15:  40 VARS NOT CONVERGED, MAX ERR/TOL      35.528        TIME =     45.92
+
+      UOS BLOCK MIXER2   MODEL: MIXER                                             TIME =     45.96
+      KODE = 1  NTRIAL =   5  T = 310.3647  P =  20000.0      V = 4.948727E-04  BETA = 5.847149E-06  Q =  0.00000    
+
+      UOS BLOCK PUMP3    MODEL: PUMP                                              TIME =     45.96
+      VOL-FLOW   =  0.5163E-03 , DELTA P    =  0.9000E+05 , PUMP EFF   =  0.2957    
+      FLUID PWR  =   46.47     , BRAKE PWR  =   157.2     , ELEC PWR   =   157.2    
+
+      UOS BLOCK HX2      MODEL: HEATER                                            TIME =     45.99
+      KODE = 2  NTRIAL =   7  T = 323.9532  P =  110000.      V =  0.00000      BETA = 0.535820      Q = -10593.4    
+
+      UOS BLOCK WASHCOL  MODEL: EXTRACT                                           TIME =     46.00
+
+      Convergence iterations:
+         OL   IL     Err/Tol
+          1    1     0.15806    
+ 
+
+      UOS BLOCK ESTCOL   MODEL: RADFRAC                                           TIME =     46.02
+
+       Convergence iterations:
+         OL   ML   IL     Err/Tol
+          1    1    2      26.834    
+          2    1    1      28.651    
+          3    1    1      2.9346    
+          4    1    1      2.2038    
+          5    1    1     0.27397    
+
+      UOS BLOCK B2       MODEL: HEATER                                            TIME =     46.06
+      KODE = 2  NTRIAL =   4  T = 298.1500  P =  20000.0      V =  0.00000      BETA =  1.00000      Q = -10904.3    
+
+      UOS BLOCK B3       MODEL: MIXER                                             TIME =     46.08
+      NO. TEMP ITER =    6     TEMP =  298.025    
+      KODE = 1  NTRIAL =   5  T = 298.0252  P =  20000.0      V =  0.00000      Q =  0.00000    
+
+      UOS BLOCK PUMP2    MODEL: PUMP                                              TIME =     46.09
+      VOL-FLOW   =  0.3313E-03 , DELTA P    =  0.3800E+06 , PUMP EFF   =  0.2957    
+      FLUID PWR  =   125.9     , BRAKE PWR  =   425.8     , ELEC PWR   =   425.8    
+
+      UOS BLOCK HX1      MODEL: HEATER                                            TIME =     46.13
+      KODE = 2  NTRIAL =   4  T = 353.5744  P =  400000.      V =  0.00000      Q =  35382.2    
+
+      UOS BLOCK REACTOR  MODEL: RCSTR                                             TIME =     46.13
+      REACTOR DUTY =   15705.3      VOLUME =   3.44541      RES TIME =   7565.94    
+      REACTOR T =   353.574      P =   400000.      V =   0.00000      BETA =  0.316886    
+
+      UOS BLOCK MEOHCOL  MODEL: RADFRAC                                           TIME =     48.30
+
+       Convergence iterations:
+         OL   ML   IL     Err/Tol
+          1    1    2  0.48839E-03
+
+      CONVERGENCE BLOCK $OLVER01  METHOD: WEGSTEIN                                TIME =     48.46
+      ITER  16 For Tear Streams: MEOHREC   EST1
+
+      --FLASH TEAR STREAM MEOHREC 
+      KODE = 1  NTRIAL =  10  T = 313.0857  P =  20000.0      V = 5.698211E-04  BETA = 0.999984      Q =  0.00000    
+
+      --FLASH TEAR STREAM EST1    
+      KODE = 1  NTRIAL =   7  T = 336.9285  P =  20000.0      V = 5.946128E-04  BETA = 0.541212      Q =  0.00000    
+
+  LOOP $OLVER01 ITER   16:  37 VARS NOT CONVERGED, MAX ERR/TOL      28.257        TIME =     48.47
+
+      UOS BLOCK MIXER2   MODEL: MIXER                                             TIME =     48.51
+      KODE = 1  NTRIAL =   5  T = 310.3682  P =  20000.0      V = 1.005304E-03  BETA = 5.851763E-06  Q =  0.00000    
+
+      UOS BLOCK PUMP3    MODEL: PUMP                                              TIME =     48.51
+      VOL-FLOW   =  0.5737E-03 , DELTA P    =  0.9000E+05 , PUMP EFF   =  0.2957    
+      FLUID PWR  =   51.64     , BRAKE PWR  =   174.7     , ELEC PWR   =   174.7    
+
+      UOS BLOCK HX2      MODEL: HEATER                                            TIME =     48.54
+      KODE = 2  NTRIAL =   7  T = 323.9532  P =  110000.      V =  0.00000      BETA = 0.533372      Q = -10595.4    
+
+      UOS BLOCK WASHCOL  MODEL: EXTRACT                                           TIME =     48.55
+
+      Convergence iterations:
+         OL   IL     Err/Tol
+          1    1     0.70988    
+ 
+
+      UOS BLOCK ESTCOL   MODEL: RADFRAC                                           TIME =     48.56
+
+       Convergence iterations:
+         OL   ML   IL     Err/Tol
+          1    1    2      7.1746    
+          2    1    2      7.6113    
+          3    1    1     0.78408    
+
+      UOS BLOCK B2       MODEL: HEATER                                            TIME =     48.60
+      KODE = 2  NTRIAL =   4  T = 298.1500  P =  20000.0      V =  0.00000      BETA =  1.00000      Q = -10902.3    
+
+      UOS BLOCK B3       MODEL: MIXER                                             TIME =     48.62
+      NO. TEMP ITER =    6     TEMP =  298.025    
+      KODE = 1  NTRIAL =   5  T = 298.0247  P =  20000.0      V =  0.00000      Q =  0.00000    
+
+      UOS BLOCK PUMP2    MODEL: PUMP                                              TIME =     48.63
+      VOL-FLOW   =  0.3313E-03 , DELTA P    =  0.3800E+06 , PUMP EFF   =  0.2957    
+      FLUID PWR  =   125.9     , BRAKE PWR  =   425.8     , ELEC PWR   =   425.8    
+
+      UOS BLOCK HX1      MODEL: HEATER                                            TIME =     48.67
+      KODE = 2  NTRIAL =   4  T = 353.5744  P =  400000.      V =  0.00000      Q =  35382.9    
+
+      UOS BLOCK REACTOR  MODEL: RCSTR                                             TIME =     48.67
+      REACTOR DUTY =   15630.6      VOLUME =   3.44541      RES TIME =   7566.28    
+      REACTOR T =   353.574      P =   400000.      V =   0.00000      BETA =  0.316930    
+
+      UOS BLOCK MEOHCOL  MODEL: RADFRAC                                           TIME =     49.40
+
+       Convergence iterations:
+         OL   ML   IL     Err/Tol
+          1    1    2  0.17833E-03
+
+      CONVERGENCE BLOCK $OLVER01  METHOD: WEGSTEIN                                TIME =     49.57
+      ITER  17 For Tear Streams: MEOHREC   EST1
+
+      --FLASH TEAR STREAM MEOHREC 
+      KODE = 1  NTRIAL =   5  T = 313.0838  P =  20000.0      V = 8.960018E-05  BETA = 1.550189E-05  Q =  0.00000    
+
+      --FLASH TEAR STREAM EST1    
+      KODE = 1  NTRIAL =   7  T = 336.9720  P =  20000.0      V =  0.00000      BETA = 0.543217      Q =  0.00000    
+
+  LOOP $OLVER01 ITER   17:  36 VARS NOT CONVERGED, MAX ERR/TOL     -143.29        TIME =     49.58
+
+      UOS BLOCK MIXER2   MODEL: MIXER                                             TIME =     49.62
+      KODE = 1  NTRIAL =   5  T = 310.3680  P =  20000.0      V = 7.515523E-04  BETA = 5.854523E-06  Q =  0.00000    
+
+      UOS BLOCK PUMP3    MODEL: PUMP                                              TIME =     49.62
+      VOL-FLOW   =  0.4000E-03 , DELTA P    =  0.9000E+05 , PUMP EFF   =  0.2957    
+      FLUID PWR  =   36.00     , BRAKE PWR  =   121.8     , ELEC PWR   =   121.8    
+
+      UOS BLOCK HX2      MODEL: HEATER                                            TIME =     49.65
+      KODE = 2  NTRIAL =   7  T = 323.9532  P =  110000.      V =  0.00000      BETA = 0.535638      Q = -10513.4    
+
+      UOS BLOCK WASHCOL  MODEL: EXTRACT                                           TIME =     49.66
+
+      Convergence iterations:
+         OL   IL     Err/Tol
+          1    1     0.60179    
+ 
+
+      UOS BLOCK ESTCOL   MODEL: RADFRAC                                           TIME =     49.68
+
+       Convergence iterations:
+         OL   ML   IL     Err/Tol
+          1    1    2      6.1876    
+          2    1    2      6.7251    
+          3    1    1     0.58609    
+
+      UOS BLOCK B2       MODEL: HEATER                                            TIME =     49.71
+      KODE = 2  NTRIAL =   4  T = 298.1500  P =  20000.0      V =  0.00000      BETA =  1.00000      Q = -10903.9    
+
+      UOS BLOCK B3       MODEL: MIXER                                             TIME =     49.73
+      NO. TEMP ITER =    6     TEMP =  298.025    
+      KODE = 1  NTRIAL =   5  T = 298.0250  P =  20000.0      V =  0.00000      Q =  0.00000    
+
+      UOS BLOCK PUMP2    MODEL: PUMP                                              TIME =     49.75
+      VOL-FLOW   =  0.3313E-03 , DELTA P    =  0.3800E+06 , PUMP EFF   =  0.2957    
+      FLUID PWR  =   125.9     , BRAKE PWR  =   425.8     , ELEC PWR   =   425.8    
+
+      UOS BLOCK HX1      MODEL: HEATER                                            TIME =     49.78
+      KODE = 2  NTRIAL =   4  T = 353.5744  P =  400000.      V =  0.00000      Q =  35382.4    
+
+      UOS BLOCK REACTOR  MODEL: RCSTR                                             TIME =     49.79
+      REACTOR DUTY =   15666.8      VOLUME =   3.44541      RES TIME =   7566.15    
+      REACTOR T =   353.574      P =   400000.      V =   0.00000      BETA =  0.316887    
+
+      UOS BLOCK MEOHCOL  MODEL: RADFRAC                                           TIME =     50.52
+
+       Convergence iterations:
+         OL   ML   IL     Err/Tol
+          1    1    2  0.12948E-03
+
+      CONVERGENCE BLOCK $OLVER01  METHOD: WEGSTEIN                                TIME =     50.69
+      ITER  18 For Tear Streams: MEOHREC   EST1
+
+      --FLASH TEAR STREAM MEOHREC 
+      KODE = 1  NTRIAL =   5  T = 313.0843  P =  20000.0      V = 4.777950E-05  BETA = 1.550313E-05  Q =  0.00000    
+
+      --FLASH TEAR STREAM EST1    
+      KODE = 1  NTRIAL =   8  T = 336.9694  P =  20000.0      V = 5.800472E-06  BETA = 0.456894      Q =  0.00000    
+
+  LOOP $OLVER01 ITER   18:  26 VARS NOT CONVERGED, MAX ERR/TOL      7.3798        TIME =     50.70
+
+      UOS BLOCK MIXER2   MODEL: MIXER                                             TIME =     50.74
+      KODE = 1  NTRIAL =   5  T = 310.3683  P =  20000.0      V = 7.298254E-04  BETA = 5.855796E-06  Q =  0.00000    
+
+      UOS BLOCK PUMP3    MODEL: PUMP                                              TIME =     50.74
+      VOL-FLOW   =  0.4017E-03 , DELTA P    =  0.9000E+05 , PUMP EFF   =  0.2957    
+      FLUID PWR  =   36.16     , BRAKE PWR  =   122.3     , ELEC PWR   =   122.3    
+
+      UOS BLOCK HX2      MODEL: HEATER                                            TIME =     50.77
+      KODE = 2  NTRIAL =   7  T = 323.9532  P =  110000.      V =  0.00000      BETA = 0.535527      Q = -10512.9    
+
+      UOS BLOCK WASHCOL  MODEL: EXTRACT                                           TIME =     50.79
+
+      Convergence iterations:
+         OL   IL     Err/Tol
+          1    1     0.37381E-01
+ 
+
+      UOS BLOCK ESTCOL   MODEL: RADFRAC                                           TIME =     50.80
+
+       Convergence iterations:
+         OL   ML   IL     Err/Tol
+          1    1    1      1.3102    
+          2    1    1      1.3032    
+          3    1    1     0.16942    
+
+      UOS BLOCK B2       MODEL: HEATER                                            TIME =     50.84
+      KODE = 2  NTRIAL =   4  T = 298.1500  P =  20000.0      V =  0.00000      BETA =  1.00000      Q = -10904.2    
+
+      UOS BLOCK B3       MODEL: MIXER                                             TIME =     50.85
+      NO. TEMP ITER =    6     TEMP =  298.025    
+      KODE = 1  NTRIAL =   5  T = 298.0251  P =  20000.0      V =  0.00000      Q =  0.00000    
+
+      UOS BLOCK PUMP2    MODEL: PUMP                                              TIME =     50.87
+      VOL-FLOW   =  0.3313E-03 , DELTA P    =  0.3800E+06 , PUMP EFF   =  0.2957    
+      FLUID PWR  =   125.9     , BRAKE PWR  =   425.8     , ELEC PWR   =   425.8    
+
+      UOS BLOCK HX1      MODEL: HEATER                                            TIME =     50.90
+      KODE = 2  NTRIAL =   4  T = 353.5744  P =  400000.      V =  0.00000      Q =  35382.2    
+
+      UOS BLOCK REACTOR  MODEL: RCSTR                                             TIME =     50.91
+      REACTOR DUTY =   15669.6      VOLUME =   3.44541      RES TIME =   7566.14    
+      REACTOR T =   353.574      P =   400000.      V =   0.00000      BETA =  0.316880    
+
+      UOS BLOCK MEOHCOL  MODEL: RADFRAC                                           TIME =     51.63
+
+       Convergence iterations:
+         OL   ML   IL     Err/Tol
+          1    1    2  0.26797E-04
+
+      CONVERGENCE BLOCK $OLVER01  METHOD: WEGSTEIN                                TIME =     51.80
+      ITER  19 For Tear Streams: MEOHREC   EST1
+
+      --FLASH TEAR STREAM MEOHREC 
+      NO. TEMP ITER =    4     TEMP =  313.059    
+      KODE = 1  NTRIAL =   4  T = 313.0618  P =  20000.0      V =  0.00000      BETA = 0.999984      Q =  0.00000    
+
+      --FLASH TEAR STREAM EST1    
+      NO. TEMP ITER =    5     TEMP =  324.294    
+      KODE = 1  NTRIAL =   5  T = 336.9674  P =  20000.0      V =  0.00000      BETA = 0.543092      Q =  0.00000    
+
+  LOOP $OLVER01 ITER   19:   1 VARS NOT CONVERGED, MAX ERR/TOL      1.0501        TIME =     51.81
+
+      UOS BLOCK MIXER2   MODEL: MIXER                                             TIME =     51.86
+      KODE = 1  NTRIAL =   4  T = 310.3683  P =  20000.0      V = 6.775684E-04  BETA = 5.856628E-06  Q =  0.00000    
+
+      UOS BLOCK PUMP3    MODEL: PUMP                                              TIME =     51.86
+      VOL-FLOW   =  0.4000E-03 , DELTA P    =  0.9000E+05 , PUMP EFF   =  0.2957    
+      FLUID PWR  =   36.00     , BRAKE PWR  =   121.8     , ELEC PWR   =   121.8    
+
+      UOS BLOCK HX2      MODEL: HEATER                                            TIME =     51.89
+      KODE = 2  NTRIAL =   7  T = 323.9532  P =  110000.      V =  0.00000      BETA = 0.535518      Q = -10510.4    
+
+      UOS BLOCK WASHCOL  MODEL: EXTRACT                                           TIME =     51.90
+
+      Convergence iterations:
+         OL   IL     Err/Tol
+          1    1     0.71763E-02
+ 
+
+      UOS BLOCK ESTCOL   MODEL: RADFRAC                                           TIME =     51.92
+
+       Convergence iterations:
+         OL   ML   IL     Err/Tol
+          1    1    1      1.0685    
+          2    1    1      1.1299    
+          3    1    1     0.13161    
+
+      UOS BLOCK B2       MODEL: HEATER                                            TIME =     51.96
+      KODE = 2  NTRIAL =   4  T = 298.1500  P =  20000.0      V =  0.00000      BETA =  1.00000      Q = -10904.4    
+
+      UOS BLOCK B3       MODEL: MIXER                                             TIME =     51.99
+      NO. TEMP ITER =    6     TEMP =  298.025    
+      KODE = 1  NTRIAL =   5  T = 298.0252  P =  20000.0      V =  0.00000      Q =  0.00000    
+
+      UOS BLOCK PUMP2    MODEL: PUMP                                              TIME =     52.00
+      VOL-FLOW   =  0.3313E-03 , DELTA P    =  0.3800E+06 , PUMP EFF   =  0.2957    
+      FLUID PWR  =   125.9     , BRAKE PWR  =   425.8     , ELEC PWR   =   425.8    
+
+      UOS BLOCK HX1      MODEL: HEATER                                            TIME =     52.06
+      KODE = 2  NTRIAL =   4  T = 353.5744  P =  400000.      V =  0.00000      Q =  35382.2    
+
+      UOS BLOCK REACTOR  MODEL: RCSTR                                             TIME =     52.06
+      REACTOR DUTY =   15677.1      VOLUME =   3.44541      RES TIME =   7566.11    
+      REACTOR T =   353.574      P =   400000.      V =   0.00000      BETA =  0.316870    
+
+      UOS BLOCK MEOHCOL  MODEL: RADFRAC                                           TIME =     52.92
+
+       Convergence iterations:
+         OL   ML   IL     Err/Tol
+          1    1    2  0.36637E-04
+
+      CONVERGENCE BLOCK $OLVER01  METHOD: WEGSTEIN                                TIME =     53.09
+      ITER  20 For Tear Streams: MEOHREC   EST1
+
+      --FLASH TEAR STREAM MEOHREC 
+      KODE = 1  NTRIAL =  10  T = 313.0848  P =  20000.0      V = 3.294554E-05  BETA = 0.999984      Q =  0.00000    
+
+      --FLASH TEAR STREAM EST1    
+      KODE = 1  NTRIAL =  10  T = 336.9685  P =  20000.0      V = 5.835135E-07  BETA = 0.456931      Q =  0.00000    
+
+  LOOP $OLVER01 ITER   20:   2 VARS NOT CONVERGED, MAX ERR/TOL      1.4875        TIME =     53.10
+
+      UOS BLOCK MIXER2   MODEL: MIXER                                             TIME =     53.14
+      KODE = 1  NTRIAL =   4  T = 310.3685  P =  20000.0      V = 7.222856E-04  BETA = 5.856660E-06  Q =  0.00000    
+
+      UOS BLOCK PUMP3    MODEL: PUMP                                              TIME =     53.14
+      VOL-FLOW   =  0.4002E-03 , DELTA P    =  0.9000E+05 , PUMP EFF   =  0.2957    
+      FLUID PWR  =   36.02     , BRAKE PWR  =   121.8     , ELEC PWR   =   121.8    
+
+      UOS BLOCK HX2      MODEL: HEATER                                            TIME =     53.18
+      KODE = 2  NTRIAL =   7  T = 323.9532  P =  110000.      V =  0.00000      BETA = 0.535494      Q = -10511.4    
+
+      UOS BLOCK WASHCOL  MODEL: EXTRACT                                           TIME =     53.19
+
+      Convergence iterations:
+         OL   IL     Err/Tol
+          1    1     0.68272E-02
+ 
+
+      UOS BLOCK ESTCOL   MODEL: RADFRAC                                           TIME =     53.21
+
+       Convergence iterations:
+         OL   ML   IL     Err/Tol
+          1    1    1     0.42852    
+
+      UOS BLOCK B2       MODEL: HEATER                                            TIME =     53.24
+      KODE = 2  NTRIAL =   4  T = 298.1500  P =  20000.0      V =  0.00000      BETA =  1.00000      Q = -10904.3    
+
+      UOS BLOCK B3       MODEL: MIXER                                             TIME =     53.26
+      NO. TEMP ITER =    6     TEMP =  298.025    
+      KODE = 1  NTRIAL =   5  T = 298.0252  P =  20000.0      V =  0.00000      Q =  0.00000    
+
+      UOS BLOCK PUMP2    MODEL: PUMP                                              TIME =     53.27
+      VOL-FLOW   =  0.3313E-03 , DELTA P    =  0.3800E+06 , PUMP EFF   =  0.2957    
+      FLUID PWR  =   125.9     , BRAKE PWR  =   425.8     , ELEC PWR   =   425.8    
+
+      UOS BLOCK HX1      MODEL: HEATER                                            TIME =     53.31
+      KODE = 2  NTRIAL =   4  T = 353.5744  P =  400000.      V =  0.00000      Q =  35382.2    
+
+      UOS BLOCK REACTOR  MODEL: RCSTR                                             TIME =     53.31
+      REACTOR DUTY =   15670.5      VOLUME =   3.44541      RES TIME =   7566.14    
+      REACTOR T =   353.574      P =   400000.      V =   0.00000      BETA =  0.316876    
+
+      UOS BLOCK MEOHCOL  MODEL: RADFRAC                                           TIME =     54.05
+
+       Convergence iterations:
+         OL   ML   IL     Err/Tol
+          1    1    2  0.11390E-04
+
+      CONVERGENCE BLOCK $OLVER01  METHOD: WEGSTEIN                                TIME =     54.21
+      ITER  21 For Tear Streams: MEOHREC   EST1
+
+      --FLASH TEAR STREAM MEOHREC 
+      KODE = 1  NTRIAL =   4  T = 313.0848  P =  20000.0      V = 8.450116E-06  BETA = 1.550416E-05  Q =  0.00000    
+
+      --FLASH TEAR STREAM EST1    
+      KODE = 1  NTRIAL =   6  T = 336.9691  P =  20000.0      V = 1.010613E-05  BETA = 0.543093      Q =  0.00000    
+
+  LOOP $OLVER01 ITER   21:   1 VARS NOT CONVERGED, MAX ERR/TOL     -1.2627        TIME =     54.22
+
+      UOS BLOCK MIXER2   MODEL: MIXER                                             TIME =     54.26
+      KODE = 1  NTRIAL =   4  T = 310.3685  P =  20000.0      V = 7.093658E-04  BETA = 5.856863E-06  Q =  0.00000    
+
+      UOS BLOCK PUMP3    MODEL: PUMP                                              TIME =     54.26
+      VOL-FLOW   =  0.4030E-03 , DELTA P    =  0.9000E+05 , PUMP EFF   =  0.2957    
+      FLUID PWR  =   36.27     , BRAKE PWR  =   122.7     , ELEC PWR   =   122.7    
+
+      UOS BLOCK HX2      MODEL: HEATER                                            TIME =     54.28
+      KODE = 2  NTRIAL =   7  T = 323.9532  P =  110000.      V =  0.00000      BETA = 0.535513      Q = -10513.4    
+
+      UOS BLOCK WASHCOL  MODEL: EXTRACT                                           TIME =     54.29
+
+      Convergence iterations:
+         OL   IL     Err/Tol
+          1    1     0.63367E-02
+ 
+
+      UOS BLOCK ESTCOL   MODEL: RADFRAC                                           TIME =     54.31
+
+       Convergence iterations:
+         OL   ML   IL     Err/Tol
+          1    1    1     0.78138    
+
+      UOS BLOCK B2       MODEL: HEATER                                            TIME =     54.34
+      KODE = 2  NTRIAL =   4  T = 298.1500  P =  20000.0      V =  0.00000      BETA =  1.00000      Q = -10904.6    
+
+      UOS BLOCK B3       MODEL: MIXER                                             TIME =     54.36
+      NO. TEMP ITER =    6     TEMP =  298.025    
+      KODE = 1  NTRIAL =   5  T = 298.0252  P =  20000.0      V =  0.00000      Q =  0.00000    
+
+      UOS BLOCK PUMP2    MODEL: PUMP                                              TIME =     54.37
+      VOL-FLOW   =  0.3313E-03 , DELTA P    =  0.3800E+06 , PUMP EFF   =  0.2957    
+      FLUID PWR  =   125.9     , BRAKE PWR  =   425.8     , ELEC PWR   =   425.8    
+
+      UOS BLOCK HX1      MODEL: HEATER                                            TIME =     54.41
+      KODE = 2  NTRIAL =   4  T = 353.5744  P =  400000.      V =  0.00000      Q =  35382.2    
+
+      UOS BLOCK REACTOR  MODEL: RCSTR                                             TIME =     54.41
+      REACTOR DUTY =   15672.4      VOLUME =   3.44541      RES TIME =   7566.13    
+      REACTOR T =   353.574      P =   400000.      V =   0.00000      BETA =  0.316873    
+
+      UOS BLOCK MEOHCOL  MODEL: RADFRAC                                           TIME =     55.13
+
+       Convergence iterations:
+         OL   ML   IL     Err/Tol
+          1    1    2  0.18120E-04
+
+      CONVERGENCE BLOCK $OLVER01  METHOD: WEGSTEIN                                TIME =     55.30
+      ITER  22 For Tear Streams: MEOHREC   EST1
+
+  LOOP $OLVER01 ITER   22:     *** CONVERGED *** , MAX ERR/TOL     0.45592        TIME =     55.30
+
+      CALCULATOR BLOCK PO3FLOW                                                    TIME =     55.34
+
+      ENTHALPY CALCULATION FOR INLET STREAM H3PO4 OF BLOCK NEUTR                  TIME =     55.34
+      KODE = 2  NTRIAL =   3  T = 293.1500  P =  110000.      V =  0.00000      BETA =  1.00000      Q =  0.00000    
+
+      UOS BLOCK NEUTR    MODEL: RSTOIC                                            TIME =     55.34
+      KODE = 2  NTRIAL =   6  T = 298.8536  P =  110000.      V =  0.00000      BETA = 0.999999      Q = -23408.4    
+
+      UOS BLOCK FILTER   MODEL: SEP                                               TIME =     55.35
+      ---FLASH OUTLET STREAM AQU3    :
+      KODE = 2  NTRIAL =   3  T = 298.8536  P =  110000.      V =  0.00000      BETA =  1.00000      Q =  0.00000    
+      ---FLASH OUTLET STREAM SOLIDS  :
+      KODE = 2  NTRIAL =   5  T = 298.8536  P =  110000.      V =  0.00000      BETA = 0.999445      Q =  0.00000    
+
+      UOS BLOCK GLYCRCOL MODEL: RADFRAC                                           TIME =     55.36
+
+       Convergence iterations:
+         OL   ML   IL     Err/Tol
+          1    1    2   34.745    
+          2    1    3   8.8323    
+          3    1    3   1.0755    
+          4    1    2  0.16750    
+
+      GENERATING RESULTS FOR UOS BLOCK PUMP1    MODEL: PUMP                       TIME =     55.38
+      KODE = 5  NTRIAL =   5  T = 306.7082  P =  18805.8      V =  0.00000      BETA =  1.00000      Q = -2.99210    
+      VOL-FLOW   =  0.5433E-04 , DELTA P    =  0.3000E+06 , PUMP EFF   =  0.2957    
+      FLUID PWR  =   16.30     , BRAKE PWR  =   55.13     , ELEC PWR   =   55.13    
+      NPSH AVAIL =   94.98    
+
+      GENERATING RESULTS FOR UOS BLOCK PUMP2    MODEL: PUMP                       TIME =     55.39
+      KODE = 5  NTRIAL =   8  T = 298.0252  P = 1.998222E-06  V =  0.00000      BETA =  1.00000      Q = -4.98277    
+      VOL-FLOW   =  0.3313E-03 , DELTA P    =  0.3800E+06 , PUMP EFF   =  0.2957    
+      FLUID PWR  =   125.9     , BRAKE PWR  =   425.8     , ELEC PWR   =   425.8    
+      NPSH AVAIL =   21.81    
+
+      GENERATING RESULTS FOR UOS BLOCK HX1      MODEL: HEATER                     TIME =     55.44
+
+      GENERATING RESULTS FOR UOS BLOCK PUMP3    MODEL: PUMP                       TIME =     55.44
+      KODE = 5  NTRIAL =   2  T = 336.9688  P =  19999.9      V =  0.00000      BETA = 0.543088      Q = -1.12627    
+      VOL-FLOW   =  0.4030E-03 , DELTA P    =  0.9000E+05 , PUMP EFF   =  0.2957    
+      FLUID PWR  =   36.27     , BRAKE PWR  =   122.7     , ELEC PWR   =   122.7    
+      NPSH AVAIL =   0.000    
+
+      GENERATING RESULTS FOR UOS BLOCK HX2      MODEL: HEATER                     TIME =     55.47
+
+      GENERATING RESULTS FOR UOS BLOCK B2       MODEL: HEATER                     TIME =     55.47
+
+      CHECKING PHASE EQUILIBRIUM RESULTS                                          TIME =     55.47
+
+      CHECKING PHASE EQUILIBRIUM RESULTS                                          TIME =     55.47
+
+ Report Writer entered                                                            Time =     55.50
+
+ Results generated                                                                Time =     56.20

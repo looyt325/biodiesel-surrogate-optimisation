@@ -1,0 +1,10 @@
+SLAVE:
+INPUT: _2347ntb.inm
+MODNAME: apmain
+RUNID: _2347ntb
+NEW_RUNID: _2347ntb
+OLD_RUNID: _2347ntb
+PDF: _2347ntb.appdf
+USERNAME: Acer
+XMOD: C:\Program Files\AspenTech\Aspen Plus V15.0\Engine\xeq\apmain
+DBCONN: _2347ntb.ads

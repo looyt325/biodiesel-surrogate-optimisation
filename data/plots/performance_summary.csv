@@ -1,0 +1,2 @@
+success_count,fail_count,mean_wall_time_s,mean_py_cpu_s,mean_aspen_cpu_s,mean_tac_gbpyr,mean_prod_tac_gbpkg,mean_fame_purity
+500,154,79.46699000000001,0.049772000000000004,11.902401999999999,31775729111.658672,1.0447675216053316,0.9736225851069082
