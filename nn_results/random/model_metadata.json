@@ -1,0 +1,39 @@
+{
+    "sampling_method": "random",
+    "data_file": "C:\\Users\\Acer\\OneDrive - University College London\\UCL ChemE\\2025-26\\Summer Placement\\Biodiesel Model\\results\\random\\random_results.xlsx",
+    "total_clean_samples": 500,
+    "development_samples": 400,
+    "test_samples": 100,
+    "input_columns": [
+        "in_reactor_temp_K",
+        "in_reactor_restime_s",
+        "in_meohcol_stages",
+        "in_meohcol_rr",
+        "in_meohcol_dist_kgs",
+        "in_meohcol_feed_stage",
+        "in_washcol_stages",
+        "in_estcol_stages",
+        "in_estcol_rr",
+        "in_estcol_bottom_kgs",
+        "in_estcol_feed_stage",
+        "in_neutr_temp_K",
+        "in_glycrcol_stages",
+        "in_glycrcol_rr",
+        "in_glycrcol_bottom_kgs",
+        "in_glycrcol_feed_stage",
+        "in_hx1_temp_K",
+        "in_hx2_temp_K"
+    ],
+    "output_columns": [
+        "tac_prod_TAC_GBP_per_kg",
+        "tac_fame_purity",
+        "glycerol_purity"
+    ],
+    "hidden_layers": [
+        10
+    ],
+    "epochs": 500,
+    "mean_cv_mse": 0.07252560318951494,
+    "std_cv_mse": 0.03141994591360016,
+    "random_seed": 42
+}

@@ -31,7 +31,6 @@ Thumbs.db
 *.joblib
 
 # Generated results
-nn_results/
 results/
 
 # TensorFlow logs
